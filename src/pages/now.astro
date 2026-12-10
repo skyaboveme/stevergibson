@@ -1,6 +1,8 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { getEntry } from "astro:content";
+import DailyDigestLog from "../components/DailyDigestLog.jsx";
+import TopProjectsShowcase from "../components/TopProjectsShowcase.jsx";
 
 const nowData = await getEntry("now", "current");
 if (!nowData) {
@@ -8,55 +10,124 @@ if (!nowData) {
 }
 const { updatedAt, focus_items } = nowData.data;
 
-const pageTitle = "Now | Steve R Gibson";
-const description = "What Steve R Gibson is focused on right now.";
+const pageTitle = "Now — What I'm Working On & Top Projects | Steve R Gibson";
+const description =
+    "Live build log of what Steve R Gibson is working on right now: 14+ client AI bots, automated community platforms, Answer Engine Optimization, books, and daily field notes.";
 ---
 
 <BaseLayout title={pageTitle} description={description}>
-    <section class="max-w-3xl mx-auto space-y-12 mb-20">
-        <header class="space-y-4">
-            <h1 class="text-4xl font-bold text-slate-900 dark:text-white">
-                Now
+    <!-- Top Header + Live Daily Digest -->
+    <section class="py-8 sm:py-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-7 space-y-5">
+            <div class="flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-[#34D399]">
+                <span class="w-2 h-2 rounded-full bg-[#34D399]"></span>
+                <span>WORKING WITH THE GARAGE DOOR UP · UPDATED {updatedAt.toUpperCase()}</span>
+            </div>
+
+            <h1 class="text-4xl sm:text-5xl font-extrabold tracking-[-0.03em] leading-[1.06] text-[#F2F0EA]">
+                What I’m Working On Right Now
             </h1>
-            <p class="text-lg text-slate-600 dark:text-slate-400">
-                What I’m focused on at this exact moment. inspired by <a
+
+            <p class="text-base sm:text-lg text-[#9CA3AF] leading-relaxed">
+                A live snapshot of my active builds, top projects, experiments, and
+                daily focus—inspired by{" "}
+                <a
                     href="https://nownownow.com/about"
-                    class="underline hover:text-blue-600 transition-colors"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-[#E89B2D] hover:underline"
                 >
                     nownownow.com
                 </a>
+                . Everything here is aimed at helping people and companies save time,
+                sharpen accuracy, grow profit, and adopt AI with confidence.
             </p>
-            <div class="text-sm text-slate-500 dark:text-slate-500 font-mono">
-                Last updated: {updatedAt}
-            </div>
-        </header>
 
-        <article class="prose dark:prose-invert max-w-none space-y-8">
+            <div class="flex flex-wrap gap-2.5 pt-1">
+                <a
+                    href="#top-projects"
+                    class="px-4 py-2.5 rounded-xl bg-[#E89B2D] hover:bg-[#f0a83e] text-[#0B0C0E] font-bold text-xs font-mono uppercase tracking-wider transition-colors"
+                >
+                    Top Projects &rarr;
+                </a>
+                <a
+                    href="#active-focus"
+                    class="px-4 py-2.5 rounded-xl bg-[#121419] border border-[#23262F] hover:border-[#34D399]/60 text-[#D1D5DB] font-mono text-xs uppercase tracking-wider transition-colors"
+                >
+                    Current Focus ({focus_items.length})
+                </a>
+            </div>
+        </div>
+
+        <div class="lg:col-span-5">
+            <DailyDigestLog client:load />
+        </div>
+    </section>
+
+    <!-- Top Projects Showcase -->
+    <section id="top-projects" class="py-14 border-t border-[#1E2026] scroll-mt-20">
+        <div class="mb-8 space-y-2">
+            <div class="font-mono text-xs font-bold uppercase tracking-widest text-[#E89B2D]">
+                Flagship Builds
+            </div>
+            <h2 class="text-3xl font-extrabold tracking-tight text-[#F2F0EA]">
+                Top Active Projects
+            </h2>
+            <p class="text-sm sm:text-base text-[#9CA3AF] max-w-2xl">
+                Filter by category or expand any project to see how AI and automation
+                power it under the hood.
+            </p>
+        </div>
+
+        <TopProjectsShowcase client:load />
+    </section>
+
+    <!-- Current Focus Tracks -->
+    <section id="active-focus" class="py-14 border-t border-[#1E2026] scroll-mt-20">
+        <div class="mb-8 space-y-2">
+            <div class="font-mono text-xs font-bold uppercase tracking-widest text-[#34D399]">
+                Active Tracks
+            </div>
+            <h2 class="text-3xl font-extrabold tracking-tight text-[#F2F0EA]">
+                Where My Deep Work Is Going
+            </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
             {
-                focus_items.map((item) => (
-                    <div class="bg-slate-50 dark:bg-slate-900 p-8 rounded-2xl border border-slate-200 dark:border-slate-800">
-                        <div class="flex items-start gap-4">
-                            <span class="text-2xl">{item.emoji}</span>
-                            <div>
-                                <h3 class="text-xl font-bold text-slate-900 dark:text-white mt-0 mb-4">
-                                    {item.title}
-                                </h3>
-                                <p
-                                    class="text-slate-600 dark:text-slate-300"
-                                    set:html={item.description}
-                                />
-                            </div>
+                focus_items.map((item, idx) => (
+                    <div class="atelier-card atelier-lift rounded-2xl p-6 sm:p-7 flex flex-col gap-3">
+                        <div class="flex items-center justify-between">
+                            <span class="font-mono text-xs font-bold text-[#E89B2D]">
+                                0{idx + 1}
+                            </span>
+                            <span class="text-xl" aria-hidden="true">
+                                {item.emoji}
+                            </span>
                         </div>
+                        <h3 class="text-xl font-bold text-[#F2F0EA] tracking-tight">
+                            {item.title}
+                        </h3>
+                        <p
+                            class="text-sm text-[#9CA3AF] leading-relaxed [&_strong]:text-[#F2F0EA]"
+                            set:html={item.description}
+                        />
                     </div>
                 ))
             }
-        </article>
+        </div>
 
-        <div class="border-t border-slate-200 dark:border-slate-800 pt-8 mt-12">
-            <p class="text-slate-500 dark:text-slate-400 italic text-sm">
-                This page is a commitment to working with the garage door up. It
-                reminds me to prioritize deep work over busy work.
+        <div class="mt-12 pt-8 border-t border-[#1E2026] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <p class="text-[#9CA3AF] italic text-sm">
+                This page is a commitment to working with the garage door up—prioritizing
+                real leverage, profit, and meaningful builds over busywork.
             </p>
+            <a
+                href="/#contact"
+                class="px-4 py-2.5 rounded-xl bg-[#121419] border border-[#23262F] hover:border-[#E89B2D]/60 font-mono text-xs font-bold text-[#E89B2D] shrink-0 text-center"
+            >
+                Want to build something together? &rarr;
+            </a>
         </div>
     </section>
 </BaseLayout>

@@ -1,35 +1,35 @@
 {
-    "updatedAt": "December 9, 2026",
+    "updatedAt": "December 10, 2026",
     "focus_items": [
         {
             "emoji": "🤖",
-            "title": "Autonomous Fleets: Scouts, Bots & Agents",
-            "description": "Building multi-agent architectures using the <strong>Model Context Protocol (MCP)</strong>—pairing always-on market Scouts with fast execution Bots and reasoning Agents."
+            "title": "14+ Client Automation Bots & Agent Fleets",
+            "description": "Shipping custom bots and <strong>Model Context Protocol (MCP)</strong> workflows that save clients hundreds of hours across intake triage, anomaly monitoring, reporting, and repeatable operations—with strict human guardrails to reduce risk."
         },
         {
-            "emoji": "📊",
-            "title": "Interactive AI Marketing Essays",
-            "description": "Publishing a hands-on series exploring the <strong>history of AI, modern agentic automation, and the agent-to-agent economy</strong>—complete with live simulators and visual charts."
+            "emoji": "🏘️",
+            "title": "Bastropia — Fully Automated Community Site",
+            "description": "Running <strong>bastropia.com</strong> end-to-end with Astro, Cloudflare KV, and scheduled AI scouts that track local Bastrop County news, events, weather, burn bans, public meetings, and partner spotlights 24/7."
         },
         {
-            "emoji": "⚖️",
-            "title": "Legal & High-Intent AI Workflows",
-            "description": "Integrating custom AI agents and <strong>CRM-connected signal loops</strong> into intake and paid search pipelines to optimize for real revenue instead of raw lead volume."
-        },
-        {
-            "emoji": "🛍️",
-            "title": "Ecommerce AI Efficiency",
-            "description": "Optimizing product feed attributes and Merchant Center data pipelines using LLMs to maximize Free Listing visibility and PMax relevance."
+            "emoji": "📈",
+            "title": "CRM-Connected Profit Loops & Customer Targeting",
+            "description": "Wiring verified offline CRM milestones and contribution margin back into <strong>Google, Meta, and programmatic bidding</strong> so ad platforms target real buyers, increase profit, and cut wasted spend."
         },
         {
             "emoji": "🧭",
-            "title": "Answer Engine Optimization (GEO)",
-            "description": "Testing how structured schema, <strong>llms.txt</strong>, and transparent first-party data help brands get discovered and shortlisted by buyer AI agents."
+            "title": "Answer Engine Optimization (GEO) & AI Discovery",
+            "description": "Helping brands show up when customers ask <strong>ChatGPT, Claude, Gemini, Perplexity, and Google AI</strong>—combining structured JSON-LD schema, <strong>llms.txt</strong>, and entity proof from <em>Be Found on AI</em>."
+        },
+        {
+            "emoji": "🕶️",
+            "title": "Hands-Free AI Capture & Token-Powered Experiments",
+            "description": "Testing <strong>Meta glasses</strong> for real-time voice work notes, feeding daily work digests straight into my site, and pushing Grokbot & multi-model agent workflows to see how far one builder can multiply output."
         },
         {
             "emoji": "📚",
-            "title": "Reading & Studying",
-            "description": "<strong>\"Thinking, Fast and Slow\"</strong> by Daniel Kahneman.<br /><span class=\"text-sm text-slate-500 block mt-2\">Re-reading to compare System-1 vs. System-2 thinking with how modern LLMs balance fast pattern matching against test-time reasoning chains.</span>"
+            "title": "Books, Interactive Labs & Guidance",
+            "description": "Sharing practical, plain-English guidance through <strong>The Question Engine</strong>, <strong>Be Found on AI</strong>, and interactive browser labs—while re-reading <strong>\"Thinking, Fast and Slow\"</strong> by Daniel Kahneman to compare System-1/System-2 thinking with modern AI reasoning."
         }
     ]
 }

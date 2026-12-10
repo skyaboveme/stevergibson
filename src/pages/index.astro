@@ -9,6 +9,7 @@ import DigestMarquee from "../components/DigestMarquee.jsx";
 import MarketingBrainCanvas from "../components/MarketingBrainCanvas.jsx";
 import DailyDigestLog from "../components/DailyDigestLog.jsx";
 import AIImpactMatrix from "../components/AIImpactMatrix.jsx";
+import TopProjectsShowcase from "../components/TopProjectsShowcase.jsx";
 import digestData from "../data/digest.json";
 import { getCollection } from "astro:content";
 
@@ -62,23 +63,23 @@ const pageDescription =
                 style="--delay: 180ms"
             >
                 <a
-                    href="#how-i-help"
+                    href="#projects"
                     class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#E89B2D] hover:bg-[#f0a83e] text-[#0B0C0E] font-bold text-sm transition-colors"
                 >
-                    <span>See How I Help</span>
+                    <span>See Top Projects</span>
                     <span aria-hidden="true">&rarr;</span>
                 </a>
                 <a
-                    href="/blog"
+                    href="#how-i-help"
                     class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#121419] border border-[#23262F] hover:border-[#E89B2D]/60 text-[#F2F0EA] font-semibold text-sm transition-colors"
                 >
-                    Explore {postCount} Essays
+                    How I Help
                 </a>
                 <a
-                    href="/book"
+                    href="/now"
                     class="inline-flex items-center px-3 py-3 text-sm font-medium text-[#9CA3AF] hover:text-[#F2F0EA] transition-colors"
                 >
-                    Published Books
+                    Working On Now
                 </a>
             </div>
 
@@ -93,14 +94,14 @@ const pageDescription =
                 style="--delay: 290ms"
             >
                 <a
-                    href="#how-i-help"
+                    href="#projects"
                     class="atelier-card atelier-lift rounded-xl p-4 block"
                 >
                     <div class="font-mono text-[11px] uppercase tracking-wider text-[#6B7280]">
-                        Core Outcomes
+                        Client Bots Built
                     </div>
                     <div class="font-mono text-2xl font-bold text-[#E89B2D] mt-1 tabular-nums">
-                        9
+                        14+
                     </div>
                 </a>
                 <a
@@ -132,6 +133,33 @@ const pageDescription =
         <div class="lg:col-span-5 atelier-rise" style="--delay: 160ms">
             <DailyDigestLog client:load />
         </div>
+    </section>
+
+    <!-- What I'm Building & Top Projects -->
+    <section id="projects" class="py-16 border-t border-[#1E2026] scroll-mt-20">
+        <div class="flex flex-wrap items-end justify-between gap-4 mb-10">
+            <div class="max-w-3xl space-y-2.5">
+                <div class="font-mono text-xs font-bold uppercase tracking-widest text-[#34D399]">
+                    Working With the Garage Door Up
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-[#F2F0EA]">
+                    Top Projects &amp; Active AI Builds
+                </h2>
+                <p class="text-sm sm:text-base text-[#9CA3AF] leading-relaxed">
+                    What I’m actively shipping right now—from fleets of custom client
+                    automation bots and automated local platforms to AI visibility books
+                    and profit-driven marketing systems.
+                </p>
+            </div>
+            <a
+                href="/now"
+                class="font-mono text-xs font-bold text-[#E89B2D] hover:underline shrink-0"
+            >
+                Full /now Build Log &rarr;
+            </a>
+        </div>
+
+        <TopProjectsShowcase client:load />
     </section>
 
     <!-- Interactive 9-Outcome AI Impact Explorer -->

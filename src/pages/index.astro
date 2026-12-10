@@ -265,46 +265,101 @@ const pageDescription =
         </div>
     </section>
 
-    <!-- Book Spotlight -->
+    <!-- Published Books Spotlight -->
     <section id="book" class="py-14 border-t border-[#1E2026]">
-        <div class="atelier-card rounded-2xl p-6 sm:p-9 grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
-            <div class="md:col-span-4 flex justify-center">
-                <a href="/book" class="block group">
+        <div class="flex flex-wrap items-end justify-between gap-4 mb-7">
+            <div>
+                <div class="font-mono text-xs font-bold uppercase tracking-widest text-[#E89B2D]">
+                    Published Books
+                </div>
+                <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#F2F0EA] mt-1">
+                    Books on AI, Curiosity &amp; Discovery
+                </h2>
+            </div>
+            <a
+                href="/book"
+                class="font-mono text-xs font-bold text-[#E89B2D] hover:underline"
+            >
+                Full Books Page &rarr;
+            </a>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <!-- Book 1: The Question Engine -->
+            <div class="atelier-card atelier-lift rounded-2xl p-6 sm:p-7 flex flex-col sm:flex-row gap-6 items-center sm:items-start">
+                <a href="/book#the-question-engine" class="shrink-0 group">
                     <img
-                        src="/images/bfoai-book.png"
-                        alt="Be Found on AI — Book Cover"
+                        src="/images/the-question-engine-book.jpg"
+                        alt="The Question Engine — Book Cover by Steve R Gibson"
                         loading="lazy"
-                        class="w-44 sm:w-52 h-auto rounded-xl shadow-2xl group-hover:-translate-y-1 transition-transform duration-300"
+                        class="w-36 sm:w-40 h-auto rounded-xl shadow-2xl border border-[#23262F] group-hover:-translate-y-1 transition-transform duration-300"
                     />
                 </a>
-            </div>
-            <div class="md:col-span-8 space-y-4">
-                <div class="font-mono text-xs font-bold uppercase tracking-widest text-[#E89B2D]">
-                    The Book · AI Visibility &amp; GEO
+                <div class="space-y-3 text-center sm:text-left">
+                    <div class="font-mono text-[11px] font-bold uppercase tracking-widest text-[#E89B2D]">
+                        Solo Book · 283 Pages
+                    </div>
+                    <h3 class="text-xl sm:text-2xl font-extrabold tracking-tight text-[#F2F0EA]">
+                        The Question Engine
+                    </h3>
+                    <p class="text-xs sm:text-sm text-[#9CA3AF] leading-relaxed">
+                        <em>From Keywords to ChatGPT: How Our Curiosity Built AI and How We Shape Its Future.</em> The story of how every search, click, video, and voice query trained the AI systems powering our world.
+                    </p>
+                    <div class="flex flex-wrap justify-center sm:justify-start gap-2.5 pt-1">
+                        <a
+                            href="/book#the-question-engine"
+                            class="px-4 py-2 rounded-xl bg-[#E89B2D] hover:bg-[#f0a83e] text-[#0B0C0E] font-bold text-xs transition-colors"
+                        >
+                            Explore Book &rarr;
+                        </a>
+                        <a
+                            href="https://www.amazon.com/dp/B0FMQHXB41"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="px-4 py-2 rounded-xl bg-[#0D0F13] border border-[#23262F] hover:border-[#E89B2D]/60 text-[#F2F0EA] font-semibold text-xs transition-colors"
+                        >
+                            Amazon
+                        </a>
+                    </div>
                 </div>
-                <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#F2F0EA]">
-                    Be Found on AI: Master the New Rules of Discovery
-                </h2>
-                <p class="text-sm sm:text-base text-[#9CA3AF] leading-relaxed">
-                    Co-authored with Harsha K. Wijesooriya — the field guide to getting your
-                    brand discovered, cited, and recommended across ChatGPT, Claude, Gemini,
-                    Perplexity, and autonomous buyer agents.
-                </p>
-                <div class="flex flex-wrap gap-3 pt-1">
-                    <a
-                        href="/book"
-                        class="px-5 py-2.5 rounded-xl bg-[#E89B2D] hover:bg-[#f0a83e] text-[#0B0C0E] font-bold text-sm transition-colors"
-                    >
-                        Explore the Book &rarr;
-                    </a>
-                    <a
-                        href="https://www.amazon.com/Be-Found-AI-be-forgotten-ebook/dp/B0FPGJDFLK"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="px-5 py-2.5 rounded-xl bg-[#0D0F13] border border-[#23262F] hover:border-[#E89B2D]/60 text-[#F2F0EA] font-semibold text-sm transition-colors"
-                    >
-                        Get on Amazon
-                    </a>
+            </div>
+
+            <!-- Book 2: Be Found on AI -->
+            <div class="atelier-card atelier-lift rounded-2xl p-6 sm:p-7 flex flex-col sm:flex-row gap-6 items-center sm:items-start">
+                <a href="/book#be-found-on-ai" class="shrink-0 group">
+                    <img
+                        src="/images/bfoai-book.png"
+                        alt="Be Found on AI — Book Cover by Steve R. Gibson and Harsha K. Wijesooriya"
+                        loading="lazy"
+                        class="w-36 sm:w-40 h-auto rounded-xl shadow-2xl group-hover:-translate-y-1 transition-transform duration-300"
+                    />
+                </a>
+                <div class="space-y-3 text-center sm:text-left">
+                    <div class="font-mono text-[11px] font-bold uppercase tracking-widest text-[#34D399]">
+                        Co-Authored · AI Visibility &amp; GEO
+                    </div>
+                    <h3 class="text-xl sm:text-2xl font-extrabold tracking-tight text-[#F2F0EA]">
+                        Be Found on AI
+                    </h3>
+                    <p class="text-xs sm:text-sm text-[#9CA3AF] leading-relaxed">
+                        With Harsha K. Wijesooriya — the field guide to getting your brand discovered, cited, and recommended across ChatGPT, Claude, Gemini, Perplexity, and buyer agents.
+                    </p>
+                    <div class="flex flex-wrap justify-center sm:justify-start gap-2.5 pt-1">
+                        <a
+                            href="/book#be-found-on-ai"
+                            class="px-4 py-2 rounded-xl bg-[#E89B2D] hover:bg-[#f0a83e] text-[#0B0C0E] font-bold text-xs transition-colors"
+                        >
+                            Explore Book &rarr;
+                        </a>
+                        <a
+                            href="https://www.amazon.com/Be-Found-AI-be-forgotten-ebook/dp/B0FPGJDFLK"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="px-4 py-2 rounded-xl bg-[#0D0F13] border border-[#23262F] hover:border-[#34D399]/60 text-[#F2F0EA] font-semibold text-xs transition-colors"
+                        >
+                            Amazon
+                        </a>
+                    </div>
                 </div>
             </div>
         </div>

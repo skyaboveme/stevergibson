@@ -71,6 +71,7 @@ const defaultPersonSchema = {
     sameAs: [
         "https://www.linkedin.com/in/stevergibson/",
         "https://github.com/skyaboveme",
+        "https://www.amazon.com/Steve-R-Gibson/e/B0FMQR3ZRM",
     ],
     description:
         "Exploring the intersection of artificial intelligence, autonomous agents, and modern full-funnel marketing—backed by 15+ years scaling digital growth for national brands.",
@@ -86,13 +87,15 @@ const defaultPersonSchema = {
     ],
 };
 
+const extraSchemas = schema
+    ? Array.isArray(schema["@graph"])
+        ? schema["@graph"]
+        : [schema]
+    : [];
+
 const finalSchema = {
     "@context": "https://schema.org",
-    "@graph": [
-        defaultPersonSchema,
-        breadcrumbSchema,
-        ...(schema ? [schema] : []),
-    ],
+    "@graph": [defaultPersonSchema, breadcrumbSchema, ...extraSchemas],
 };
 ---
 

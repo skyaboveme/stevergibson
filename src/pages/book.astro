@@ -1,42 +1,107 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 
-const pageTitle = "Be Found on AI (Book) | Steve R Gibson";
+const pageTitle = "Books — The Question Engine & Be Found on AI | Steve R Gibson";
 const description =
-    "Be Found on AI: Master the New Rules of Discovery in the Age of Artificial Intelligence — by Steve R. Gibson & Harsha K. Wijesooriya.";
+    "Published books by Steve R Gibson: The Question Engine (From Keywords to ChatGPT: How Our Curiosity Built AI and How We Shape Its Future) and Be Found on AI (with Harsha K. Wijesooriya).";
 
-const amazonUrl =
+const questionEnginePaperbackUrl = "https://www.amazon.com/dp/B0FMQHXB41";
+const questionEngineKindleUrl = "https://www.amazon.com/dp/B0FMQG8ZHP";
+const authorAmazonUrl = "https://www.amazon.com/Steve-R-Gibson/e/B0FMQR3ZRM";
+const bfoaiAmazonUrl =
     "https://www.amazon.com/Be-Found-AI-be-forgotten-ebook/dp/B0FPGJDFLK";
 
-const bookSchema = {
+const booksSchema = {
     "@context": "https://schema.org",
-    "@type": "Book",
-    name: "Be Found on AI: Or Be Forgotten",
-    alternateName:
-        "Be Found on AI: Master the New Rules of Discovery in the Age of Artificial Intelligence",
-    author: [
+    "@graph": [
         {
-            "@type": "Person",
-            name: "Steve R. Gibson",
-            url: "https://stevergibson.com",
+            "@type": "Book",
+            name: "The Question Engine: From Keywords to ChatGPT: How Our Curiosity Built AI and How We Shape Its Future",
+            alternateName:
+                "The Question Engine: How Human Curiosity Built the AI That Knows Us",
+            author: {
+                "@type": "Person",
+                name: "Steve R. Gibson",
+                url: "https://stevergibson.com",
+                sameAs: authorAmazonUrl,
+            },
+            isbn: "979-8297559288",
+            numberOfPages: 283,
+            datePublished: "2025-08-15",
+            inLanguage: "en",
+            image: new URL(
+                "/images/the-question-engine-book.jpg",
+                Astro.site
+            ).toString(),
+            url: new URL("/book/#the-question-engine", Astro.site).toString(),
+            sameAs: [questionEnginePaperbackUrl, questionEngineKindleUrl],
+            description:
+                "The untold story of how human curiosity—every search query, click, video, and voice prompt—trained artificial intelligence, and how we shape what comes next.",
         },
         {
-            "@type": "Person",
-            name: "Harsha K. Wijesooriya",
+            "@type": "Book",
+            name: "Be Found on AI: Or Be Forgotten",
+            alternateName:
+                "Be Found on AI: Master the New Rules of Discovery in the Age of Artificial Intelligence",
+            author: [
+                {
+                    "@type": "Person",
+                    name: "Steve R. Gibson",
+                    url: "https://stevergibson.com",
+                },
+                {
+                    "@type": "Person",
+                    name: "Harsha K. Wijesooriya",
+                },
+            ],
+            inLanguage: "en",
+            image: new URL("/images/bfoai-book.png", Astro.site).toString(),
+            url: new URL("/book/#be-found-on-ai", Astro.site).toString(),
+            sameAs: [bfoaiAmazonUrl, "https://befoundonai.com/"],
+            description:
+                "Proven strategies to ensure your brand gets found, recommended, and chosen across ChatGPT, Claude, Gemini, Perplexity, Grok, Copilot, and Google AI Overviews.",
         },
     ],
-    image: new URL("/images/bfoai-book.png", Astro.site).toString(),
-    url: new URL("/book/", Astro.site).toString(),
-    sameAs: [amazonUrl, "https://befoundonai.com/"],
-    description:
-        "Proven strategies to ensure your brand gets found, recommended, and chosen across ChatGPT, Claude, Gemini, Perplexity, Grok, Copilot, and Google AI Overviews.",
 };
 
-const stages = [
+const questionEnginePillars = [
+    {
+        num: "01",
+        title: "Paid Search as an ML Lab",
+        desc: "How paid search advertising became the world’s largest real-time machine learning laboratory—long before chatbots entered the mainstream.",
+    },
+    {
+        num: "02",
+        title: "SEO Taught AI to Read",
+        desc: "Why SEO practitioners and web publishers accidentally taught retrieval engines and neural models how to parse intent and human language.",
+    },
+    {
+        num: "03",
+        title: "Video & Human Attention",
+        desc: "How video platforms mapped the deepest signals of curiosity, retention, and desire at planetary scale.",
+    },
+    {
+        num: "04",
+        title: "Voice Taught AI to Listen",
+        desc: "Why conversational voice queries bridged the gap between rigid keywords and natural-language understanding.",
+    },
+    {
+        num: "05",
+        title: "Visual Search & Sight",
+        desc: "How visual search and shopping feeds gave AI systems the ability to see, classify, and interpret the physical world.",
+    },
+    {
+        num: "06",
+        title: "Students Become Teachers",
+        desc: "The inflection point where the systems humanity trained one search at a time began shaping how we think, decide, and create.",
+    },
+];
+
+const bfoaiStages = [
     {
         num: "01",
         title: "Audit",
-        desc: "Uncover how major AI platforms currently describe your brand, which competitors get recommended instead, and where visibility gaps cost you pipeline.",
+        desc: "Uncover how major AI platforms currently describe your brand, which competitors get recommended instead, and where visibility gaps cost pipeline.",
     },
     {
         num: "02",
@@ -62,6 +127,16 @@ const stages = [
 
 const relatedPosts = [
     {
+        title: "Think in Patterns: The Question Journey",
+        href: "/blog/think-in-patterns/",
+        tag: "The Question Engine",
+    },
+    {
+        title: "From Dartmouth to Autonomous Swarms: The Real History of AI",
+        href: "/blog/history-of-ai-to-today/",
+        tag: "Interactive Lab",
+    },
+    {
         title: "I'll Have My Robot Talk to Your Robot",
         href: "/blog/ill-have-my-robot-talk-to-your-robot/",
         tag: "Agent Commerce",
@@ -71,149 +146,286 @@ const relatedPosts = [
         href: "/blog/invisible-user/",
         tag: "GEO & Schema",
     },
-    {
-        title: "Why You Need an /llm.txt File on Your Website",
-        href: "/blog/why-add-llm-txt/",
-        tag: "Technical AEO",
-    },
-    {
-        title: "The Future of AI: Ambient Intelligence & Agent Economies",
-        href: "/blog/the-future-of-ai-autonomous-ecosystems/",
-        tag: "Interactive Lab",
-    },
 ];
 ---
 
-<BaseLayout title={pageTitle} description={description} schema={bookSchema}>
-    <!-- Book Hero -->
-    <section class="py-8 sm:py-14 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-        <!-- Cover Artwork -->
-        <div class="lg:col-span-5 flex justify-center">
-            <div class="atelier-card atelier-lift rounded-2xl p-6 sm:p-8 bg-[#121419] max-w-sm w-full flex items-center justify-center">
-                <img
-                    src="/images/bfoai-book.png"
-                    alt="Be Found on AI — Book Cover by Steve R. Gibson and Harsha K. Wijesooriya"
-                    class="w-full max-w-[290px] h-auto rounded-xl shadow-2xl"
-                />
-            </div>
-        </div>
-
-        <!-- Book Details -->
-        <div class="lg:col-span-7 space-y-6">
-            <div class="flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-[#34D399]">
-                <span class="w-2 h-2 rounded-full bg-[#34D399]"></span>
-                <span>PUBLISHED BOOK · AI VISIBILITY &amp; GEO</span>
+<BaseLayout title={pageTitle} description={description} schema={booksSchema}>
+    <!-- Top Library Header & Jump Nav -->
+    <section class="pt-6 pb-8 border-b border-[#1E2026]">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+            <div class="space-y-3">
+                <div class="flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-[#34D399]">
+                    <span class="w-2 h-2 rounded-full bg-[#34D399]"></span>
+                    <span>PUBLISHED BOOKS · STEVE R GIBSON</span>
+                </div>
+                <h1 class="text-4xl sm:text-5xl font-extrabold tracking-[-0.03em] text-[#F2F0EA]">
+                    Books on AI, Curiosity &amp; Discovery
+                </h1>
+                <p class="text-base text-[#9CA3AF] max-w-2xl leading-relaxed">
+                    Two books exploring both halves of the AI era: how decades of human
+                    questions built modern artificial intelligence, and how brands stay
+                    discovered inside the answer engines we created.
+                </p>
             </div>
 
-            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-[-0.03em] leading-[1.04] text-[#F2F0EA]">
-                Be Found on AI
-            </h1>
-
-            <p class="text-xl sm:text-2xl font-semibold text-[#E89B2D] leading-snug">
-                Master the New Rules of Discovery in the Age of Artificial Intelligence
-            </p>
-
-            <p class="text-sm font-mono text-[#9CA3AF]">
-                By <span class="text-[#F2F0EA] font-semibold">Steve R. Gibson</span> &amp;{" "}
-                <span class="text-[#F2F0EA] font-semibold">Harsha K. Wijesooriya</span>
-            </p>
-
-            <p class="text-base sm:text-lg text-[#D1D5DB] leading-relaxed">
-                If AI can’t find you, neither can your customers. Hundreds of millions
-                of people now ask ChatGPT, Claude, Gemini, and Perplexity who to buy
-                from—skipping ten blue links altogether. This book is the practical
-                field guide to making your brand legible, trusted, and recommended by
-                AI platforms.
-            </p>
-
-            <div class="flex flex-wrap items-center gap-3 pt-2">
+            <div class="flex flex-wrap items-center gap-2 shrink-0">
                 <a
-                    href={amazonUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#E89B2D] hover:bg-[#f0a83e] text-[#0B0C0E] font-bold text-sm transition-colors"
+                    href="#the-question-engine"
+                    class="px-3.5 py-2 rounded-lg bg-[#171A21] border border-[#E89B2D]/60 font-mono text-xs font-bold text-[#E89B2D] hover:bg-[#1E222C] transition-colors"
                 >
-                    <span>Get the Book on Amazon</span>
-                    <span aria-hidden="true">&rarr;</span>
+                    01 · The Question Engine
                 </a>
                 <a
-                    href="https://befoundonai.com/"
+                    href="#be-found-on-ai"
+                    class="px-3.5 py-2 rounded-lg bg-[#121419] border border-[#23262F] hover:border-[#34D399]/60 font-mono text-xs font-bold text-[#D1D5DB] hover:text-[#F2F0EA] transition-colors"
+                >
+                    02 · Be Found on AI
+                </a>
+                <a
+                    href={authorAmazonUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#121419] border border-[#23262F] hover:border-[#E89B2D]/60 text-[#F2F0EA] font-semibold text-sm transition-colors"
+                    class="px-3.5 py-2 rounded-lg bg-[#0D0F13] border border-[#23262F] hover:border-[#E89B2D]/60 font-mono text-xs text-[#9CA3AF] hover:text-[#F2F0EA] transition-colors"
                 >
-                    Visit BeFoundOnAI.com
+                    Amazon Author &nearr;
                 </a>
-            </div>
-
-            <!-- Platforms Covered -->
-            <div class="pt-4 border-t border-[#1E2026]">
-                <div class="font-mono text-[11px] uppercase tracking-wider text-[#6B7280] mb-2.5">
-                    Platforms Covered
-                </div>
-                <div class="flex flex-wrap gap-2">
-                    {
-                        [
-                            "ChatGPT",
-                            "Claude",
-                            "Google Gemini",
-                            "Perplexity",
-                            "Grok",
-                            "Microsoft Copilot",
-                            "Google AI Overviews",
-                        ].map((p) => (
-                            <span class="px-3 py-1 rounded-lg bg-[#0D0F13] border border-[#23262F] font-mono text-xs text-[#D1D5DB]">
-                                {p}
-                            </span>
-                        ))
-                    }
-                </div>
             </div>
         </div>
     </section>
 
-    <!-- 5-Stage Framework -->
-    <section class="py-16 border-t border-[#1E2026]">
-        <div class="mb-10">
-            <div class="font-mono text-xs font-bold uppercase tracking-widest text-[#34D399]">
-                Inside the Playbook
+    <!-- ===================================================== -->
+    <!-- BOOK 01: THE QUESTION ENGINE                          -->
+    <!-- ===================================================== -->
+    <section id="the-question-engine" class="py-12 sm:py-16 scroll-mt-20">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <!-- Cover Artwork -->
+            <div class="lg:col-span-5 flex justify-center">
+                <div class="atelier-card atelier-lift rounded-2xl p-6 sm:p-8 bg-[#121419] max-w-sm w-full flex flex-col items-center gap-4">
+                    <img
+                        src="/images/the-question-engine-book.jpg"
+                        alt="The Question Engine: How Human Curiosity Built the AI That Knows Us — Book Cover by Steve R Gibson"
+                        class="w-full max-w-[290px] h-auto rounded-xl shadow-2xl border border-[#23262F]"
+                    />
+                    <div class="flex flex-wrap justify-center gap-2 font-mono text-[11px] text-[#9CA3AF]">
+                        <span class="px-2.5 py-1 rounded bg-[#0B0C0E] border border-[#23262F]">283 Pages</span>
+                        <span class="px-2.5 py-1 rounded bg-[#0B0C0E] border border-[#23262F]">Paperback &amp; Kindle</span>
+                        <span class="px-2.5 py-1 rounded bg-[#0B0C0E] border border-[#23262F]">ISBN 979-8297559288</span>
+                    </div>
+                </div>
             </div>
-            <h2 class="text-3xl font-extrabold tracking-tight text-[#F2F0EA] mt-1.5">
-                The 5-Stage AI Visibility Framework
-            </h2>
-            <p class="text-sm sm:text-base text-[#9CA3AF] mt-1.5 max-w-2xl">
-                A repeatable system for moving any business from invisible in AI answers
-                to the #1 cited recommendation.
-            </p>
+
+            <!-- Book Details -->
+            <div class="lg:col-span-7 space-y-6">
+                <div class="flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-[#E89B2D]">
+                    <span>01 · SOLO BOOK · AI HISTORY &amp; HUMAN CURIOSITY</span>
+                </div>
+
+                <h2 class="text-4xl sm:text-5xl font-extrabold tracking-[-0.03em] leading-[1.05] text-[#F2F0EA]">
+                    The Question Engine
+                </h2>
+
+                <p class="text-xl sm:text-2xl font-semibold text-[#E89B2D] leading-snug">
+                    From Keywords to ChatGPT: How Our Curiosity Built AI and How We Shape Its Future
+                </p>
+
+                <p class="text-sm font-mono text-[#9CA3AF]">
+                    By <span class="text-[#F2F0EA] font-semibold">Steve R Gibson</span> · Published August 2025
+                </p>
+
+                <p class="text-base sm:text-lg text-[#D1D5DB] leading-relaxed">
+                    We didn’t just build artificial intelligence—we trained it, one search at a
+                    time. Every Google query, every YouTube video you watched, every product you
+                    clicked on Amazon became training data for the AI systems now powering our
+                    world.
+                </p>
+
+                <p class="text-sm sm:text-base text-[#9CA3AF] leading-relaxed">
+                    From cave paintings to ChatGPT, <em>The Question Engine</em> isn’t a dry
+                    technical manual or a dystopian warning—it’s the untold story of humanity’s
+                    greatest accidental collaboration, and how our eternal quest for answers
+                    created systems that understand us better than we understand ourselves.
+                </p>
+
+                <div class="flex flex-wrap items-center gap-3 pt-2">
+                    <a
+                        href={questionEnginePaperbackUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#E89B2D] hover:bg-[#f0a83e] text-[#0B0C0E] font-bold text-sm transition-colors"
+                    >
+                        <span>Paperback on Amazon</span>
+                        <span aria-hidden="true">&rarr;</span>
+                    </a>
+                    <a
+                        href={questionEngineKindleUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#121419] border border-[#23262F] hover:border-[#E89B2D]/60 text-[#F2F0EA] font-semibold text-sm transition-colors"
+                    >
+                        Kindle Edition (Kindle+)
+                    </a>
+                </div>
+            </div>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4">
-            {
-                stages.map((st) => (
-                    <div class="atelier-card atelier-lift rounded-2xl p-5 flex flex-col gap-3">
-                        <span class="font-mono text-xs font-bold text-[#E89B2D]">
-                            {st.num}
-                        </span>
-                        <h3 class="text-lg font-bold text-[#F2F0EA]">{st.title}</h3>
-                        <p class="text-xs sm:text-sm text-[#9CA3AF] leading-relaxed">
-                            {st.desc}
-                        </p>
+        <!-- What You'll Discover Grid -->
+        <div class="mt-12">
+            <div class="mb-6">
+                <div class="font-mono text-xs font-bold uppercase tracking-widest text-[#E89B2D]">
+                    Inside The Question Engine
+                </div>
+                <h3 class="text-2xl font-extrabold tracking-tight text-[#F2F0EA] mt-1">
+                    Six Shifts That Turned Human Curiosity Into AI
+                </h3>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+                {
+                    questionEnginePillars.map((item) => (
+                        <div class="atelier-card atelier-lift rounded-2xl p-5 flex flex-col gap-2.5">
+                            <span class="font-mono text-xs font-bold text-[#E89B2D]">
+                                {item.num}
+                            </span>
+                            <h4 class="text-base font-bold text-[#F2F0EA]">{item.title}</h4>
+                            <p class="text-xs sm:text-sm text-[#9CA3AF] leading-relaxed">
+                                {item.desc}
+                            </p>
+                        </div>
+                    ))
+                }
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================== -->
+    <!-- BOOK 02: BE FOUND ON AI                               -->
+    <!-- ===================================================== -->
+    <section id="be-found-on-ai" class="py-16 border-t border-[#1E2026] scroll-mt-20">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <!-- Cover Artwork -->
+            <div class="lg:col-span-5 flex justify-center">
+                <div class="atelier-card atelier-lift rounded-2xl p-6 sm:p-8 bg-[#121419] max-w-sm w-full flex items-center justify-center">
+                    <img
+                        src="/images/bfoai-book.png"
+                        alt="Be Found on AI — Book Cover by Steve R. Gibson and Harsha K. Wijesooriya"
+                        loading="lazy"
+                        class="w-full max-w-[290px] h-auto rounded-xl shadow-2xl"
+                    />
+                </div>
+            </div>
+
+            <!-- Book Details -->
+            <div class="lg:col-span-7 space-y-6">
+                <div class="flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-[#34D399]">
+                    <span>02 · CO-AUTHORED PLAYBOOK · AI VISIBILITY &amp; GEO</span>
+                </div>
+
+                <h2 class="text-4xl sm:text-5xl font-extrabold tracking-[-0.03em] leading-[1.05] text-[#F2F0EA]">
+                    Be Found on AI
+                </h2>
+
+                <p class="text-xl sm:text-2xl font-semibold text-[#34D399] leading-snug">
+                    Master the New Rules of Discovery in the Age of Artificial Intelligence
+                </p>
+
+                <p class="text-sm font-mono text-[#9CA3AF]">
+                    By <span class="text-[#F2F0EA] font-semibold">Steve R. Gibson</span> &amp;{" "}
+                    <span class="text-[#F2F0EA] font-semibold">Harsha K. Wijesooriya</span>
+                </p>
+
+                <p class="text-base sm:text-lg text-[#D1D5DB] leading-relaxed">
+                    If AI can’t find you, neither can your customers. Hundreds of millions
+                    of people now ask ChatGPT, Claude, Gemini, and Perplexity who to buy
+                    from—skipping ten blue links altogether. This book is the practical
+                    field guide to making your brand legible, trusted, and recommended by
+                    AI platforms.
+                </p>
+
+                <div class="flex flex-wrap items-center gap-3 pt-2">
+                    <a
+                        href={bfoaiAmazonUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#E89B2D] hover:bg-[#f0a83e] text-[#0B0C0E] font-bold text-sm transition-colors"
+                    >
+                        <span>Get on Amazon</span>
+                        <span aria-hidden="true">&rarr;</span>
+                    </a>
+                    <a
+                        href="https://befoundonai.com/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#121419] border border-[#23262F] hover:border-[#34D399]/60 text-[#F2F0EA] font-semibold text-sm transition-colors"
+                    >
+                        Visit BeFoundOnAI.com
+                    </a>
+                </div>
+
+                <!-- Platforms Covered -->
+                <div class="pt-4 border-t border-[#1E2026]">
+                    <div class="font-mono text-[11px] uppercase tracking-wider text-[#6B7280] mb-2.5">
+                        Platforms Covered
                     </div>
-                ))
-            }
+                    <div class="flex flex-wrap gap-2">
+                        {
+                            [
+                                "ChatGPT",
+                                "Claude",
+                                "Google Gemini",
+                                "Perplexity",
+                                "Grok",
+                                "Microsoft Copilot",
+                                "Google AI Overviews",
+                            ].map((p) => (
+                                <span class="px-3 py-1 rounded-lg bg-[#0D0F13] border border-[#23262F] font-mono text-xs text-[#D1D5DB]">
+                                    {p}
+                                </span>
+                            ))
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 5-Stage Framework -->
+        <div class="mt-12">
+            <div class="mb-6">
+                <div class="font-mono text-xs font-bold uppercase tracking-widest text-[#34D399]">
+                    Inside Be Found on AI
+                </div>
+                <h3 class="text-2xl font-extrabold tracking-tight text-[#F2F0EA] mt-1">
+                    The 5-Stage AI Visibility Framework
+                </h3>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4">
+                {
+                    bfoaiStages.map((st) => (
+                        <div class="atelier-card atelier-lift rounded-2xl p-5 flex flex-col gap-3">
+                            <span class="font-mono text-xs font-bold text-[#34D399]">
+                                {st.num}
+                            </span>
+                            <h4 class="text-base font-bold text-[#F2F0EA]">{st.title}</h4>
+                            <p class="text-xs sm:text-sm text-[#9CA3AF] leading-relaxed">
+                                {st.desc}
+                            </p>
+                        </div>
+                    ))
+                }
+            </div>
         </div>
     </section>
 
     <!-- Companion Podcast -->
-    <section class="py-14 border-t border-[#1E2026]">
+    <section class="py-12 border-t border-[#1E2026]">
         <div class="atelier-card rounded-2xl p-7 sm:p-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
             <div class="space-y-2 max-w-2xl">
                 <div class="font-mono text-xs font-bold uppercase tracking-widest text-[#E89B2D]">
                     Companion Podcast
                 </div>
-                <h2 class="text-2xl sm:text-3xl font-extrabold text-[#F2F0EA] tracking-tight">
+                <h3 class="text-2xl sm:text-3xl font-extrabold text-[#F2F0EA] tracking-tight">
                     Listen to the Be Found on AI Podcast
-                </h2>
+                </h3>
                 <p class="text-sm sm:text-base text-[#9CA3AF] leading-relaxed">
                     Ongoing conversations on AI search visibility, Answer Engine
                     Optimization, and how brands stay recommended as models evolve.
@@ -255,9 +467,9 @@ const relatedPosts = [
                 <div class="font-mono text-xs font-bold uppercase tracking-widest text-[#34D399]">
                     Keep Reading
                 </div>
-                <h2 class="text-2xl font-extrabold text-[#F2F0EA] mt-1">
+                <h3 class="text-2xl font-extrabold text-[#F2F0EA] mt-1">
                     Related Essays &amp; Simulators
-                </h2>
+                </h3>
             </div>
             <a href="/blog" class="font-mono text-xs font-bold text-[#E89B2D] hover:underline">
                 All Articles &rarr;

@@ -106,7 +106,10 @@ Steve has productized his expertise into proprietary frameworks designed for the
 
 ## Explore & Connect
 - **Home**: [Steve R Gibson — AI & Modern Marketing](https://stevergibson.com)
-- **Book**: [Be Found on AI: Master the New Rules of Discovery](https://stevergibson.com/book) (with Harsha K. Wijesooriya — [Amazon](https://www.amazon.com/Be-Found-AI-be-forgotten-ebook/dp/B0FPGJDFLK))
+- **Books**:
+  - [The Question Engine: From Keywords to ChatGPT — How Our Curiosity Built AI and How We Shape Its Future](https://stevergibson.com/book#the-question-engine) (Solo book, 283 pages, ISBN 979-8297559288 — [Paperback on Amazon](https://www.amazon.com/dp/B0FMQHXB41), [Kindle](https://www.amazon.com/dp/B0FMQG8ZHP))
+  - [Be Found on AI: Master the New Rules of Discovery](https://stevergibson.com/book#be-found-on-ai) (with Harsha K. Wijesooriya — [Amazon](https://www.amazon.com/Be-Found-AI-be-forgotten-ebook/dp/B0FPGJDFLK))
+  - [Amazon Author Page](https://www.amazon.com/Steve-R-Gibson/e/B0FMQR3ZRM)
 - **Blog**: [Interactive AI & Marketing Essays](https://stevergibson.com/blog)
 - **AI Lab**: [Applied AI Frameworks & Interactive Sandbox](https://stevergibson.com/ai)
 - **Now**: [What I'm Exploring Right Now](https://stevergibson.com/now)

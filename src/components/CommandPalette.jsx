@@ -3,7 +3,8 @@ import React, { useState, useEffect, useMemo, useRef } from 'react';
 const CORE_PAGES = [
     { title: 'Overview / Home', url: '/', group: 'Pages', tag: 'Home' },
     { title: 'All Essays & Interactive Labs (33)', url: '/blog', group: 'Pages', tag: 'Blog' },
-    { title: 'Book — Be Found on AI', url: '/book', group: 'Pages', tag: 'Book' },
+    { title: 'Book — The Question Engine (From Keywords to ChatGPT)', url: '/book#the-question-engine', group: 'Pages', tag: 'Book' },
+    { title: 'Book — Be Found on AI', url: '/book#be-found-on-ai', group: 'Pages', tag: 'Book' },
     { title: 'Applied AI Marketing Lab', url: '/ai', group: 'Pages', tag: 'Sandbox' },
     { title: 'Now — What I Am Exploring', url: '/now', group: 'Pages', tag: 'Now' },
     { title: 'About Me', url: '/know-me', group: 'Pages', tag: 'About' },

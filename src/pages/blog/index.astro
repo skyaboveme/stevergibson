@@ -5,64 +5,155 @@ import { getCollection } from "astro:content";
 const posts = (await getCollection("blog")).sort(
     (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
 );
+
+function categorize(post: any) {
+    const text = `${post.data.title} ${post.data.description} ${post.slug}`.toLowerCase();
+    const cats: string[] = [];
+    if (post.id.endsWith(".mdx")) cats.push("Interactive");
+    if (text.includes("agent") || text.includes("scout") || text.includes("robot") || text.includes("brain") || text.includes("llm") || text.includes("ai")) {
+        cats.push("AI & Agents");
+    }
+    if (text.includes("paid") || text.includes("pmax") || text.includes("google ads") || text.includes("bidding") || text.includes("programmatic") || text.includes("conversion") || text.includes("crm")) {
+        cats.push("Paid Media");
+    }
+    if (text.includes("seo") || text.includes("eeat") || text.includes("llm.txt") || text.includes("zero-click") || text.includes("invisible") || text.includes("discoverability")) {
+        cats.push("SEO & GEO");
+    }
+    if (cats.length === 0) cats.push("Strategy");
+    return cats;
+}
 ---
 
-<BaseLayout title="Blog | Steve R Gibson">
-    <section class="mb-12 text-center">
-        <h1
-            class="text-4xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-4"
-        >
-            Insights & Strategy
-        </h1>
-        <p class="text-lg text-slate-600 dark:text-slate-300 max-w-2xl mx-auto">
-            Thoughts on the evolution of digital marketing, AI automation, and
-            strategic growth.
-        </p>
+<BaseLayout
+    title="Blog | Steve R Gibson"
+    description="Interactive essays, simulators, and field notes on AI agents, scouts, paid media, and modern growth."
+>
+    <section class="mb-10 flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div>
+            <div class="font-mono text-xs font-bold uppercase tracking-widest text-[#34D399]">
+                Archive · {posts.length} Articles
+            </div>
+            <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-[#F2F0EA] mt-1.5">
+                Essays &amp; Interactive Labs
+            </h1>
+            <p class="text-base text-[#9CA3AF] max-w-2xl mt-2">
+                Field notes on AI agents, scouts, programmatic automation, and Answer Engine Optimization.
+            </p>
+        </div>
+
+        <!-- Instant Category Filter Chips -->
+        <div id="blog-filters" class="flex flex-wrap gap-1.5">
+            {
+                ["All", "Interactive", "AI & Agents", "Paid Media", "SEO & GEO"].map(
+                    (cat, idx) => (
+                        <button
+                            type="button"
+                            data-filter={cat}
+                            class:list={[
+                                "px-3 py-1.5 rounded-lg font-mono text-xs transition-colors cursor-pointer",
+                                idx === 0
+                                    ? "bg-[#E89B2D] text-[#0B0C0E] font-bold"
+                                    : "bg-[#121419] text-[#9CA3AF] border border-[#23262F] hover:text-[#F2F0EA]",
+                            ]}
+                        >
+                            {cat}
+                        </button>
+                    ),
+                )
+            }
+        </div>
     </section>
 
-    <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+    <div id="blog-grid" class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         {
-            posts.map((post) => (
-                <article class="bg-white dark:bg-slate-900 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-800 overflow-hidden hover:shadow-md transition-shadow">
-                    <a
-                        href={`/blog/${post.slug}/`}
-                        class="block h-full flex flex-col"
+            posts.map((post) => {
+                const cats = categorize(post);
+                const isInteractive = post.id.endsWith(".mdx");
+                return (
+                    <article
+                        data-cats={cats.join("|")}
+                        class="atelier-card atelier-lift rounded-2xl overflow-hidden group"
                     >
-                        {post.data.heroImage && (
-                            <img
-                                src={post.data.heroImage}
-                                alt={post.data.title}
-                                class="w-full h-48 object-cover"
-                            />
-                        )}
-                        <div class="p-6 flex-grow flex flex-col">
-                            <div class="flex items-center text-sm text-slate-500 mb-2">
-                                <time
-                                    datetime={post.data.pubDate.toISOString()}
-                                >
-                                    {post.data.pubDate.toLocaleDateString(
-                                        "en-us",
-                                        {
-                                            year: "numeric",
-                                            month: "short",
-                                            day: "numeric",
-                                        },
+                        <a
+                            href={`/blog/${post.slug}/`}
+                            class="h-full flex flex-col"
+                        >
+                            {post.data.heroImage && (
+                                <div class="overflow-hidden h-44 border-b border-[#1E2026] bg-[#0B0C0E]">
+                                    <img
+                                        src={post.data.heroImage}
+                                        alt={post.data.title}
+                                        loading="lazy"
+                                        class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500"
+                                    />
+                                </div>
+                            )}
+                            <div class="p-5 flex-grow flex flex-col">
+                                <div class="flex items-center justify-between gap-2 font-mono text-[11px] mb-2.5">
+                                    <time
+                                        datetime={post.data.pubDate.toISOString()}
+                                        class="text-[#6B7280]"
+                                    >
+                                        {post.data.pubDate.toLocaleDateString(
+                                            "en-us",
+                                            {
+                                                year: "numeric",
+                                                month: "short",
+                                                day: "numeric",
+                                            },
+                                        )}
+                                    </time>
+                                    {isInteractive && (
+                                        <span class="px-2 py-0.5 rounded bg-[#34D399]/10 border border-[#34D399]/30 text-[#34D399] font-bold">
+                                            INTERACTIVE
+                                        </span>
                                     )}
-                                </time>
+                                </div>
+                                <h2 class="text-lg font-bold text-[#F2F0EA] mb-2 line-clamp-2 group-hover:text-[#E89B2D] transition-colors leading-snug">
+                                    {post.data.title}
+                                </h2>
+                                <p class="text-[#9CA3AF] text-sm line-clamp-3 mb-4 flex-grow leading-relaxed">
+                                    {post.data.description}
+                                </p>
+                                <div class="font-mono text-xs font-bold text-[#E89B2D] mt-auto">
+                                    {isInteractive ? "Launch Essay & Lab" : "Read Article"} &rarr;
+                                </div>
                             </div>
-                            <h2 class="text-xl font-bold text-slate-900 dark:text-white mb-2 line-clamp-2">
-                                {post.data.title}
-                            </h2>
-                            <p class="text-slate-600 dark:text-slate-400 text-sm line-clamp-3 mb-4 flex-grow">
-                                {post.data.description}
-                            </p>
-                            <div class="text-blue-600 font-medium text-sm mt-auto">
-                                Read Article &rarr;
-                            </div>
-                        </div>
-                    </a>
-                </article>
-            ))
+                        </a>
+                    </article>
+                );
+            })
         }
     </div>
 </BaseLayout>
+
+<script>
+    function initBlogFilters() {
+        const container = document.getElementById("blog-filters");
+        const cards = document.querySelectorAll("#blog-grid article[data-cats]");
+        if (!container) return;
+
+        container.querySelectorAll("button[data-filter]").forEach((btn) => {
+            if (btn.getAttribute("data-bound")) return;
+            btn.setAttribute("data-bound", "1");
+            btn.addEventListener("click", () => {
+                const chosen = btn.getAttribute("data-filter") || "All";
+                container.querySelectorAll("button[data-filter]").forEach((b) => {
+                    const active = b.getAttribute("data-filter") === chosen;
+                    b.className = active
+                        ? "px-3 py-1.5 rounded-lg font-mono text-xs transition-colors cursor-pointer bg-[#E89B2D] text-[#0B0C0E] font-bold"
+                        : "px-3 py-1.5 rounded-lg font-mono text-xs transition-colors cursor-pointer bg-[#121419] text-[#9CA3AF] border border-[#23262F] hover:text-[#F2F0EA]";
+                });
+
+                cards.forEach((card) => {
+                    const cats = (card.getAttribute("data-cats") || "").split("|");
+                    const show = chosen === "All" || cats.includes(chosen);
+                    (card as HTMLElement).style.display = show ? "" : "none";
+                });
+            });
+        });
+    }
+
+    document.addEventListener("astro:page-load", initBlogFilters);
+    initBlogFilters();
+</script>

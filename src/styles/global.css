@@ -2,3 +2,146 @@
 @plugin "@tailwindcss/typography";
 
 @custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --atelier-bg: #0b0c0e;
+  --atelier-surface: #121419;
+  --atelier-surface-elevated: #171a21;
+  --atelier-inset: #0d0f13;
+  --atelier-border: #23262f;
+  --atelier-border-hover: #353a47;
+  --atelier-ink: #f2f0ea;
+  --atelier-muted: #9ca3af;
+  --atelier-subtle: #6b7280;
+  --atelier-amber: #e89b2d;
+  --atelier-sage: #34d399;
+}
+
+html {
+  background-color: var(--atelier-bg);
+  color: var(--atelier-ink);
+  font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+code, pre, .font-mono {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+/* Tactile hardware micro-grain background */
+.atelier-grain {
+  background-color: var(--atelier-bg);
+  background-image: radial-gradient(rgba(242, 240, 234, 0.032) 1px, transparent 0);
+  background-size: 20px 20px;
+}
+
+/* Precision brushed graphite card with cursor-following amber sheen */
+.atelier-card {
+  position: relative;
+  background-color: var(--atelier-surface);
+  border: 1px solid var(--atelier-border);
+  transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1), border-color 240ms ease, box-shadow 240ms ease;
+}
+
+.atelier-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 240ms ease;
+  background: radial-gradient(
+    280px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(232, 155, 45, 0.12),
+    transparent 68%
+  );
+}
+
+.atelier-card:hover {
+  border-color: rgba(232, 155, 45, 0.42);
+}
+
+.atelier-card:hover::before {
+  opacity: 1;
+}
+
+.atelier-lift:hover {
+  transform: translateY(-2px);
+}
+
+/* 3-Node Agent Swarm Brand Mark animation */
+@keyframes swarmNodeHop {
+  0%, 100% {
+    opacity: 0.28;
+    transform: scale(0.84);
+  }
+  33% {
+    opacity: 1;
+    transform: scale(1.22);
+  }
+}
+
+.swarm-node-1 {
+  transform-origin: 12px 4.5px;
+  animation: swarmNodeHop 1.9s ease-in-out infinite 0s;
+}
+.swarm-node-2 {
+  transform-origin: 19px 17.5px;
+  animation: swarmNodeHop 1.9s ease-in-out infinite 0.63s;
+}
+.swarm-node-3 {
+  transform-origin: 5px 17.5px;
+  animation: swarmNodeHop 1.9s ease-in-out infinite 1.26s;
+}
+
+/* Smooth continuous marquee ticker */
+@keyframes atelierMarquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.atelier-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: atelierMarquee 32s linear infinite;
+}
+
+.atelier-marquee-wrap:hover .atelier-marquee-track {
+  animation-play-state: paused;
+}
+
+/* Kinetic staggered entrance */
+@keyframes atelierRise {
+  0% {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.atelier-rise {
+  opacity: 0;
+  animation: atelierRise 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  animation-delay: var(--delay, 0ms);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .atelier-marquee-track,
+  .swarm-node-1,
+  .swarm-node-2,
+  .swarm-node-3 {
+    animation: none !important;
+  }
+  .atelier-rise {
+    opacity: 1;
+    animation: none !important;
+    transform: none !important;
+  }
+}

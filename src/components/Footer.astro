@@ -2,71 +2,37 @@
 const currentYear = new Date().getFullYear();
 ---
 
-<footer
-    class="py-8 px-4 text-center text-slate-500 text-sm mt-12 bg-slate-50 dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800"
->
-    <div class="max-w-5xl mx-auto flex flex-col items-center">
-        <p>&copy; {currentYear} Steve R Gibson · Exploring AI &amp; Modern Marketing.</p>
-        <div class="mt-4 flex flex-wrap justify-center gap-x-5 gap-y-2">
-            <a
-                href="https://github.com/skyaboveme"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="hover:text-slate-800 dark:hover:text-slate-200 transition-colors"
-            >
-                GitHub
-            </a>
-            <a
-                href="https://linkedin.com/in/stevergibson"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="hover:text-slate-800 dark:hover:text-slate-200 transition-colors"
-            >
-                LinkedIn
-            </a>
-            <a
-                href="/blog"
-                class="hover:text-slate-800 dark:hover:text-slate-200 transition-colors"
-            >
-                Blog
-            </a>
-            <a
-                href="/ai"
-                class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors font-medium"
-            >
-                AI Lab
-            </a>
-            <a
-                href="/know-me"
-                class="hover:text-slate-800 dark:hover:text-slate-200 transition-colors"
-            >
-                About
-            </a>
-            <a
-                href="/now"
-                class="hover:text-slate-800 dark:hover:text-slate-200 transition-colors"
-            >
-                Now
-            </a>
-            <a
-                href="/uses"
-                class="hover:text-slate-800 dark:hover:text-slate-200 transition-colors"
-            >
-                Uses
-            </a>
-            <a
-                href="/llms.txt"
-                target="_blank"
-                class="hover:text-slate-800 dark:hover:text-slate-200 transition-colors"
-            >
-                llms.txt
-            </a>
-            <a
-                href="/sitemap"
-                class="hover:text-slate-800 dark:hover:text-slate-200 transition-colors"
-            >
-                Site Map
-            </a>
+<footer class="mt-16 border-t border-[#1E2026] bg-[#0D0F13]">
+    <div
+        class="max-w-6xl mx-auto px-4 sm:px-8 py-10 flex flex-col sm:flex-row items-center justify-between gap-6 text-sm text-[#9CA3AF]"
+    >
+        <div class="flex items-center gap-3">
+            <svg viewBox="0 0 24 24" class="w-4 h-4 shrink-0" fill="none" aria-hidden="true">
+                <polygon
+                    points="12,4.5 19,17.5 5,17.5"
+                    stroke="#E89B2D"
+                    stroke-opacity="0.4"
+                    stroke-width="1.5"
+                ></polygon>
+                <circle cx="12" cy="4.5" r="2.2" fill="#E89B2D"></circle>
+                <circle cx="19" cy="17.5" r="2.2" fill="#E89B2D"></circle>
+                <circle cx="5" cy="17.5" r="2.2" fill="#E89B2D"></circle>
+            </svg>
+            <span class="font-mono text-xs text-[#9CA3AF]">
+                &copy; {currentYear} Steve R Gibson · AI &amp; Modern Marketing
+            </span>
+        </div>
+
+        <div class="flex flex-wrap justify-center gap-x-5 gap-y-2 text-xs font-mono">
+            <a href="https://github.com/skyaboveme" target="_blank" rel="noopener noreferrer" class="hover:text-[#E89B2D] transition-colors">GitHub</a>
+            <a href="https://linkedin.com/in/stevergibson" target="_blank" rel="noopener noreferrer" class="hover:text-[#E89B2D] transition-colors">LinkedIn</a>
+            <a href="/blog" class="hover:text-[#F2F0EA] transition-colors">Blog</a>
+            <a href="/ai" class="text-[#E89B2D] hover:underline">AI Lab</a>
+            <a href="/now" class="hover:text-[#F2F0EA] transition-colors">Now</a>
+            <a href="/uses" class="hover:text-[#F2F0EA] transition-colors">Uses</a>
+            <a href="/case-studies" class="hover:text-[#F2F0EA] transition-colors">Cases</a>
+            <a href="/llms.txt" target="_blank" class="hover:text-[#34D399] transition-colors">llms.txt</a>
+            <a href="/sitemap" class="hover:text-[#F2F0EA] transition-colors">Site Map</a>
         </div>
     </div>
 </footer>

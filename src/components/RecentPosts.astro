@@ -1,83 +1,90 @@
 ---
 import { getCollection } from "astro:content";
 
-const posts = (await getCollection("blog"))
-    .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
-    .slice(0, 6);
+const allPosts = (await getCollection("blog")).sort(
+    (a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
+);
+const posts = allPosts.slice(0, 6);
+const totalCount = allPosts.length;
 ---
 
-<section class="py-16 border-t border-slate-200/60 dark:border-slate-800/60">
-    <div class="flex justify-between items-end mb-10">
+<section class="py-16 border-t border-[#1E2026]">
+    <div class="flex flex-wrap justify-between items-end gap-4 mb-10">
         <div>
-            <span class="text-xs font-mono font-bold uppercase tracking-widest text-blue-600 dark:text-cyan-400">
-                Writing &amp; Interactive Labs
-            </span>
-            <h3 class="text-3xl font-extrabold text-slate-900 dark:text-white mt-1 mb-2 tracking-tight">
+            <div class="font-mono text-xs font-bold uppercase tracking-widest text-[#34D399]">
+                Essays &amp; Interactive Simulators
+            </div>
+            <h2 class="text-3xl font-extrabold tracking-tight text-[#F2F0EA] mt-1.5">
                 Latest on AI &amp; Marketing
-            </h3>
-            <p class="text-slate-600 dark:text-slate-400">
-                Interactive essays, charts, and field notes on AI agents, scouts, and engineered growth.
+            </h2>
+            <p class="text-sm sm:text-base text-[#9CA3AF] mt-1.5">
+                Deep dives, live charts, and field notes on autonomous agents, scouts, and engineered growth.
             </p>
         </div>
         <a
             href="/blog"
-            class="text-blue-600 dark:text-cyan-400 hover:text-blue-700 font-semibold hidden sm:block shrink-0"
+            class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-[#121419] border border-[#23262F] hover:border-[#E89B2D]/60 text-xs font-mono font-bold text-[#E89B2D] transition-colors"
         >
-            View All Articles &rarr;
+            All {totalCount} Articles &rarr;
         </a>
     </div>
 
-    <div class="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
+    <div class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
         {
-            posts.map((post) => (
-                <article class="bg-white dark:bg-slate-900 rounded-2xl shadow-sm border border-slate-200 dark:border-slate-800 overflow-hidden hover:shadow-md transition-shadow group">
-                    <a
-                        href={`/blog/${post.slug}/`}
-                        class="block h-full flex flex-col"
-                    >
-                        {post.data.heroImage && (
-                            <div class="overflow-hidden h-48">
-                                <img
-                                    src={post.data.heroImage}
-                                    alt={post.data.title}
-                                    class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-300"
-                                />
-                            </div>
-                        )}
-                        <div class="p-6 flex-grow flex flex-col">
-                            <div class="flex items-center text-sm text-slate-500 mb-2">
-                                <time
-                                    datetime={post.data.pubDate.toISOString()}
-                                >
-                                    {post.data.pubDate.toLocaleDateString(
-                                        "en-us",
-                                        {
-                                            year: "numeric",
-                                            month: "short",
-                                            day: "numeric",
-                                        },
+            posts.map((post) => {
+                const isInteractive = post.id.endsWith(".mdx");
+                return (
+                    <article class="atelier-card atelier-lift rounded-2xl overflow-hidden group">
+                        <a
+                            href={`/blog/${post.slug}/`}
+                            class="h-full flex flex-col"
+                        >
+                            {post.data.heroImage && (
+                                <div class="overflow-hidden h-44 border-b border-[#1E2026] bg-[#0B0C0E]">
+                                    <img
+                                        src={post.data.heroImage}
+                                        alt={post.data.title}
+                                        loading="lazy"
+                                        class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500"
+                                    />
+                                </div>
+                            )}
+                            <div class="p-5 flex-grow flex flex-col">
+                                <div class="flex items-center justify-between gap-2 font-mono text-[11px] mb-2.5">
+                                    <time
+                                        datetime={post.data.pubDate.toISOString()}
+                                        class="text-[#6B7280]"
+                                    >
+                                        {post.data.pubDate.toLocaleDateString(
+                                            "en-us",
+                                            {
+                                                year: "numeric",
+                                                month: "short",
+                                                day: "numeric",
+                                            },
+                                        )}
+                                    </time>
+                                    {isInteractive && (
+                                        <span class="px-2 py-0.5 rounded bg-[#34D399]/10 border border-[#34D399]/30 text-[#34D399] font-bold">
+                                            INTERACTIVE
+                                        </span>
                                     )}
-                                </time>
+                                </div>
+                                <h3 class="text-lg font-bold text-[#F2F0EA] mb-2 line-clamp-2 group-hover:text-[#E89B2D] transition-colors leading-snug">
+                                    {post.data.title}
+                                </h3>
+                                <p class="text-[#9CA3AF] text-sm line-clamp-3 mb-4 flex-grow leading-relaxed">
+                                    {post.data.description}
+                                </p>
+                                <div class="font-mono text-xs font-bold text-[#E89B2D] mt-auto flex items-center gap-1.5">
+                                    <span>{isInteractive ? "Launch Essay & Lab" : "Read Article"}</span>
+                                    <span class="group-hover:translate-x-1 transition-transform">&rarr;</span>
+                                </div>
                             </div>
-                            <h2 class="text-xl font-bold text-slate-900 dark:text-white mb-2 line-clamp-2 group-hover:text-blue-600 transition-colors">
-                                {post.data.title}
-                            </h2>
-                            <p class="text-slate-600 dark:text-slate-400 text-sm line-clamp-3 mb-4 flex-grow">
-                                {post.data.description}
-                            </p>
-                            <div class="text-blue-600 font-medium text-sm mt-auto">
-                                Read Article &rarr;
-                            </div>
-                        </div>
-                    </a>
-                </article>
-            ))
+                        </a>
+                    </article>
+                );
+            })
         }
-    </div>
-
-    <div class="mt-8 text-center sm:hidden">
-        <a href="/blog" class="text-blue-600 hover:text-blue-700 font-medium">
-            View All Articles &rarr;
-        </a>
     </div>
 </section>

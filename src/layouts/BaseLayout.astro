@@ -2,20 +2,35 @@
 import "../styles/global.css";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
-
+import CommandPalette from "../components/CommandPalette.jsx";
 import { ClientRouter } from "astro:transitions";
+import { getCollection } from "astro:content";
 
 interface Props {
     title: string;
     description?: string;
     schema?: Record<string, any>;
+    fullBleedTop?: boolean;
 }
 
 const {
     title,
-    description = "Steve R Gibson — Essays, experiments, and interactive labs on AI marketing, autonomous agents, and modern growth systems.",
+    description = "Steve R Gibson — Obsidian Atelier for AI marketing, autonomous agents, scouts, and live field notes.",
     schema,
+    fullBleedTop = false,
 } = Astro.props;
+
+const allPosts = (await getCollection("blog"))
+    .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
+    .map((p) => ({
+        title: p.data.title,
+        slug: p.slug,
+        date: p.data.pubDate.toLocaleDateString("en-us", {
+            month: "short",
+            day: "numeric",
+            year: "numeric",
+        }),
+    }));
 
 const pathname = Astro.url.pathname;
 const segments = pathname.split("/").filter(Boolean);
@@ -90,6 +105,14 @@ const finalSchema = {
         <link rel="icon" type="image/png" href="/SteveRGibsonlogo.png" />
         <meta name="generator" content={Astro.generator} />
 
+        <!-- Typography: Plus Jakarta Sans + JetBrains Mono -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+            rel="stylesheet"
+        />
+
         <!-- Open Graph / LinkedIn -->
         <meta property="og:type" content="website" />
         <meta property="og:url" content={Astro.url} />
@@ -113,6 +136,7 @@ const finalSchema = {
         <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
 
         <title>{title}</title>
+
         <!-- Google tag (gtag.js) -->
         <script
             type="text/partytown"
@@ -125,7 +149,6 @@ const finalSchema = {
                 dataLayer.push(arguments);
             }
             gtag("js", new Date());
-
             gtag("config", "G-22JL77H4DR");
         </script>
         <ClientRouter />
@@ -135,43 +158,69 @@ const finalSchema = {
         />
     </head>
     <body
-        class="bg-white dark:bg-slate-950 text-slate-800 dark:text-slate-200 min-h-screen flex flex-col font-sans antialiased"
+        class="atelier-grain text-[#F2F0EA] min-h-screen flex flex-col antialiased selection:bg-[#E89B2D]/30 selection:text-[#F2F0EA]"
     >
         <Header />
-        <main class="flex-grow w-full max-w-5xl mx-auto px-4 sm:px-8 py-8">
+        <slot name="top-strip" />
+        <main
+            class:list={[
+                "flex-grow w-full max-w-6xl mx-auto px-4 sm:px-8",
+                fullBleedTop ? "pb-12 pt-4" : "py-10",
+            ]}
+        >
             <slot />
         </main>
         <Footer />
-        <script>
-            // Scroll Reveal Observer
-            const revealObserver = new IntersectionObserver(
-                (entries) => {
-                    entries.forEach((entry) => {
-                        if (entry.isIntersecting) {
-                            entry.target.classList.add("visible");
-                            revealObserver.unobserve(entry.target);
-                        }
-                    });
-                },
-                { threshold: 0.1 },
-            );
+        <CommandPalette client:load posts={allPosts} />
 
-            // Observe all elements with .reveal class
-            // Use MutationObserver to handle client-side navigation updates if needed,
-            // or re-run on astro:page-load
-            document.addEventListener("astro:page-load", () => {
+        <script>
+            function initAtelierEffects() {
+                // Cursor-tracking amber sheen for .atelier-card surfaces
+                document.querySelectorAll(".atelier-card").forEach((card) => {
+                    if (card.getAttribute("data-spotlight-bound")) return;
+                    card.setAttribute("data-spotlight-bound", "1");
+                    card.addEventListener("mousemove", (e) => {
+                        const rect = card.getBoundingClientRect();
+                        const me = e as MouseEvent;
+                        (card as HTMLElement).style.setProperty(
+                            "--mx",
+                            `${me.clientX - rect.left}px`,
+                        );
+                        (card as HTMLElement).style.setProperty(
+                            "--my",
+                            `${me.clientY - rect.top}px`,
+                        );
+                    });
+                });
+
+                // Scroll Reveal Observer
+                const revealObserver = new IntersectionObserver(
+                    (entries) => {
+                        entries.forEach((entry) => {
+                            if (entry.isIntersecting) {
+                                entry.target.classList.add("visible");
+                                revealObserver.unobserve(entry.target);
+                            }
+                        });
+                    },
+                    { threshold: 0.08 },
+                );
+
                 document.querySelectorAll(".reveal").forEach((el) => {
                     revealObserver.observe(el);
                 });
-            });
+            }
+
+            document.addEventListener("astro:page-load", initAtelierEffects);
+            initAtelierEffects();
         </script>
         <style is:global>
             .reveal {
                 opacity: 0;
-                transform: translateY(20px);
+                transform: translateY(18px);
                 transition:
-                    opacity 0.8s ease-out,
-                    transform 0.8s ease-out;
+                    opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
+                    transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
             }
             .reveal.visible {
                 opacity: 1;

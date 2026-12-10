@@ -5,515 +5,402 @@ import profileImage from "../assets/profile.jpg";
 import careerImage from "../assets/stevergibsoncareer.jpg";
 import Testimonials from "../components/Testimonials.astro";
 import RecentPosts from "../components/RecentPosts.astro";
-import CampaignIntelligenceFeed from "../components/CampaignIntelligenceFeed.jsx";
-import UpdatesTab from "../components/UpdatesTab.jsx";
-import { getEntry } from "astro:content";
+import DigestMarquee from "../components/DigestMarquee.jsx";
+import MarketingBrainCanvas from "../components/MarketingBrainCanvas.jsx";
+import DailyDigestLog from "../components/DailyDigestLog.jsx";
+import digestData from "../data/digest.json";
+import { getCollection } from "astro:content";
 
-const pageTitle = "Steve R Gibson — AI Marketing & Autonomous Systems";
+const allPosts = await getCollection("blog");
+const postCount = allPosts.length;
+
+const pageTitle = "Steve R Gibson — AI Marketing, Agents & Live Field Notes";
 const pageDescription =
-	"Steve R Gibson's personal hub for AI marketing, autonomous agents, scouts, bots, Answer Engine Optimization, and engineered growth systems.";
-
-const nowData = await getEntry("now", "current");
+    "Steve R Gibson's Obsidian Atelier: interactive essays, autonomous agents, scouts, bots, Answer Engine Optimization, and a live Daily Work Digest.";
 ---
 
-<BaseLayout title={pageTitle} description={pageDescription}>
-	<!-- Quick Cycling Updates Tab -->
-	<section class="pt-16 sm:pt-20 pb-2">
-		<UpdatesTab client:load />
-	</section>
+<BaseLayout title={pageTitle} description={pageDescription} fullBleedTop={true}>
+    <!-- Continuous Daily Work Digest Telemetry Stream -->
+    <DigestMarquee client:load slot="top-strip" />
 
-	<!-- Personal & AI Marketing Hero -->
-	<section
-		class="flex flex-col-reverse sm:flex-row items-center justify-between gap-10 py-10 sm:py-16"
-	>
-		<div class="flex-1 space-y-6 text-center sm:text-left">
-			<div
-				class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-500/10 border border-blue-500/25 text-xs font-mono font-bold uppercase tracking-wider text-blue-600 dark:text-cyan-400"
-			>
-				<span class="relative flex h-2 w-2">
-					<span
-						class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75"
-					></span>
-					<span
-						class="relative inline-flex rounded-full h-2 w-2 bg-cyan-500"
-					></span>
-				</span>
-				AI Marketing · Agents · Building in Public
-			</div>
+    <!-- Precision Instrument Hero + Live Daily Digest -->
+    <section class="py-10 sm:py-14 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Left Column: Identity + Oscilloscope + Telemetry -->
+        <div class="lg:col-span-7 space-y-6">
+            <div
+                class="atelier-rise flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-[#34D399]"
+                style="--delay: 0ms"
+            >
+                <span class="w-2 h-2 rounded-full bg-[#34D399]"></span>
+                <span>SYSTEM ONLINE · DAILY DIGEST SYNCED {digestData.lastSynced.toUpperCase()}</span>
+            </div>
 
-			<h1
-				class="text-5xl sm:text-6xl md:text-7xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-[1.05]"
-			>
-				Hi, I’m <span
-					class="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-cyan-500 to-indigo-500"
-					>Steve Gibson</span
-				>.
-			</h1>
+            <h1
+                class="atelier-rise text-4xl sm:text-5xl lg:text-[54px] font-extrabold tracking-[-0.03em] leading-[1.05] text-[#F2F0EA]"
+                style="--delay: 70ms"
+            >
+                Engineered AI marketing, autonomous agents, and live field notes.
+            </h1>
 
-			<p
-				class="text-xl sm:text-2xl font-semibold text-slate-700 dark:text-slate-200 max-w-2xl mx-auto sm:mx-0 leading-snug"
-			>
-				Exploring where AI, autonomous agents, and modern marketing collide.
-			</p>
+            <p
+                class="atelier-rise text-base sm:text-lg text-[#9CA3AF] leading-relaxed max-w-2xl"
+                style="--delay: 130ms"
+            >
+                I’m Steve Gibson. After 15+ years scaling digital growth for national
+                brands, I spend my days building multi-agent workflows, always-on
+                market scouts, Answer Engine Optimization systems, and interactive
+                labs—updated automatically from my daily work digest.
+            </p>
 
-			<p
-				class="text-base sm:text-lg text-slate-600 dark:text-slate-400 leading-relaxed max-w-xl mx-auto sm:mx-0"
-			>
-				I’ve spent 15+ years scaling digital growth for national brands—and now I’m
-				obsessed with what comes next: multi-agent workflows, always-on market
-				scouts, Answer Engine Optimization (GEO), and closed-loop CRM intelligence.
-				This is where I share what I’m building, testing, and learning with the
-				garage door up.
-			</p>
+            <div
+                class="atelier-rise flex flex-wrap items-center gap-3 pt-1"
+                style="--delay: 180ms"
+            >
+                <a
+                    href="/blog"
+                    class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#E89B2D] hover:bg-[#f0a83e] text-[#0B0C0E] font-bold text-sm transition-colors"
+                >
+                    <span>Explore {postCount} Essays</span>
+                    <span aria-hidden="true">&rarr;</span>
+                </a>
+                <a
+                    href="/ai"
+                    class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#121419] border border-[#23262F] hover:border-[#E89B2D]/60 text-[#F2F0EA] font-semibold text-sm transition-colors"
+                >
+                    Enter AI Lab
+                </a>
+                <a
+                    href="/know-me"
+                    class="inline-flex items-center px-3 py-3 text-sm font-medium text-[#9CA3AF] hover:text-[#F2F0EA] transition-colors"
+                >
+                    About Me
+                </a>
+            </div>
 
-			<div
-				class="flex flex-wrap gap-3.5 justify-center sm:justify-start pt-2"
-			>
-				<a
-					href="/blog"
-					class="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-base font-bold text-white bg-blue-600 hover:bg-blue-700 rounded-xl shadow-lg shadow-blue-600/20 transition-all hover:-translate-y-0.5"
-				>
-					Read the Blog <span aria-hidden="true">&rarr;</span>
-				</a>
-				<a
-					href="/ai"
-					class="inline-flex items-center justify-center gap-2 px-6 py-3.5 text-base font-bold text-slate-800 dark:text-slate-100 bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 hover:border-blue-500 dark:hover:border-cyan-500 rounded-xl shadow-sm transition-all hover:-translate-y-0.5"
-				>
-					Explore AI Lab
-				</a>
-				<a
-					href="/know-me"
-					class="inline-flex items-center justify-center px-5 py-3.5 text-base font-semibold text-slate-600 dark:text-slate-300 hover:text-blue-600 dark:hover:text-cyan-400 transition-colors"
-				>
-					About Me
-				</a>
-			</div>
+            <!-- Live 60 FPS Precision Oscilloscope -->
+            <div class="atelier-rise pt-1" style="--delay: 230ms">
+                <MarketingBrainCanvas client:load />
+            </div>
 
-			<div
-				class="pt-6 mt-6 flex flex-wrap justify-center sm:justify-start gap-x-8 gap-y-3 border-t border-slate-200 dark:border-slate-800 text-sm text-slate-500 dark:text-slate-400"
-			>
-				<div class="flex items-center gap-2">
-					<span class="font-mono font-bold text-slate-900 dark:text-white">15+ yrs</span>
-					<span>in digital growth</span>
-				</div>
-				<div class="flex items-center gap-2">
-					<span class="font-mono font-bold text-slate-900 dark:text-white">$90M+</span>
-					<span>media scaled</span>
-				</div>
-				<div class="flex items-center gap-2">
-					<span class="font-mono font-bold text-cyan-600 dark:text-cyan-400">AI-First</span>
-					<span>agents, scouts &amp; GEO</span>
-				</div>
-			</div>
-		</div>
+            <!-- 3 Tactile Telemetry Counters -->
+            <div
+                class="atelier-rise grid grid-cols-3 gap-3"
+                style="--delay: 290ms"
+            >
+                <a
+                    href="/blog"
+                    class="atelier-card atelier-lift rounded-xl p-4 block"
+                >
+                    <div class="font-mono text-[11px] uppercase tracking-wider text-[#6B7280]">
+                        Published Essays
+                    </div>
+                    <div class="font-mono text-2xl font-bold text-[#F2F0EA] mt-1 tabular-nums">
+                        {postCount}
+                    </div>
+                </a>
+                <a
+                    href="/ai"
+                    class="atelier-card atelier-lift rounded-xl p-4 block"
+                >
+                    <div class="font-mono text-[11px] uppercase tracking-wider text-[#6B7280]">
+                        Interactive Labs
+                    </div>
+                    <div class="font-mono text-2xl font-bold text-[#E89B2D] mt-1 tabular-nums">
+                        14
+                    </div>
+                </a>
+                <a
+                    href="#daily-digest"
+                    class="atelier-card atelier-lift rounded-xl p-4 block"
+                >
+                    <div class="font-mono text-[11px] uppercase tracking-wider text-[#6B7280]">
+                        Digest Sync
+                    </div>
+                    <div class="font-mono text-2xl font-bold text-[#34D399] mt-1">
+                        AUTO
+                    </div>
+                </a>
+            </div>
+        </div>
 
-		<div class="flex-shrink-0 w-48 h-48 sm:w-72 sm:h-72 relative">
-			<div
-				class="absolute -inset-2 rounded-full bg-gradient-to-tr from-blue-600/30 via-cyan-500/25 to-violet-600/30 blur-2xl"
-			>
-			</div>
-			<Image
-				src={profileImage}
-				alt="Steve R Gibson"
-				class="relative rounded-full object-cover w-full h-full shadow-2xl border-4 border-white dark:border-slate-800"
-				width={320}
-				height={320}
-			/>
-		</div>
-	</section>
+        <!-- Right Column: Live Daily Work Digest Log -->
+        <div class="lg:col-span-5 atelier-rise" style="--delay: 160ms">
+            <DailyDigestLog client:load />
+        </div>
+    </section>
 
-	<!-- Live AI Intelligence Feed -->
-	<section class="mb-16">
-		<CampaignIntelligenceFeed client:load />
-	</section>
+    <!-- Latest Essays & Interactive Simulators -->
+    <RecentPosts />
 
-	<!-- Latest Writing & Interactive AI Series (Front & Center) -->
-	<RecentPosts />
+    <!-- The Operating System (AI Marketing Architecture) -->
+    <section id="playbook" class="py-16 border-t border-[#1E2026]">
+        <div class="mb-10">
+            <div class="font-mono text-xs font-bold uppercase tracking-widest text-[#34D399]">
+                Architecture
+            </div>
+            <h2 class="text-3xl font-extrabold tracking-tight text-[#F2F0EA] mt-1.5">
+                How I Build AI-First Marketing Systems
+            </h2>
+            <p class="text-sm sm:text-base text-[#9CA3AF] mt-1.5 max-w-2xl">
+                Moving past one-off chat prompts into persistent systems—always-on
+                scouts, CRM-connected bidding loops, and machine-legible brands.
+            </p>
+        </div>
 
-	<!-- Current Focus (Now Preview) -->
-	{
-		nowData && (
-			<section class="my-16">
-				<div class="bg-gradient-to-br from-slate-50 to-white dark:from-slate-900 dark:to-slate-950 rounded-3xl p-8 sm:p-10 border border-slate-200 dark:border-slate-800 shadow-sm relative overflow-hidden">
-					<div class="relative z-10">
-						<div class="flex items-center justify-between mb-8">
-							<div class="flex items-center gap-3">
-								<span class="relative flex h-3 w-3">
-									<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-400 opacity-75" />
-									<span class="relative inline-flex rounded-full h-3 w-3 bg-cyan-500" />
-								</span>
-								<h2 class="text-xs font-mono font-bold tracking-widest text-blue-600 dark:text-cyan-400 uppercase">
-									What I’m Exploring Right Now
-								</h2>
-							</div>
-							<a
-								href="/now"
-								class="text-sm font-semibold text-slate-600 dark:text-slate-300 hover:text-blue-600 dark:hover:text-cyan-400 transition-colors"
-							>
-								See Full /now &rarr;
-							</a>
-						</div>
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+            <!-- Agents, Bots & Scouts -->
+            <div class="lg:col-span-8 atelier-card rounded-2xl p-7 sm:p-8 flex flex-col justify-between gap-6">
+                <div class="space-y-3">
+                    <div class="font-mono text-xs font-bold uppercase tracking-wider text-[#E89B2D]">
+                        01 · Autonomous Operations
+                    </div>
+                    <h3 class="text-2xl font-bold text-[#F2F0EA] tracking-tight">
+                        Agents, Bots &amp; Always-On Market Scouts
+                    </h3>
+                    <p class="text-sm sm:text-base text-[#9CA3AF] leading-relaxed">
+                        Markets move too fast for manual Monday checks. I wire tiered AI
+                        fleets where Scouts watch competitors, SERPs, and funnel drift 24/7,
+                        Agents reason over CRM truth, and Bots handle data hygiene and
+                        precision execution.
+                    </p>
+                </div>
 
-						<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-							{nowData.data.focus_items
-								.slice(0, 3)
-								.map((item: any) => (
-									<div class="group p-5 rounded-2xl bg-white/80 dark:bg-slate-950/60 border border-slate-200/70 dark:border-slate-800/80">
-										<div class="text-2xl mb-3 group-hover:scale-110 transition-transform duration-300 origin-left">
-											{item.emoji}
-										</div>
-										<h3 class="font-bold text-slate-900 dark:text-white mb-2">
-											{item.title}
-										</h3>
-										<p
-											class="text-sm text-slate-600 dark:text-slate-400 leading-relaxed"
-											set:html={item.description}
-										/>
-									</div>
-								))}
-						</div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+                    <a
+                        href="/blog/automation-via-ai-agents/"
+                        class="p-3.5 rounded-xl bg-[#0D0F13] border border-[#1E2026] hover:border-[#E89B2D]/60 transition-colors flex items-center justify-between text-[#D1D5DB] hover:text-[#F2F0EA]"
+                    >
+                        <span>Agentic Automation Loops</span>
+                        <span class="font-mono text-[#E89B2D]">&rarr;</span>
+                    </a>
+                    <a
+                        href="/blog/bots-and-scouts-always-on-intelligence/"
+                        class="p-3.5 rounded-xl bg-[#0D0F13] border border-[#1E2026] hover:border-[#34D399]/60 transition-colors flex items-center justify-between text-[#D1D5DB] hover:text-[#F2F0EA]"
+                    >
+                        <span>Bots &amp; Scouts Playbook</span>
+                        <span class="font-mono text-[#34D399]">&rarr;</span>
+                    </a>
+                    <a
+                        href="/blog/the-future-of-ai-autonomous-ecosystems/"
+                        class="p-3.5 rounded-xl bg-[#0D0F13] border border-[#1E2026] hover:border-[#E89B2D]/60 transition-colors flex items-center justify-between text-[#D1D5DB] hover:text-[#F2F0EA]"
+                    >
+                        <span>Agent-to-Agent Economy</span>
+                        <span class="font-mono text-[#E89B2D]">&rarr;</span>
+                    </a>
+                    <a
+                        href="/blog/marketing-brain/"
+                        class="p-3.5 rounded-xl bg-[#0D0F13] border border-[#1E2026] hover:border-[#34D399]/60 transition-colors flex items-center justify-between text-[#D1D5DB] hover:text-[#F2F0EA]"
+                    >
+                        <span>Building a Marketing Brain</span>
+                        <span class="font-mono text-[#34D399]">&rarr;</span>
+                    </a>
+                </div>
+            </div>
 
-						<div class="mt-6 pt-5 border-t border-slate-200/70 dark:border-slate-800 flex justify-between items-center text-xs font-mono text-slate-400">
-							<span>Last updated: {nowData.data.updatedAt}</span>
-							<span>Working with the garage door up</span>
-						</div>
-					</div>
-				</div>
-			</section>
-		)
-	}
+            <!-- AI Lab Card -->
+            <div class="lg:col-span-4 atelier-card rounded-2xl p-7 sm:p-8 flex flex-col justify-between gap-6 bg-[#151820]">
+                <div class="space-y-3">
+                    <div class="font-mono text-xs font-bold uppercase tracking-wider text-[#34D399]">
+                        02 · Interactive Sandbox
+                    </div>
+                    <h3 class="text-2xl font-bold text-[#F2F0EA] tracking-tight">
+                        Applied AI Marketing Lab
+                    </h3>
+                    <p class="text-sm text-[#9CA3AF] leading-relaxed">
+                        Poke at the Thinking Terminal, query my Agent Swarm, run the
+                        Audience Simulator, and explore Answer Engine Optimization (GEO)
+                        blueprints.
+                    </p>
+                </div>
+                <a
+                    href="/ai"
+                    class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-[#E89B2D] hover:bg-[#f0a83e] text-[#0B0C0E] font-bold text-sm transition-colors w-full sm:w-fit"
+                >
+                    <span>Launch AI Lab</span>
+                    <span aria-hidden="true">&rarr;</span>
+                </a>
+            </div>
 
-	<!-- AI Marketing Focus Bento (Replaces Resume Competencies) -->
-	<section
-		id="ai-marketing"
-		class="py-16 border-t border-slate-200/60 dark:border-slate-800/60"
-	>
-		<div class="mb-10 sm:mb-12">
-			<span
-				class="text-xs font-mono font-bold uppercase tracking-widest text-blue-600 dark:text-cyan-400"
-			>
-				The Playbook
-			</span>
-			<h3
-				class="text-3xl md:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight mt-1"
-			>
-				How I Think About AI &amp; Marketing
-			</h3>
-			<p
-				class="mt-3 text-lg text-slate-600 dark:text-slate-400 max-w-2xl"
-			>
-				Moving past generic prompts to build real systems—autonomous scouts,
-				CRM-fed bidding engines, and machine-legible brands.
-			</p>
-		</div>
+            <!-- Tools & Protocols Stack -->
+            <div class="lg:col-span-12 atelier-card rounded-2xl p-7 sm:p-8">
+                <div class="flex flex-wrap items-center justify-between gap-4 mb-5">
+                    <div>
+                        <div class="font-mono text-xs font-bold uppercase tracking-wider text-[#9CA3AF]">
+                            03 · Stack &amp; Protocols
+                        </div>
+                        <h3 class="text-xl font-bold text-[#F2F0EA] mt-1">
+                            Systems I Wire Together Daily
+                        </h3>
+                    </div>
+                    <a
+                        href="/uses"
+                        class="font-mono text-xs font-bold text-[#E89B2D] hover:underline"
+                    >
+                        Full /uses Setup &rarr;
+                    </a>
+                </div>
+                <div class="flex flex-wrap gap-2">
+                    {
+                        [
+                            "AI Agents & Swarms",
+                            "Model Context Protocol (MCP)",
+                            "Answer Engine Optimization (GEO)",
+                            "llms.txt & JSON-LD",
+                            "Google Ads & PMax",
+                            "CRM Offline Signal Loops",
+                            "GA4 & Server-Side Events",
+                            "DV360 & Programmatic",
+                            "Meta Ads",
+                            "Amazon DSP",
+                            "BigQuery & SQL",
+                            "Cloudflare Workers & Astro",
+                        ].map((item) => (
+                            <span class="px-3.5 py-1.5 rounded-lg bg-[#0D0F13] border border-[#23262F] font-mono text-xs text-[#D1D5DB]">
+                                {item}
+                            </span>
+                        ))
+                    }
+                </div>
+            </div>
+        </div>
+    </section>
 
-		<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-			<!-- Agents, Bots & Scouts -->
-			<div
-				class="md:col-span-2 group overflow-hidden bg-slate-50 dark:bg-slate-900/50 p-8 sm:p-10 rounded-3xl border border-slate-200/70 dark:border-slate-800/70 hover:border-cyan-500/40 transition-all duration-300 relative"
-			>
-				<div
-					class="absolute top-0 right-0 w-64 h-64 bg-cyan-500/5 rounded-full blur-3xl -mr-20 -mt-20 group-hover:bg-cyan-500/10 transition-colors"
-				>
-				</div>
-				<span
-					class="inline-block text-xs font-mono font-bold uppercase tracking-wider text-cyan-600 dark:text-cyan-400 mb-3 relative z-10"
-				>
-					Autonomous Operations
-				</span>
-				<h4
-					class="font-bold text-2xl mb-4 text-slate-900 dark:text-white relative z-10"
-				>
-					Agents, Bots &amp; Always-On Market Scouts
-				</h4>
-				<p
-					class="text-slate-600 dark:text-slate-300 leading-relaxed mb-6 relative z-10"
-				>
-					Modern marketing moves too fast for manual Monday-morning checks. I design
-					tiered AI fleets where Scouts monitor competitors, AI citations, and funnel
-					anomalies 24/7, Agents synthesize CRM truth, and Bots handle data hygiene
-					and rapid execution.
-				</p>
-				<div
-					class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm font-medium text-slate-700 dark:text-slate-300 relative z-10"
-				>
-					<a
-						href="/blog/automation-via-ai-agents/"
-						class="p-3.5 rounded-xl bg-white dark:bg-slate-950/70 border border-slate-200 dark:border-slate-800 hover:border-blue-500 transition-colors flex items-center justify-between"
-					>
-						<span>Agentic Automation Loops</span>
-						<span class="text-blue-500">&rarr;</span>
-					</a>
-					<a
-						href="/blog/bots-and-scouts-always-on-intelligence/"
-						class="p-3.5 rounded-xl bg-white dark:bg-slate-950/70 border border-slate-200 dark:border-slate-800 hover:border-cyan-500 transition-colors flex items-center justify-between"
-					>
-						<span>Bots &amp; Scouts Playbook</span>
-						<span class="text-cyan-500">&rarr;</span>
-					</a>
-					<a
-						href="/blog/crm-powered-paid-search/"
-						class="p-3.5 rounded-xl bg-white dark:bg-slate-950/70 border border-slate-200 dark:border-slate-800 hover:border-blue-500 transition-colors flex items-center justify-between"
-					>
-						<span>CRM-Powered Paid Search</span>
-						<span class="text-blue-500">&rarr;</span>
-					</a>
-					<a
-						href="/blog/the-future-of-ai-autonomous-ecosystems/"
-						class="p-3.5 rounded-xl bg-white dark:bg-slate-950/70 border border-slate-200 dark:border-slate-800 hover:border-violet-500 transition-colors flex items-center justify-between"
-					>
-						<span>The Agent-to-Agent Economy</span>
-						<span class="text-violet-500">&rarr;</span>
-					</a>
-				</div>
-			</div>
+    <!-- Backstory + Portrait -->
+    <section id="about" class="py-16 border-t border-[#1E2026]">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-6 space-y-5">
+                <div class="flex items-center gap-4">
+                    <Image
+                        src={profileImage}
+                        alt="Steve R Gibson"
+                        width={72}
+                        height={72}
+                        class="w-16 h-16 rounded-2xl object-cover border border-[#2C303C]"
+                    />
+                    <div>
+                        <div class="font-mono text-xs font-bold uppercase tracking-widest text-[#34D399]">
+                            The Backstory
+                        </div>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#F2F0EA]">
+                            From $90M+ Ad Portfolios to AI-Native Systems
+                        </h2>
+                    </div>
+                </div>
 
-			<!-- AI Lab Spotlight -->
-			<div
-				class="md:col-span-1 group overflow-hidden bg-gradient-to-br from-blue-600 via-indigo-700 to-slate-900 p-8 sm:p-10 rounded-3xl shadow-lg hover:shadow-blue-500/25 transition-all duration-300 text-white relative flex flex-col justify-between"
-			>
-				<div class="relative z-10">
-					<span
-						class="inline-block px-2.5 py-1 rounded-full bg-white/15 text-[11px] font-mono font-bold uppercase tracking-wider mb-5"
-					>
-						Interactive Sandbox
-					</span>
-					<h4 class="font-bold text-2xl mb-3">
-						Applied AI Marketing Lab
-					</h4>
-					<p class="text-blue-100 leading-relaxed text-sm sm:text-base">
-						Test the Thinking Terminal, query my Agent Swarm, run the Audience
-						Simulator, and explore GEO / Answer Engine Optimization frameworks.
-					</p>
-				</div>
-				<a
-					href="/ai"
-					class="mt-8 relative z-10 inline-flex items-center gap-2 text-sm font-bold bg-white text-blue-700 px-5 py-2.5 rounded-full w-fit hover:bg-blue-50 transition-colors shadow"
-				>
-					Enter AI Lab <span aria-hidden="true">&rarr;</span>
-				</a>
-			</div>
+                <p class="text-sm sm:text-base text-[#D1D5DB] leading-relaxed">
+                    Before AI agents existed, I spent over a decade running search, video,
+                    and programmatic portfolios for national brands including
+                    <strong class="text-[#F2F0EA]">Hyundai, Kia, Genesis, Mazda, and Best Western</strong>—and
+                    engineering full-funnel AI growth loops at
+                    <strong class="text-[#F2F0EA]">Fullman Firm</strong>.
+                </p>
+                <p class="text-sm sm:text-base text-[#9CA3AF] leading-relaxed">
+                    One truth held across every channel: the teams that win aren’t pushing
+                    buttons faster—they’re engineering cleaner feedback loops. Today, AI lets
+                    marketers turn those loops into autonomous software.
+                </p>
 
-			<!-- Tools & Systems I Build With -->
-			<div
-				class="md:col-span-3 bg-white dark:bg-slate-900/30 p-8 sm:p-10 rounded-3xl border border-slate-200/70 dark:border-slate-800/70"
-			>
-				<div class="flex flex-wrap items-center justify-between gap-4 mb-6">
-					<div>
-						<h4 class="font-bold text-xl sm:text-2xl text-slate-900 dark:text-white">
-							Tools, Models &amp; Marketing Stack
-						</h4>
-						<p class="text-sm text-slate-500 dark:text-slate-400 mt-1">
-							The platforms and protocols I connect to turn noisy signals into growth.
-						</p>
-					</div>
-					<a
-						href="/uses"
-						class="text-sm font-semibold text-blue-600 dark:text-cyan-400 hover:underline"
-					>
-						See Full /uses Setup &rarr;
-					</a>
-				</div>
-				<div class="flex flex-wrap gap-2.5">
-					{
-						[
-							"AI Agents & Swarms",
-							"Model Context Protocol (MCP)",
-							"Answer Engine Optimization (GEO)",
-							"llms.txt & JSON-LD",
-							"Google Ads & PMax",
-							"CRM Signal Loops",
-							"GA4 & Offline Conversions",
-							"DV360 & Programmatic",
-							"Meta Ads",
-							"Amazon DSP",
-							"BigQuery & SQL",
-							"Feed-Driven DCO",
-						].map((tech) => (
-							<span class="px-4 py-2 bg-slate-100 dark:bg-slate-800/90 text-slate-700 dark:text-slate-300 rounded-xl font-medium text-sm border border-slate-200/70 dark:border-slate-700/60">
-								{tech}
-							</span>
-						))
-					}
-				</div>
-			</div>
-		</div>
-	</section>
+                <div class="flex flex-wrap gap-3 pt-2">
+                    <a
+                        href="/know-me"
+                        class="px-4 py-2.5 rounded-xl bg-[#F2F0EA] text-[#0B0C0E] font-bold text-xs font-mono uppercase tracking-wider hover:opacity-90 transition-opacity"
+                    >
+                        More About Me &rarr;
+                    </a>
+                    <a
+                        href="/case-studies"
+                        class="px-4 py-2.5 rounded-xl bg-[#121419] border border-[#23262F] hover:border-[#E89B2D]/60 text-[#D1D5DB] font-mono text-xs uppercase tracking-wider transition-colors"
+                    >
+                        Case Studies
+                    </a>
+                    <a
+                        href="/growth"
+                        class="px-4 py-2.5 rounded-xl bg-[#121419] border border-[#23262F] hover:border-[#34D399]/60 text-[#D1D5DB] font-mono text-xs uppercase tracking-wider transition-colors"
+                    >
+                        Growth Calculator
+                    </a>
+                </div>
+            </div>
 
-	<!-- Personal Story Snapshot (Replaces 4-Card Resume Wall) -->
-	<section
-		id="about"
-		class="py-16 border-t border-slate-200/60 dark:border-slate-800/60"
-	>
-		<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-			<div class="lg:col-span-6 space-y-5">
-				<span
-					class="text-xs font-mono font-bold uppercase tracking-widest text-blue-600 dark:text-cyan-400"
-				>
-					The Backstory
-				</span>
-				<h3
-					class="text-3xl md:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight"
-				>
-					From $90M+ Ad Portfolios to AI-Native Marketing
-				</h3>
-				<p class="text-slate-600 dark:text-slate-300 leading-relaxed">
-					Before AI agents existed, I spent over a decade running large-scale search,
-					video, and programmatic engines for brands like <strong>Hyundai, Kia,
-					Genesis, Mazda, and Best Western</strong>—and leading full-funnel digital
-					growth and AI audience systems at <strong>Fullman Firm</strong>.
-				</p>
-				<p class="text-slate-600 dark:text-slate-400 leading-relaxed">
-					Along the way, one pattern kept repeating: the teams that win aren’t the
-					ones pushing buttons the fastest—they’re the ones engineering better
-					feedback loops. Today, AI lets marketers turn that philosophy into live,
-					self-improving software.
-				</p>
-				<div class="flex flex-wrap gap-3 pt-2">
-					<a
-						href="/know-me"
-						class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-slate-900 dark:bg-white text-white dark:text-slate-950 font-bold text-sm hover:opacity-90 transition-opacity"
-					>
-						More About Me &rarr;
-					</a>
-					<a
-						href="/case-studies"
-						class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 font-semibold text-sm hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors"
-					>
-						Selected Case Studies
-					</a>
-					<a
-						href="/growth"
-						class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 font-semibold text-sm hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors"
-					>
-						Growth Calculator
-					</a>
-				</div>
-			</div>
+            <div class="lg:col-span-6">
+                <div class="atelier-card rounded-2xl p-2 overflow-hidden">
+                    <Image
+                        src={careerImage}
+                        alt="Steve R Gibson — Marketing & AI Journey"
+                        class="rounded-xl w-full object-cover"
+                    />
+                </div>
+            </div>
+        </div>
+    </section>
 
-			<div class="lg:col-span-6">
-				<Image
-					src={careerImage}
-					alt="Steve R Gibson — Marketing & AI Journey"
-					class="rounded-2xl shadow-xl w-full object-cover border border-slate-200/70 dark:border-slate-800"
-				/>
-			</div>
-		</div>
-	</section>
+    <!-- Featured Media -->
+    <section id="media" class="py-16 border-t border-[#1E2026]">
+        <div class="mb-8">
+            <div class="font-mono text-xs font-bold uppercase tracking-widest text-[#E89B2D]">
+                Talks &amp; Dispatches
+            </div>
+            <h3 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#F2F0EA] mt-1">
+                Featured Video
+            </h3>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            {
+                [
+                    { id: "908wbHu_o7o", title: "Featured Video 1" },
+                    { id: "X-N-imlJC5E", title: "Featured Video 2" },
+                    { id: "4lL5AEfupFQ", title: "Featured Video 3" },
+                    { id: "NMo4RfQ4aXY", title: "Featured Video 4" },
+                ].map((vid) => (
+                    <div class="atelier-card aspect-video rounded-2xl overflow-hidden">
+                        <iframe
+                            class="w-full h-full"
+                            src={`https://www.youtube.com/embed/${vid.id}`}
+                            srcdoc={`<style>*{padding:0;margin:0;overflow:hidden}html,body{height:100%}img,span{position:absolute;width:100%;top:0;bottom:0;margin:auto;object-fit:cover}span{height:48px;width:68px;border-radius:12px;background:rgba(11,12,14,0.85);border:1px solid rgba(232,155,45,0.6);text-align:center;font:20px/48px sans-serif;color:#E89B2D;transition:all 0.2s ease;display:flex;align-items:center;justify-content:center}a:hover span{background:#E89B2D;color:#0B0C0E;transform:scale(1.05)}</style><a href=https://www.youtube.com/embed/${vid.id}?autoplay=1><img src=https://img.youtube.com/vi/${vid.id}/hqdefault.jpg alt='${vid.title}'><span>▶</span></a>`}
+                            title={vid.title}
+                            loading="lazy"
+                            frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen
+                        />
+                    </div>
+                ))
+            }
+        </div>
+    </section>
 
-	<!-- Featured Media Section -->
-	<section
-		id="media"
-		class="py-12 border-t border-slate-200 dark:border-slate-800"
-	>
-		<div class="mb-6">
-			<span
-				class="text-xs font-mono font-bold uppercase tracking-widest text-blue-600 dark:text-cyan-400"
-			>
-				Talks &amp; Videos
-			</span>
-			<h3 class="text-2xl sm:text-3xl font-bold mt-1 text-slate-900 dark:text-white">
-				Featured Media
-			</h3>
-		</div>
-		<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-			<!-- Video 1 -->
-			<div
-				class="aspect-video rounded-xl overflow-hidden shadow-lg bg-slate-100 dark:bg-slate-900 border border-slate-200/50 dark:border-slate-800/50 group"
-			>
-				<iframe
-					class="w-full h-full"
-					src="https://www.youtube.com/embed/908wbHu_o7o"
-					srcdoc="<style>*{padding:0;margin:0;overflow:hidden}html,body{height:100%}img,span{position:absolute;width:100%;top:0;bottom:0;margin:auto;object-fit:cover}span{height:48px;width:68px;border-radius:12px;background:rgba(0,0,0,0.8);text-align:center;font:24px/48px sans-serif;color:white;transition:all 0.2s ease;display:flex;align-items:center;justify-content:center}a:hover span{background:#f00;transform:scale(1.05)}</style><a href=https://www.youtube.com/embed/908wbHu_o7o?autoplay=1><img src=https://img.youtube.com/vi/908wbHu_o7o/hqdefault.jpg alt='Video'><span>▶</span></a>"
-					title="Featured Video 1"
-					loading="lazy"
-					frameborder="0"
-					allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-					allowfullscreen></iframe>
-			</div>
-			<!-- Video 2 -->
-			<div
-				class="aspect-video rounded-xl overflow-hidden shadow-lg bg-slate-100 dark:bg-slate-900 border border-slate-200/50 dark:border-slate-800/50 group"
-			>
-				<iframe
-					class="w-full h-full"
-					src="https://www.youtube.com/embed/X-N-imlJC5E"
-					srcdoc="<style>*{padding:0;margin:0;overflow:hidden}html,body{height:100%}img,span{position:absolute;width:100%;top:0;bottom:0;margin:auto;object-fit:cover}span{height:48px;width:68px;border-radius:12px;background:rgba(0,0,0,0.8);text-align:center;font:24px/48px sans-serif;color:white;transition:all 0.2s ease;display:flex;align-items:center;justify-content:center}a:hover span{background:#f00;transform:scale(1.05)}</style><a href=https://www.youtube.com/embed/X-N-imlJC5E?autoplay=1><img src=https://img.youtube.com/vi/X-N-imlJC5E/hqdefault.jpg alt='Video'><span>▶</span></a>"
-					title="Featured Video 2"
-					loading="lazy"
-					frameborder="0"
-					allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-					allowfullscreen></iframe>
-			</div>
-			<!-- Video 3 -->
-			<div
-				class="aspect-video rounded-xl overflow-hidden shadow-lg bg-slate-100 dark:bg-slate-900 border border-slate-200/50 dark:border-slate-800/50 group"
-			>
-				<iframe
-					class="w-full h-full"
-					src="https://www.youtube.com/embed/4lL5AEfupFQ"
-					srcdoc="<style>*{padding:0;margin:0;overflow:hidden}html,body{height:100%}img,span{position:absolute;width:100%;top:0;bottom:0;margin:auto;object-fit:cover}span{height:48px;width:68px;border-radius:12px;background:rgba(0,0,0,0.8);text-align:center;font:24px/48px sans-serif;color:white;transition:all 0.2s ease;display:flex;align-items:center;justify-content:center}a:hover span{background:#f00;transform:scale(1.05)}</style><a href=https://www.youtube.com/embed/4lL5AEfupFQ?autoplay=1><img src=https://img.youtube.com/vi/4lL5AEfupFQ/hqdefault.jpg alt='Video'><span>▶</span></a>"
-					title="Featured Video 3"
-					loading="lazy"
-					frameborder="0"
-					allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-					allowfullscreen></iframe>
-			</div>
-			<!-- Video 4 -->
-			<div
-				class="aspect-video rounded-xl overflow-hidden shadow-lg bg-slate-100 dark:bg-slate-900 border border-slate-200/50 dark:border-slate-800/50 group"
-			>
-				<iframe
-					class="w-full h-full"
-					src="https://www.youtube.com/embed/NMo4RfQ4aXY"
-					srcdoc="<style>*{padding:0;margin:0;overflow:hidden}html,body{height:100%}img,span{position:absolute;width:100%;top:0;bottom:0;margin:auto;object-fit:cover}span{height:48px;width:68px;border-radius:12px;background:rgba(0,0,0,0.8);text-align:center;font:24px/48px sans-serif;color:white;transition:all 0.2s ease;display:flex;align-items:center;justify-content:center}a:hover span{background:#f00;transform:scale(1.05)}</style><a href=https://www.youtube.com/embed/NMo4RfQ4aXY?autoplay=1><img src=https://img.youtube.com/vi/NMo4RfQ4aXY/hqdefault.jpg alt='Video'><span>▶</span></a>"
-					title="Featured Video 4"
-					loading="lazy"
-					frameborder="0"
-					allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-					allowfullscreen></iframe>
-			</div>
-		</div>
-	</section>
+    <!-- Peer Notes -->
+    <Testimonials />
 
-	<!-- Peer Notes / Testimonials -->
-	<Testimonials />
-
-	<!-- Friendly Connect Section -->
-	<section
-		id="contact"
-		class="py-16 px-6 text-center bg-slate-50 dark:bg-slate-900 rounded-3xl border border-slate-200 dark:border-slate-800 my-12"
-	>
-		<span
-			class="text-xs font-mono font-bold uppercase tracking-widest text-blue-600 dark:text-cyan-400"
-		>
-			Say Hello
-		</span>
-		<h3 class="text-3xl font-extrabold mt-2 mb-4 text-slate-900 dark:text-white">
-			Let’s Talk AI &amp; Marketing
-		</h3>
-		<p
-			class="text-base sm:text-lg text-slate-600 dark:text-slate-300 mb-8 max-w-2xl mx-auto leading-relaxed"
-		>
-			Always up for trading notes on AI agents, autonomous workflows, Answer
-			Engine Optimization, or whatever growth experiment you’re building next.
-			Drop me an email or connect on LinkedIn.
-		</p>
-		<div class="flex flex-wrap justify-center items-center gap-4">
-			<a
-				href="mailto:steve@stevergibson.com"
-				class="inline-flex items-center justify-center px-8 py-3.5 text-base font-bold text-white bg-blue-600 hover:bg-blue-700 rounded-full shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-0.5"
-			>
-				Email Me
-			</a>
-			<a
-				class="inline-flex items-center justify-center px-7 py-3.5 text-base font-bold text-white rounded-full bg-[#0A66C2] hover:opacity-90 transition-all transform hover:-translate-y-0.5 shadow-md"
-				href="https://www.linkedin.com/in/stevergibson/"
-				target="_blank"
-				rel="noopener noreferrer"
-			>
-				Connect on LinkedIn
-			</a>
-		</div>
-	</section>
+    <!-- Let's Talk -->
+    <section id="contact" class="py-12">
+        <div class="atelier-card rounded-3xl p-8 sm:p-12 text-center space-y-5">
+            <div class="font-mono text-xs font-bold uppercase tracking-widest text-[#34D399]">
+                Open Channel
+            </div>
+            <h3 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-[#F2F0EA]">
+                Let’s Talk AI &amp; Modern Marketing
+            </h3>
+            <p class="text-sm sm:text-base text-[#9CA3AF] max-w-xl mx-auto leading-relaxed">
+                Always glad to trade notes on autonomous agents, always-on market scouts,
+                Answer Engine Optimization, or whatever experiment you’re running next.
+            </p>
+            <div class="flex flex-wrap justify-center items-center gap-3 pt-2">
+                <a
+                    href="mailto:steve@stevergibson.com"
+                    class="px-7 py-3.5 rounded-xl bg-[#E89B2D] hover:bg-[#f0a83e] text-[#0B0C0E] font-bold text-sm transition-colors"
+                >
+                    steve@stevergibson.com
+                </a>
+                <a
+                    href="https://www.linkedin.com/in/stevergibson/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="px-7 py-3.5 rounded-xl bg-[#0D0F13] border border-[#23262F] hover:border-[#E89B2D]/60 text-[#F2F0EA] font-semibold text-sm transition-colors"
+                >
+                    Connect on LinkedIn &rarr;
+                </a>
+            </div>
+        </div>
+    </section>
 </BaseLayout>

@@ -1,197 +1,193 @@
 ---
+const pathname = Astro.url.pathname;
 
+const navLinks = [
+    { label: "Overview", href: "/" },
+    { label: "Blog", href: "/blog" },
+    { label: "AI Lab", href: "/ai" },
+    { label: "Now", href: "/now" },
+    { label: "About", href: "/know-me" },
+];
+
+const isActive = (href: string) => {
+    if (href === "/") return pathname === "/";
+    return pathname.startsWith(href);
+};
 ---
 
-<!-- Placeholder to prevent layout shift if needed, but since it's fixed, we rely on padding in body -->
 <header
-  id="floating-header"
-  class="fixed top-6 left-1/2 -translate-x-1/2 z-50 w-auto max-w-[95vw] sm:max-w-3xl transition-all duration-300"
+    id="atelier-header"
+    class="sticky top-0 z-50 w-full bg-[#0B0C0E]/85 backdrop-blur-xl border-b border-[#1E2026]"
 >
-  <div
-    class="bg-white/70 dark:bg-slate-900/70 backdrop-blur-xl border border-white/20 dark:border-slate-700/50 shadow-2xl dark:shadow-blue-900/20 py-3 px-4 sm:px-8 rounded-full flex items-center justify-between gap-4 sm:gap-8"
-  >
-    <!-- Mobile Menu Button -->
-    <button
-      id="mobile-menu-btn"
-      class="md:hidden p-2 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors shrink-0"
-      aria-label="Toggle menu"
+    <div
+        class="max-w-6xl mx-auto px-4 sm:px-8 h-16 flex items-center justify-between gap-4"
     >
-      <svg
-        xmlns="http://www.w3.org/2000/svg"
-        class="h-5 w-5"
-        fill="none"
-        viewBox="0 0 24 24"
-        stroke="currentColor"
-      >
-        <path
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          stroke-width="2"
-          d="M4 6h16M4 12h16M4 18h16"></path>
-      </svg>
-    </button>
-
-    <!-- Mobile Brand Label -->
-    <a
-      href="/"
-      class="md:hidden text-sm font-bold tracking-tight text-slate-900 dark:text-white pr-2"
-    >
-      Steve Gibson
-    </a>
-
-    <!-- Desktop Nav -->
-    <nav class="hidden md:block">
-      <ul
-        class="flex space-x-6 text-sm font-semibold items-center text-slate-700 dark:text-slate-300"
-      >
-        <li>
-          <a
+        <!-- Brand Mark: 3-Node Agent Swarm (#3) + Name -->
+        <a
             href="/"
-            class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
-            >Home</a
-          >
-        </li>
-        <li>
-          <a
-            href="/know-me"
-            class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
-            >About</a
-          >
-        </li>
-        <li>
-          <a
-            href="/blog"
-            class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
-            >Blog</a
-          >
-        </li>
-        <li>
-          <a
-            href="/now"
-            class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors"
-            >Now</a
-          >
-        </li>
-        <li>
-          <a
-            href="/ai"
-            class="hover:text-blue-500 transition-colors font-bold text-blue-600 dark:text-blue-400 flex items-center gap-1"
-          >
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              width="14"
-              height="14"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              ><path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z"></path></svg
+            class="inline-flex items-center gap-3 group shrink-0"
+            aria-label="Steve Gibson Home"
+        >
+            <span
+                class="w-8 h-8 rounded-lg bg-[#121419] border border-[#23262F] group-hover:border-[#E89B2D]/60 flex items-center justify-center transition-colors"
             >
-            AI Lab
-          </a>
-        </li>
-      </ul>
-    </nav>
-  </div>
+                <svg
+                    viewBox="0 0 24 24"
+                    class="w-5 h-5"
+                    fill="none"
+                    aria-hidden="true"
+                >
+                    <polygon
+                        points="12,4.5 19,17.5 5,17.5"
+                        stroke="#E89B2D"
+                        stroke-opacity="0.35"
+                        stroke-width="1.4"
+                    ></polygon>
+                    <circle
+                        cx="12"
+                        cy="4.5"
+                        r="2.6"
+                        fill="#E89B2D"
+                        class="swarm-node-1"></circle>
+                    <circle
+                        cx="19"
+                        cy="17.5"
+                        r="2.6"
+                        fill="#E89B2D"
+                        class="swarm-node-2"></circle>
+                    <circle
+                        cx="5"
+                        cy="17.5"
+                        r="2.6"
+                        fill="#E89B2D"
+                        class="swarm-node-3"></circle>
+                </svg>
+            </span>
+            <span class="flex flex-col leading-none">
+                <span
+                    class="text-sm font-extrabold tracking-tight text-[#F2F0EA] group-hover:text-white transition-colors"
+                >
+                    STEVE GIBSON
+                </span>
+                <span
+                    class="font-mono text-[10px] uppercase tracking-widest text-[#9CA3AF] mt-0.5"
+                >
+                    AI // MARKETING
+                </span>
+            </span>
+        </a>
 
-  <!-- Mobile Menu Dropdown (Glassmorphic) -->
-  <nav
-    id="mobile-menu"
-    class="hidden md:hidden absolute top-full left-0 right-0 mt-4 bg-white/90 dark:bg-slate-900/90 backdrop-blur-xl border border-white/20 dark:border-slate-700/50 rounded-2xl shadow-2xl p-4 origin-top transition-transform"
-  >
-    <ul
-      class="flex flex-col space-y-3 text-sm font-semibold text-slate-700 dark:text-slate-300"
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-1" aria-label="Main">
+            {
+                navLinks.map((link) => {
+                    const active = isActive(link.href);
+                    return (
+                        <a
+                            href={link.href}
+                            class:list={[
+                                "px-3.5 py-2 rounded-lg text-sm font-medium transition-colors",
+                                active
+                                    ? "text-[#F2F0EA] bg-[#171A21] border border-[#272B36]"
+                                    : "text-[#9CA3AF] hover:text-[#F2F0EA] hover:bg-[#121419] border border-transparent",
+                            ]}
+                        >
+                            {link.label}
+                        </a>
+                    );
+                })
+            }
+        </nav>
+
+        <!-- Right Utility: Cmd+K Search + Mobile Menu -->
+        <div class="flex items-center gap-2">
+            <button
+                id="cmdk-trigger"
+                type="button"
+                aria-label="Open command search"
+                class="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-[#121419] border border-[#23262F] hover:border-[#E89B2D]/60 text-xs font-mono text-[#9CA3AF] hover:text-[#F2F0EA] transition-colors cursor-pointer"
+            >
+                <span class="hidden sm:inline">Search</span>
+                <kbd
+                    class="px-1.5 py-0.5 rounded bg-[#0B0C0E] border border-[#23262F] text-[10px] text-[#E89B2D] font-bold"
+                    >⌘K</kbd
+                >
+            </button>
+
+            <button
+                id="mobile-menu-btn"
+                type="button"
+                class="md:hidden p-2 rounded-lg bg-[#121419] border border-[#23262F] text-[#D1D5DB] hover:border-[#E89B2D]/50 transition-colors cursor-pointer"
+                aria-label="Toggle menu"
+            >
+                <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="h-5 w-5"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                >
+                    <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M4 7h16M4 12h16M4 17h16"></path>
+                </svg>
+            </button>
+        </div>
+    </div>
+
+    <!-- Mobile Dropdown -->
+    <nav
+        id="mobile-menu"
+        class="hidden md:hidden border-t border-[#1E2026] bg-[#0F1115] px-4 py-4"
+        aria-label="Mobile"
     >
-      <li>
-        <a
-          href="/"
-          class="block px-4 py-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-colors"
-          >Home</a
-        >
-      </li>
-      <li>
-        <a
-          href="/know-me"
-          class="block px-4 py-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-colors"
-          >About Me</a
-        >
-      </li>
-      <li>
-        <a
-          href="/blog"
-          class="block px-4 py-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-colors"
-          >Blog</a
-        >
-      </li>
-      <li>
-        <a
-          href="/now"
-          class="block px-4 py-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-colors"
-          >Now</a
-        >
-      </li>
-      <li>
-        <a
-          href="/case-studies"
-          class="block px-4 py-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg transition-colors"
-          >Case Studies</a
-        >
-      </li>
-      <li>
-        <a
-          href="/ai"
-          class="block px-4 py-2 bg-blue-50 dark:bg-blue-900/20 text-blue-600 dark:text-blue-400 rounded-lg transition-colors mt-2"
-          >✦ AI Marketing Lab</a
-        >
-      </li>
-    </ul>
-  </nav>
+        <ul class="space-y-1">
+            {
+                [
+                    ...navLinks,
+                    { label: "Case Studies", href: "/case-studies" },
+                    { label: "Uses & Stack", href: "/uses" },
+                ].map((link) => (
+                    <li>
+                        <a
+                            href={link.href}
+                            class="block px-3 py-2.5 rounded-lg text-sm font-medium text-[#D1D5DB] hover:bg-[#171A21] hover:text-[#F2F0EA] transition-colors"
+                        >
+                            {link.label}
+                        </a>
+                    </li>
+                ))
+            }
+        </ul>
+    </nav>
 </header>
 
 <script>
-  // Mobile Menu Toggle logic
-  const btn = document.getElementById("mobile-menu-btn");
-  const menu = document.getElementById("mobile-menu");
+    function bindHeader() {
+        const btn = document.getElementById("mobile-menu-btn");
+        const menu = document.getElementById("mobile-menu");
+        const cmdk = document.getElementById("cmdk-trigger");
 
-  if (btn && menu) {
-    btn.addEventListener("click", () => {
-      menu.classList.toggle("hidden");
-    });
+        if (btn && menu && !btn.getAttribute("data-bound")) {
+            btn.setAttribute("data-bound", "1");
+            btn.addEventListener("click", () => {
+                menu.classList.toggle("hidden");
+            });
+            menu.querySelectorAll("a").forEach((a) => {
+                a.addEventListener("click", () => menu.classList.add("hidden"));
+            });
+        }
 
-    // Close menu when clicking a link
-    menu.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", () => {
-        menu.classList.add("hidden");
-      });
-    });
-  }
-
-  // Optional: Hide header on scroll down, show on scroll up for a cleaner reading experience
-  let lastScroll = 0;
-  const header = document.getElementById("floating-header");
-
-  window.addEventListener("scroll", () => {
-    if (!header) return;
-    const currentScroll = window.pageYOffset;
-
-    if (currentScroll <= 0) {
-      header.style.transform = "translate(-50%, 0)";
-      return;
+        if (cmdk && !cmdk.getAttribute("data-bound")) {
+            cmdk.setAttribute("data-bound", "1");
+            cmdk.addEventListener("click", () => {
+                window.dispatchEvent(new CustomEvent("open-command-palette"));
+            });
+        }
     }
 
-    if (
-      currentScroll > lastScroll &&
-      !menu?.classList.contains("hidden") === false
-    ) {
-      // Scroll down & menu closed -> hide
-      header.style.transform = "translate(-50%, -150%)";
-    } else {
-      // Scroll up -> show
-      header.style.transform = "translate(-50%, 0)";
-    }
-
-    lastScroll = currentScroll;
-  });
+    document.addEventListener("astro:page-load", bindHeader);
+    bindHeader();
 </script>

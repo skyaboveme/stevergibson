@@ -47,18 +47,18 @@ const schema = {
 >
     <!-- Reading Progress Bar -->
     <div
-        class="fixed top-0 left-0 w-full z-50 h-1 bg-transparent pointer-events-none"
+        class="fixed top-0 left-0 w-full z-[60] h-[3px] bg-transparent pointer-events-none"
     >
         <div
             id="reading-progress"
-            class="h-full bg-blue-600 w-0 transition-all duration-150 ease-out"
+            class="h-full bg-[#E89B2D] w-0 transition-all duration-150 ease-out"
         >
         </div>
     </div>
 
-    <article class="max-w-4xl mx-auto py-8 relative">
+    <article class="max-w-4xl mx-auto py-6 relative">
         <header class="max-w-3xl mx-auto mb-10 text-center">
-            <div class="text-sm text-slate-500 mb-4">
+            <div class="font-mono text-xs uppercase tracking-widest text-[#34D399] mb-3">
                 <time datetime={post.data.pubDate.toISOString()}>
                     {
                         post.data.pubDate.toLocaleDateString("en-us", {
@@ -70,7 +70,7 @@ const schema = {
                 </time>
             </div>
             <h1
-                class="text-4xl md:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-white mb-6 leading-tight"
+                class="text-3xl sm:text-4xl md:text-5xl font-extrabold tracking-tight text-[#F2F0EA] mb-6 leading-tight"
             >
                 {post.data.title}
             </h1>

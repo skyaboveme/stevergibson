@@ -1,0 +1,77 @@
+{
+  "lastSynced": "Dec 9, 2026",
+  "source": "Gmail Daily Work Digest",
+  "days": [
+    {
+      "date": "Dec 9, 2026",
+      "iso": "2026-12-09",
+      "label": "Today",
+      "mood": "Shipping fast",
+      "headline": "Meta glasses field notes, automated community site & AI paid search efficiency",
+      "items": [
+        {
+          "tag": "GEAR",
+          "text": "Just got the Meta glasses — testing hands-free AI voice capture for daily work notes."
+        },
+        {
+          "tag": "SHIPPED",
+          "text": "Automated an entire community site end-to-end with scheduled scouts and content pipelines."
+        },
+        {
+          "tag": "TOKENS",
+          "text": "Running low on Grokbot tokens — and I'm on the Ultra plan."
+        },
+        {
+          "tag": "AI OPS",
+          "text": "CRM-connected paid search loop cut cost-per-signed-client by 16% MoM while holding value steady."
+        },
+        {
+          "tag": "WRITING",
+          "text": "Published 5 interactive AI essays with live agent, scout, and economy simulators."
+        }
+      ]
+    },
+    {
+      "date": "Dec 8, 2026",
+      "iso": "2026-12-08",
+      "label": "Dec 8",
+      "mood": "Systems build",
+      "headline": "Multi-agent scout relay & Answer Engine Optimization audits",
+      "items": [
+        {
+          "tag": "AGENTS",
+          "text": "Wired Scout → Agent → Bot relay patterns for automated market and funnel anomaly detection."
+        },
+        {
+          "tag": "PAID MEDIA",
+          "text": "Refined offline conversion signal weighting between high-intent Search and Performance Max."
+        },
+        {
+          "tag": "GEO",
+          "text": "Audited llms.txt and JSON-LD machine legibility across buyer-stage AI queries."
+        }
+      ]
+    },
+    {
+      "date": "Dec 7, 2026",
+      "iso": "2026-12-07",
+      "label": "Dec 7",
+      "mood": "Deep research",
+      "headline": "Browser-native agent simulators & MCP guardrail experiments",
+      "items": [
+        {
+          "tag": "LAB",
+          "text": "Built interactive Observe → Plan → Act → Verify loop simulators directly in Astro + React."
+        },
+        {
+          "tag": "AI OPS",
+          "text": "Monthly cost-per-acquisition trending 35%+ below prior-month baseline through value-based bidding."
+        },
+        {
+          "tag": "MCP",
+          "text": "Tested read-only Model Context Protocol guardrails for live analytics and CRM telemetry."
+        }
+      ]
+    }
+  ]
+}

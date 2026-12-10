@@ -1,16 +1,16 @@
-# Steve R Gibson - Marketing Director
+# Steve R Gibson - AI Marketing & Autonomous Systems
 
-## Professional Summary
-Marketing Director with 15+ years of experience leading integrated, cross-functional, multi-channel growth for national brands and high-growth organizations. Steve specializes in connecting customer insight to positioning, messaging, and full-funnel execution across Search, Paid Social, Programmatic, and YouTube. His approach is backed by rigorous measurement, forecasting, and continuous testing, ensuring data-driven success.
+## About Steve
+Steve R Gibson explores the intersection of artificial intelligence, autonomous agents, and modern full-funnel marketing. Backed by 15+ years scaling digital growth for national brands across Search, Paid Social, Programmatic, and YouTube, he builds and writes about multi-agent workflows, always-on market scouts, Answer Engine Optimization (GEO), and CRM-connected measurement systems.
 
-## Core Competencies
-- **Strategic Leadership**: Integrated Marketing Strategy, Brand Strategy & Positioning, Revenue Operations (RevOps), GTM and Campaign Planning, Team Leadership (15+ person teams), Budget Ownership ($90MM+), Full Funnel Growth.
-- **Technical & Analytics**: Google Ads (PMax), DV360, Meta Ads, Amazon DSP, GA4, GTM, Looker Studio, SQL & BigQuery, LLM Optimization, AI Integration.
+## Core Focus Areas
+- **AI Marketing & Autonomous Systems**: Multi-agent orchestration, Scouts & Bots fleets, Model Context Protocol (MCP), Answer Engine Optimization (GEO), `llms.txt`, and closed-loop CRM signal pipelines.
+- **Growth & Analytics Stack**: Google Ads (PMax), DV360, Meta Ads, Amazon DSP, GA4, GTM, Looker Studio, SQL & BigQuery, Offline Conversion Tracking.
 
-## Currently Working On (Feb 2026)
-- **Machines Talking to Machines**: Building MCP (Machine Context Protocol) architectures where AI agents collaborate directly.
-- **Ecommerce AI Efficiency**: Using LLMs to optimize merchant center feeds for maximum PMax relevance and free listing visibility.
-- **Revenue Engineering**: Building interactive React calculators to visualize compound growth.
+## Currently Working On (Dec 2026)
+- **Autonomous Fleets (Scouts, Bots & Agents)**: Building MCP-connected workflows where Scouts monitor markets, Agents synthesize CRM truth, and Bots execute repeatable tasks.
+- **Interactive AI Marketing Series**: Publishing visual, hands-on essays on the history of AI, modern reasoning stacks, agentic automation, and the agent-to-agent economy.
+- **Answer Engine Optimization (GEO)**: Testing how structured schema, `llms.txt`, and transparent first-party data help brands get shortlisted by buyer AI agents.
 
 ## Professional Experience
 
@@ -98,17 +98,17 @@ Steve has productized his expertise into proprietary frameworks designed for the
 - **7-Stage AI Search Journey**: A new nonlinear customer path where AI agents act as the primary filter (Unaware -> Problem Aware -> Solution Seeking -> AI Verification -> Brand Comparison -> Human Validation -> Decision).
 - **Measurement Stack**: Moving from cost-metrics (CAC) to value-metrics (CPQL, Revenue) and balancing operational loops (Pacing -> Capacity -> Lead Velocity).
 
-## Know Me (Beyond the Resume)
+## About Steve
 - **Strengths**: Strategy, Execution, Systems. Strong blend of analytical and creative thinking.
 - **Achilles Heel**: Impatience with unclear goals. Pushes for alignment on success metrics immediately.
-- **2026 Goals**: Deepen strategic impact, push disciplined measurement (offline conversions, CRM), and contribute to internal thought leadership.
 - **Core Values**: Ownership, Clarity, Contribution.
-- **Ideal Environment**: Clear goals, open communication, fast feedback loops, creative iteration, and data-informed decision making.
+- **What Drives Me**: Clear goals, fast feedback loops, creative iteration, and turning AI from buzzwords into practical marketing systems.
 
-## Contact Information
-- **Start Here**: [Steve's Resume & Portfolio](https://stevergibson.com)
-- **New**: [AI Frameworks](https://stevergibson.com/ai) - Proprietary Systems
-- **Case Studies**: [Mini Case Studies](https://stevergibson.com/case-studies) (Fullman Firm, Hyderabad, Mazda)
-- **Thought Leadership**: [Blog](https://stevergibson.com/blog)
+## Explore & Connect
+- **Home**: [Steve R Gibson — AI & Modern Marketing](https://stevergibson.com)
+- **Blog**: [Interactive AI & Marketing Essays](https://stevergibson.com/blog)
+- **AI Lab**: [Applied AI Frameworks & Interactive Sandbox](https://stevergibson.com/ai)
+- **Now**: [What I'm Exploring Right Now](https://stevergibson.com/now)
+- **Case Studies**: [Selected Case Studies](https://stevergibson.com/case-studies) (Fullman Firm, Hyundai, Best Western, Mazda)
 - **LinkedIn**: [Steve R Gibson](https://linkedin.com/in/stevergibson)
-- **Resume**: [Download PDF](https://stevergibson.com/CV%20For%20Steve%20Gibson%20Search%20and%20Social%20Director.pdf)
+- **GitHub**: [skyaboveme](https://github.com/skyaboveme)

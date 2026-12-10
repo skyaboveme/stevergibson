@@ -3,9 +3,9 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import { Image } from "astro:assets";
 import profileImage from "../assets/profile.jpg";
 
-const pageTitle = "Media Kit & Recruiter Resources | Steve R Gibson";
+const pageTitle = "Bio & Speaker Kit | Steve R Gibson";
 const description =
-    "Resources for recruiters, hiring managers, and conference organizers. Download resume, high-res headshots, and bio.";
+    "Short bios, headshots, and machine-readable manifests for podcasts, panels, and features on Steve R Gibson.";
 
 const schema = {
     "@context": "https://schema.org",
@@ -16,16 +16,8 @@ const schema = {
     hasPart: [
         {
             "@type": "WebPageElement",
-            name: "Resume / CV Download",
-            url: new URL(
-                "/CV For Steve Gibson Search and Social Director.pdf",
-                Astro.site,
-            ).toString(),
-        },
-        {
-            "@type": "WebPageElement",
             name: "LLM Manifest",
-            url: new URL("/llm.txt", Astro.site).toString(),
+            url: new URL("/llms.txt", Astro.site).toString(),
         },
     ],
 };
@@ -35,13 +27,12 @@ const schema = {
     <section class="max-w-4xl mx-auto space-y-12">
         <header class="text-center mb-12">
             <h1 class="text-4xl font-bold text-slate-900 dark:text-white mb-4">
-                Recruiter & Media Resources
+                Bio &amp; Speaker Kit
             </h1>
             <p
                 class="text-xl text-slate-600 dark:text-slate-400 max-w-2xl mx-auto"
             >
-                Everything you need to evaluate, hire, or feature Steve R
-                Gibson.
+                Bios, headshots, and references for podcasts, panels, and features on AI &amp; modern marketing.
             </p>
         </header>
 
@@ -140,46 +131,44 @@ const schema = {
                     <h2
                         class="text-2xl font-bold text-slate-900 dark:text-white mb-6"
                     >
-                        Fast Facts
+                        Core Topics
                     </h2>
                     <ul class="space-y-4">
-                        <li class="flex items-start gap-4">
-                            <span
-                                class="font-bold text-slate-900 dark:text-white w-24 shrink-0"
-                                >Role:</span
-                            >
-                            <span class="text-slate-600 dark:text-slate-300"
-                                >Marketing Director, VP Marketing, Head of
-                                Growth</span
-                            >
-                        </li>
                         <li class="flex items-start gap-4">
                             <span
                                 class="font-bold text-slate-900 dark:text-white w-24 shrink-0"
                                 >Focus:</span
                             >
                             <span class="text-slate-600 dark:text-slate-300"
-                                >Paid Search, Programmatic, AI Strategy, Team
-                                Leadership</span
+                                >AI Marketing Systems, Autonomous Agents, Scouts &amp; Bots</span
                             >
                         </li>
                         <li class="flex items-start gap-4">
                             <span
                                 class="font-bold text-slate-900 dark:text-white w-24 shrink-0"
-                                >Location:</span
+                                >Specialties:</span
                             >
                             <span class="text-slate-600 dark:text-slate-300"
-                                >Remote / Hybrid (Available for Travel)</span
+                                >Answer Engine Optimization (GEO), Paid Search, CRM Attribution, Programmatic</span
                             >
                         </li>
                         <li class="flex items-start gap-4">
                             <span
                                 class="font-bold text-slate-900 dark:text-white w-24 shrink-0"
-                                >Status:</span
+                                >Background:</span
+                            >
+                            <span class="text-slate-600 dark:text-slate-300"
+                                >15+ years scaling $90M+ digital growth programs</span
+                            >
+                        </li>
+                        <li class="flex items-start gap-4">
+                            <span
+                                class="font-bold text-slate-900 dark:text-white w-24 shrink-0"
+                                >Speaking:</span
                             >
                             <span
-                                class="text-green-600 font-bold bg-green-100 dark:bg-green-900/30 px-2 py-0.5 rounded text-sm"
-                                >Open to Opportunities</span
+                                class="text-cyan-600 dark:text-cyan-400 font-bold bg-cyan-500/10 px-2.5 py-0.5 rounded text-sm"
+                                >Podcasts, Panels &amp; AI Workshops</span
                             >
                         </li>
                     </ul>

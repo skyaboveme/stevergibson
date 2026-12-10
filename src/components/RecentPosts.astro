@@ -3,22 +3,25 @@ import { getCollection } from "astro:content";
 
 const posts = (await getCollection("blog"))
     .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
-    .slice(0, 3);
+    .slice(0, 6);
 ---
 
-<section class="py-12 border-t border-slate-200 dark:border-slate-800">
-    <div class="flex justify-between items-end mb-8">
+<section class="py-16 border-t border-slate-200/60 dark:border-slate-800/60">
+    <div class="flex justify-between items-end mb-10">
         <div>
-            <h3 class="text-2xl font-bold text-slate-900 dark:text-white mb-2">
-                Recent Insights
+            <span class="text-xs font-mono font-bold uppercase tracking-widest text-blue-600 dark:text-cyan-400">
+                Writing &amp; Interactive Labs
+            </span>
+            <h3 class="text-3xl font-extrabold text-slate-900 dark:text-white mt-1 mb-2 tracking-tight">
+                Latest on AI &amp; Marketing
             </h3>
             <p class="text-slate-600 dark:text-slate-400">
-                Thoughts on digital marketing, AI, and growth strategy.
+                Interactive essays, charts, and field notes on AI agents, scouts, and engineered growth.
             </p>
         </div>
         <a
             href="/blog"
-            class="text-blue-600 hover:text-blue-700 font-medium hidden sm:block"
+            class="text-blue-600 dark:text-cyan-400 hover:text-blue-700 font-semibold hidden sm:block shrink-0"
         >
             View All Articles &rarr;
         </a>

@@ -1,40 +1,35 @@
 {
-    "updatedAt": "February 18, 2026",
+    "updatedAt": "December 9, 2026",
     "focus_items": [
         {
             "emoji": "🤖",
-            "title": "Machines Talking to Machines",
-            "description": "Exploring the **Machine Context Protocol (MCP)** and multi-agent systems. Building architectures where specialized AI agents collaborate directly to execute complex, autonomous workflows."
+            "title": "Autonomous Fleets: Scouts, Bots & Agents",
+            "description": "Building multi-agent architectures using the <strong>Model Context Protocol (MCP)</strong>—pairing always-on market Scouts with fast execution Bots and reasoning Agents."
+        },
+        {
+            "emoji": "📊",
+            "title": "Interactive AI Marketing Essays",
+            "description": "Publishing a hands-on series exploring the <strong>history of AI, modern agentic automation, and the agent-to-agent economy</strong>—complete with live simulators and visual charts."
         },
         {
             "emoji": "⚖️",
-            "title": "Legal AI Integration",
-            "description": "Integrating custom AI agents into **law firm case management** workflows to automate document review, client intake, and deadline tracking."
+            "title": "Legal & High-Intent AI Workflows",
+            "description": "Integrating custom AI agents and <strong>CRM-connected signal loops</strong> into intake and paid search pipelines to optimize for real revenue instead of raw lead volume."
         },
         {
             "emoji": "🛍️",
             "title": "Ecommerce AI Efficiency",
-            "description": "Optimizing product feed attributes and merchant center data pipelines using LLMs to maximize Free Listing visibility and PMax relevance."
+            "description": "Optimizing product feed attributes and Merchant Center data pipelines using LLMs to maximize Free Listing visibility and PMax relevance."
         },
         {
-            "emoji": "🌌",
-            "title": "Working on Amazon Nova AI",
-            "description": "Experimenting with **Amazon Nova** foundation models. Evaluating their multimodal capabilities and cost-performance ratio for next-gen agentic workflows."
-        },
-        {
-            "emoji": "🛠️",
-            "title": "Engineering Interactive Assets",
-            "description": "I'm currently building a **Revenue Engineering Calculator** (React/Framer Motion) to visualize 'The Gibson Effect'—demonstrating how 30% efficiency gains compound into massive annual growth."
-        },
-        {
-            "emoji": "✍️",
-            "title": "Writing on AI Programmatic",
-            "description": "Drafting **'The AI Revolution in Programmatic Media Buying'**. Tracing the history from manual bidding to autonomous agents that manage portfolio-level optimization."
+            "emoji": "🧭",
+            "title": "Answer Engine Optimization (GEO)",
+            "description": "Testing how structured schema, <strong>llms.txt</strong>, and transparent first-party data help brands get discovered and shortlisted by buyer AI agents."
         },
         {
             "emoji": "📚",
-            "title": "Reading",
-            "description": "<strong>\"Thinking, Fast and Slow\"</strong> by Daniel Kahneman.<br /><span class=\"text-sm text-slate-500 block mt-2\">Re-reading to better understand system-1 vs. system-2 thinking, specifically to model how LLMs trigger \"reasoning\" chains vs. instant token prediction.</span>"
+            "title": "Reading & Studying",
+            "description": "<strong>\"Thinking, Fast and Slow\"</strong> by Daniel Kahneman.<br /><span class=\"text-sm text-slate-500 block mt-2\">Re-reading to compare System-1 vs. System-2 thinking with how modern LLMs balance fast pattern matching against test-time reasoning chains.</span>"
         }
     ]
 }

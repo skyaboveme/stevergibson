@@ -13,7 +13,7 @@ interface Props {
 
 const {
     title,
-    description = "Steve R Gibson - Professional Resume and Portfolio",
+    description = "Steve R Gibson — Essays, experiments, and interactive labs on AI marketing, autonomous agents, and modern growth systems.",
     schema,
 } = Astro.props;
 
@@ -51,33 +51,24 @@ const defaultPersonSchema = {
     "@type": "Person",
     "@id": "https://stevergibson.com/#person",
     name: "Steve R Gibson",
-    jobTitle: "Marketing Director",
+    jobTitle: "AI Marketing Strategist & Growth Builder",
     url: "https://stevergibson.com",
-    sameAs: ["https://www.linkedin.com/in/stevergibson/"],
+    sameAs: [
+        "https://www.linkedin.com/in/stevergibson/",
+        "https://github.com/skyaboveme",
+    ],
     description:
-        "Marketing Director with 15+ years leading integrated, cross-functional, multi-channel growth for national brands.",
+        "Exploring the intersection of artificial intelligence, autonomous agents, and modern full-funnel marketing—backed by 15+ years scaling digital growth for national brands.",
     knowsAbout: [
+        "AI Marketing",
+        "Autonomous AI Agents",
+        "Answer Engine Optimization (GEO)",
         "Paid Search",
         "Programmatic Advertising",
         "Google Ads",
-        "GA4",
-        "Marketing Strategy",
-        "AI in Marketing",
+        "GA4 & CRM Attribution",
+        "Marketing Automation",
     ],
-    alumniOf: [
-        {
-            "@type": "Organization",
-            name: "Fullman Firm",
-        },
-        {
-            "@type": "Organization",
-            name: "Canvas Worldwide",
-        },
-    ],
-    worksFor: {
-        "@type": "Organization",
-        name: "Open to Work",
-    },
 };
 
 const finalSchema = {

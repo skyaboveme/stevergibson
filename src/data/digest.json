@@ -1,11 +1,36 @@
 {
-  "lastSynced": "Dec 9, 2026",
+  "lastSynced": "Dec 10, 2026",
   "source": "Gmail Daily Work Digest",
   "days": [
     {
+      "date": "Dec 10, 2026",
+      "iso": "2026-12-10",
+      "label": "Today",
+      "mood": "Feasting on tokens",
+      "headline": "Free Grokbot credit refresh, site overhaul & two-book showcase live",
+      "items": [
+        {
+          "tag": "TOKENS",
+          "text": "Got a free refresh on Grokbot credits one day before my renewal so I am feasting on tokens today."
+        },
+        {
+          "tag": "SHIPPED",
+          "text": "Reframed stevergibson.com around helping people and companies use AI to save time, boost accuracy, grow profit, and lower risk."
+        },
+        {
+          "tag": "BOOKS",
+          "text": "Launched the new Books hub featuring The Question Engine and Be Found on AI."
+        },
+        {
+          "tag": "AI OPS",
+          "text": "Dialed in the automated 7 AM Gmail digest pipeline and interactive 9-outcome AI blueprint matrix."
+        }
+      ]
+    },
+    {
       "date": "Dec 9, 2026",
       "iso": "2026-12-09",
-      "label": "Today",
+      "label": "Dec 9",
       "mood": "Shipping fast",
       "headline": "Meta glasses field notes, automated community site & AI paid search efficiency",
       "items": [
@@ -49,27 +74,6 @@
         {
           "tag": "GEO",
           "text": "Audited llms.txt and JSON-LD machine legibility across buyer-stage AI queries."
-        }
-      ]
-    },
-    {
-      "date": "Dec 7, 2026",
-      "iso": "2026-12-07",
-      "label": "Dec 7",
-      "mood": "Deep research",
-      "headline": "Browser-native agent simulators & MCP guardrail experiments",
-      "items": [
-        {
-          "tag": "LAB",
-          "text": "Built interactive Observe → Plan → Act → Verify loop simulators directly in Astro + React."
-        },
-        {
-          "tag": "AI OPS",
-          "text": "Monthly cost-per-acquisition trending 35%+ below prior-month baseline through value-based bidding."
-        },
-        {
-          "tag": "MCP",
-          "text": "Tested read-only Model Context Protocol guardrails for live analytics and CRM telemetry."
         }
       ]
     }

@@ -7,8 +7,12 @@
       "iso": "2026-12-10",
       "label": "Today",
       "mood": "Feasting on tokens",
-      "headline": "Free Grokbot credit refresh, site overhaul & two-book showcase live",
+      "headline": "14 new client bots shipped, free Grokbot credit refresh & two-book showcase",
       "items": [
+        {
+          "tag": "BOTS",
+          "text": "Built 14 new bots for clients that will save them hundreds of hours."
+        },
         {
           "tag": "TOKENS",
           "text": "Got a free refresh on Grokbot credits one day before my renewal so I am feasting on tokens today."

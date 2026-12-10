@@ -8,15 +8,16 @@ import RecentPosts from "../components/RecentPosts.astro";
 import DigestMarquee from "../components/DigestMarquee.jsx";
 import MarketingBrainCanvas from "../components/MarketingBrainCanvas.jsx";
 import DailyDigestLog from "../components/DailyDigestLog.jsx";
+import AIImpactMatrix from "../components/AIImpactMatrix.jsx";
 import digestData from "../data/digest.json";
 import { getCollection } from "astro:content";
 
 const allPosts = await getCollection("blog");
 const postCount = allPosts.length;
 
-const pageTitle = "Steve R Gibson — AI Marketing, Agents & Live Field Notes";
+const pageTitle = "Steve R Gibson — Practical AI for Growth, Profit & Confidence";
 const pageDescription =
-    "Steve R Gibson's Obsidian Atelier: interactive essays, autonomous agents, scouts, bots, Answer Engine Optimization, and a live Daily Work Digest.";
+    "Helping people and companies use AI to save time, improve accuracy, target the right customers, show up when buyers are searching, increase sales and profit, lower expenses, reduce risk, and move forward with confidence.";
 ---
 
 <BaseLayout title={pageTitle} description={pageDescription} fullBleedTop={true}>
@@ -25,31 +26,35 @@ const pageDescription =
 
     <!-- Precision Instrument Hero + Live Daily Digest -->
     <section class="py-10 sm:py-14 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-        <!-- Left Column: Identity + Oscilloscope + Telemetry -->
+        <!-- Left Column: Positioning + Oscilloscope + Telemetry -->
         <div class="lg:col-span-7 space-y-6">
             <div
                 class="atelier-rise flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-[#34D399]"
                 style="--delay: 0ms"
             >
                 <span class="w-2 h-2 rounded-full bg-[#34D399]"></span>
-                <span>SYSTEM ONLINE · DAILY DIGEST SYNCED {digestData.lastSynced.toUpperCase()}</span>
+                <span>PRACTICAL AI SYSTEMS · DIGEST SYNCED {digestData.lastSynced.toUpperCase()}</span>
             </div>
 
             <h1
-                class="atelier-rise text-4xl sm:text-5xl lg:text-[54px] font-extrabold tracking-[-0.03em] leading-[1.05] text-[#F2F0EA]"
+                class="atelier-rise text-4xl sm:text-5xl lg:text-[52px] font-extrabold tracking-[-0.03em] leading-[1.06] text-[#F2F0EA]"
                 style="--delay: 70ms"
             >
-                Engineered AI marketing, autonomous agents, and live field notes.
+                Helping people &amp; companies use AI to grow sales, cut waste, and move with confidence.
             </h1>
 
             <p
                 class="atelier-rise text-base sm:text-lg text-[#9CA3AF] leading-relaxed max-w-2xl"
                 style="--delay: 130ms"
             >
-                I’m Steve Gibson. After 15+ years scaling digital growth for national
-                brands, I spend my days building multi-agent workflows, always-on
-                market scouts, Answer Engine Optimization systems, and interactive
-                labs—updated automatically from my daily work digest.
+                I’m Steve Gibson. I help teams and businesses embrace AI where it
+                actually counts—<span class="text-[#F2F0EA] font-medium">saving time</span>,{" "}
+                <span class="text-[#F2F0EA] font-medium">improving accuracy</span>,{" "}
+                <span class="text-[#F2F0EA] font-medium">targeting better customers</span>,{" "}
+                <span class="text-[#F2F0EA] font-medium">showing up when buyers are searching</span>,{" "}
+                <span class="text-[#F2F0EA] font-medium">increasing sales and profit</span>,{" "}
+                <span class="text-[#F2F0EA] font-medium">lowering expenses</span>, and{" "}
+                <span class="text-[#F2F0EA] font-medium">reducing risk</span>.
             </p>
 
             <div
@@ -57,23 +62,23 @@ const pageDescription =
                 style="--delay: 180ms"
             >
                 <a
-                    href="/blog"
+                    href="#how-i-help"
                     class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#E89B2D] hover:bg-[#f0a83e] text-[#0B0C0E] font-bold text-sm transition-colors"
                 >
-                    <span>Explore {postCount} Essays</span>
+                    <span>See How I Help</span>
                     <span aria-hidden="true">&rarr;</span>
                 </a>
                 <a
-                    href="/ai"
+                    href="/blog"
                     class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#121419] border border-[#23262F] hover:border-[#E89B2D]/60 text-[#F2F0EA] font-semibold text-sm transition-colors"
                 >
-                    Enter AI Lab
+                    Explore {postCount} Essays
                 </a>
                 <a
-                    href="/know-me"
+                    href="/book"
                     class="inline-flex items-center px-3 py-3 text-sm font-medium text-[#9CA3AF] hover:text-[#F2F0EA] transition-colors"
                 >
-                    About Me
+                    Published Books
                 </a>
             </div>
 
@@ -82,42 +87,42 @@ const pageDescription =
                 <MarketingBrainCanvas client:load />
             </div>
 
-            <!-- 3 Tactile Telemetry Counters -->
+            <!-- 3 Tactile Outcome Counters -->
             <div
                 class="atelier-rise grid grid-cols-3 gap-3"
                 style="--delay: 290ms"
             >
                 <a
+                    href="#how-i-help"
+                    class="atelier-card atelier-lift rounded-xl p-4 block"
+                >
+                    <div class="font-mono text-[11px] uppercase tracking-wider text-[#6B7280]">
+                        Core Outcomes
+                    </div>
+                    <div class="font-mono text-2xl font-bold text-[#E89B2D] mt-1 tabular-nums">
+                        9
+                    </div>
+                </a>
+                <a
+                    href="/book"
+                    class="atelier-card atelier-lift rounded-xl p-4 block"
+                >
+                    <div class="font-mono text-[11px] uppercase tracking-wider text-[#6B7280]">
+                        Published Books
+                    </div>
+                    <div class="font-mono text-2xl font-bold text-[#F2F0EA] mt-1 tabular-nums">
+                        2
+                    </div>
+                </a>
+                <a
                     href="/blog"
                     class="atelier-card atelier-lift rounded-xl p-4 block"
                 >
                     <div class="font-mono text-[11px] uppercase tracking-wider text-[#6B7280]">
-                        Published Essays
+                        Essays &amp; Labs
                     </div>
-                    <div class="font-mono text-2xl font-bold text-[#F2F0EA] mt-1 tabular-nums">
+                    <div class="font-mono text-2xl font-bold text-[#34D399] mt-1 tabular-nums">
                         {postCount}
-                    </div>
-                </a>
-                <a
-                    href="/ai"
-                    class="atelier-card atelier-lift rounded-xl p-4 block"
-                >
-                    <div class="font-mono text-[11px] uppercase tracking-wider text-[#6B7280]">
-                        Interactive Labs
-                    </div>
-                    <div class="font-mono text-2xl font-bold text-[#E89B2D] mt-1 tabular-nums">
-                        14
-                    </div>
-                </a>
-                <a
-                    href="#daily-digest"
-                    class="atelier-card atelier-lift rounded-xl p-4 block"
-                >
-                    <div class="font-mono text-[11px] uppercase tracking-wider text-[#6B7280]">
-                        Digest Sync
-                    </div>
-                    <div class="font-mono text-2xl font-bold text-[#34D399] mt-1">
-                        AUTO
                     </div>
                 </a>
             </div>
@@ -129,21 +134,38 @@ const pageDescription =
         </div>
     </section>
 
-    <!-- Latest Essays & Interactive Simulators -->
-    <RecentPosts />
+    <!-- Interactive 9-Outcome AI Impact Explorer -->
+    <section id="how-i-help" class="py-16 border-t border-[#1E2026] scroll-mt-20">
+        <div class="mb-10 max-w-3xl space-y-2.5">
+            <div class="font-mono text-xs font-bold uppercase tracking-widest text-[#E89B2D]">
+                How I Help People &amp; Companies
+            </div>
+            <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-[#F2F0EA]">
+                Practical AI Built Around Real Business Outcomes
+            </h2>
+            <p class="text-sm sm:text-base text-[#9CA3AF] leading-relaxed">
+                AI shouldn’t be a parlor trick or another subscription nobody uses.
+                Here are the nine concrete ways I help individuals, marketing teams,
+                and companies put AI to work—safely, accurately, and profitably.
+            </p>
+        </div>
 
-    <!-- The Operating System (AI Marketing Architecture) -->
+        <AIImpactMatrix client:load />
+    </section>
+
+    <!-- The Operating System (How the Systems Work Together) -->
     <section id="playbook" class="py-16 border-t border-[#1E2026]">
         <div class="mb-10">
             <div class="font-mono text-xs font-bold uppercase tracking-widest text-[#34D399]">
-                Architecture
+                Under the Hood
             </div>
             <h2 class="text-3xl font-extrabold tracking-tight text-[#F2F0EA] mt-1.5">
-                How I Build AI-First Marketing Systems
+                How We Turn AI Into Measurable Results
             </h2>
             <p class="text-sm sm:text-base text-[#9CA3AF] mt-1.5 max-w-2xl">
-                Moving past one-off chat prompts into persistent systems—always-on
-                scouts, CRM-connected bidding loops, and machine-legible brands.
+                Moving past one-off chat prompts into governed systems—always-on
+                scouts that save time, CRM-connected loops that increase profit, and
+                machine-legible brands that get found first.
             </p>
         </div>
 
@@ -152,16 +174,16 @@ const pageDescription =
             <div class="lg:col-span-8 atelier-card rounded-2xl p-7 sm:p-8 flex flex-col justify-between gap-6">
                 <div class="space-y-3">
                     <div class="font-mono text-xs font-bold uppercase tracking-wider text-[#E89B2D]">
-                        01 · Autonomous Operations
+                        01 · Save Time &amp; Lower Expenses
                     </div>
                     <h3 class="text-2xl font-bold text-[#F2F0EA] tracking-tight">
                         Agents, Bots &amp; Always-On Market Scouts
                     </h3>
                     <p class="text-sm sm:text-base text-[#9CA3AF] leading-relaxed">
-                        Markets move too fast for manual Monday checks. I wire tiered AI
-                        fleets where Scouts watch competitors, SERPs, and funnel drift 24/7,
-                        Agents reason over CRM truth, and Bots handle data hygiene and
-                        precision execution.
+                        Markets move too fast for manual Monday spreadsheets. I design
+                        tiered AI workflows where Scouts monitor competitors, search shifts,
+                        and funnel drift 24/7, Agents synthesize verified CRM data, and Bots
+                        handle repeatable execution—under clear human guardrails.
                     </p>
                 </div>
 
@@ -181,10 +203,10 @@ const pageDescription =
                         <span class="font-mono text-[#34D399]">&rarr;</span>
                     </a>
                     <a
-                        href="/blog/the-future-of-ai-autonomous-ecosystems/"
+                        href="/blog/offline-conversion-loop/"
                         class="p-3.5 rounded-xl bg-[#0D0F13] border border-[#1E2026] hover:border-[#E89B2D]/60 transition-colors flex items-center justify-between text-[#D1D5DB] hover:text-[#F2F0EA]"
                     >
-                        <span>Agent-to-Agent Economy</span>
+                        <span>CRM-to-Ad Profit Loops</span>
                         <span class="font-mono text-[#E89B2D]">&rarr;</span>
                     </a>
                     <a
@@ -197,28 +219,36 @@ const pageDescription =
                 </div>
             </div>
 
-            <!-- AI Lab Card -->
+            <!-- Interactive Lab & Calculator Card -->
             <div class="lg:col-span-4 atelier-card rounded-2xl p-7 sm:p-8 flex flex-col justify-between gap-6 bg-[#151820]">
                 <div class="space-y-3">
                     <div class="font-mono text-xs font-bold uppercase tracking-wider text-[#34D399]">
-                        02 · Interactive Sandbox
+                        02 · Model Your Upside
                     </div>
                     <h3 class="text-2xl font-bold text-[#F2F0EA] tracking-tight">
-                        Applied AI Marketing Lab
+                        Interactive Calculators &amp; AI Blueprints
                     </h3>
                     <p class="text-sm text-[#9CA3AF] leading-relaxed">
-                        Poke at the Thinking Terminal, query my Agent Swarm, run the
-                        Audience Simulator, and explore Answer Engine Optimization (GEO)
-                        blueprints.
+                        Test the Revenue Growth Calculator, explore Answer Engine
+                        Optimization (GEO) blueprints, and see how first-party data
+                        improves targeting accuracy before spending another dollar.
                     </p>
                 </div>
-                <a
-                    href="/ai"
-                    class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-[#E89B2D] hover:bg-[#f0a83e] text-[#0B0C0E] font-bold text-sm transition-colors w-full sm:w-fit"
-                >
-                    <span>Launch AI Lab</span>
-                    <span aria-hidden="true">&rarr;</span>
-                </a>
+                <div class="flex flex-wrap gap-2.5">
+                    <a
+                        href="/growth"
+                        class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-[#E89B2D] hover:bg-[#f0a83e] text-[#0B0C0E] font-bold text-sm transition-colors"
+                    >
+                        <span>Growth Calculator</span>
+                        <span aria-hidden="true">&rarr;</span>
+                    </a>
+                    <a
+                        href="/ai"
+                        class="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-[#0D0F13] border border-[#23262F] hover:border-[#34D399]/60 text-[#F2F0EA] font-semibold text-sm transition-colors"
+                    >
+                        AI Frameworks
+                    </a>
+                </div>
             </div>
 
             <!-- Tools & Protocols Stack -->
@@ -226,10 +256,10 @@ const pageDescription =
                 <div class="flex flex-wrap items-center justify-between gap-4 mb-5">
                     <div>
                         <div class="font-mono text-xs font-bold uppercase tracking-wider text-[#9CA3AF]">
-                            03 · Stack &amp; Protocols
+                            03 · Grounded Stack &amp; Guardrails
                         </div>
                         <h3 class="text-xl font-bold text-[#F2F0EA] mt-1">
-                            Systems I Wire Together Daily
+                            Systems I Wire Together for Accuracy, Visibility &amp; Profit
                         </h3>
                     </div>
                     <a
@@ -245,13 +275,13 @@ const pageDescription =
                             "AI Agents & Swarms",
                             "Model Context Protocol (MCP)",
                             "Answer Engine Optimization (GEO)",
-                            "llms.txt & JSON-LD",
-                            "Google Ads & PMax",
+                            "llms.txt & JSON-LD Schema",
+                            "Value-Based Bidding (Google & PMax)",
                             "CRM Offline Signal Loops",
-                            "GA4 & Server-Side Events",
+                            "GA4 & Server-Side Accuracy",
                             "DV360 & Programmatic",
-                            "Meta Ads",
-                            "Amazon DSP",
+                            "Meta & Paid Social",
+                            "Staged Autonomy & Guardrails",
                             "BigQuery & SQL",
                             "Cloudflare Workers & Astro",
                         ].map((item) => (
@@ -365,6 +395,9 @@ const pageDescription =
         </div>
     </section>
 
+    <!-- Latest Essays & Interactive Simulators -->
+    <RecentPosts />
+
     <!-- Backstory + Portrait -->
     <section id="about" class="py-16 border-t border-[#1E2026]">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
@@ -379,25 +412,27 @@ const pageDescription =
                     />
                     <div>
                         <div class="font-mono text-xs font-bold uppercase tracking-widest text-[#34D399]">
-                            The Backstory
+                            Why Trust the Playbook
                         </div>
                         <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-[#F2F0EA]">
-                            From $90M+ Ad Portfolios to AI-Native Systems
+                            Real Revenue Discipline Meets Modern AI
                         </h2>
                     </div>
                 </div>
 
                 <p class="text-sm sm:text-base text-[#D1D5DB] leading-relaxed">
-                    Before AI agents existed, I spent over a decade running search, video,
-                    and programmatic portfolios for national brands including
+                    Before generative AI existed, I spent 15+ years managing $90M+
+                    search, video, and programmatic portfolios for national brands including
                     <strong class="text-[#F2F0EA]">Hyundai, Kia, Genesis, Mazda, and Best Western</strong>—and
-                    engineering full-funnel AI growth loops at
-                    <strong class="text-[#F2F0EA]">Fullman Firm</strong>.
+                    building AI-driven revenue loops at
+                    <strong class="text-[#F2F0EA]">Fullman Firm</strong> that lowered acquisition
+                    costs while lifting qualified sales.
                 </p>
                 <p class="text-sm sm:text-base text-[#9CA3AF] leading-relaxed">
-                    One truth held across every channel: the teams that win aren’t pushing
-                    buttons faster—they’re engineering cleaner feedback loops. Today, AI lets
-                    marketers turn those loops into autonomous software.
+                    That real-world accountability shapes how I help people and companies
+                    adopt AI today: zero buzzwords, clear ROI math, strong guardrails to
+                    reduce risk, and practical systems that save time and build genuine
+                    confidence.
                 </p>
 
                 <div class="flex flex-wrap gap-3 pt-2">
@@ -476,14 +511,15 @@ const pageDescription =
     <section id="contact" class="py-12">
         <div class="atelier-card rounded-3xl p-8 sm:p-12 text-center space-y-5">
             <div class="font-mono text-xs font-bold uppercase tracking-widest text-[#34D399]">
-                Open Channel
+                Start the Conversation
             </div>
             <h3 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-[#F2F0EA]">
-                Let’s Talk AI &amp; Modern Marketing
+                Ready to Put AI to Work—Without the Guesswork?
             </h3>
-            <p class="text-sm sm:text-base text-[#9CA3AF] max-w-xl mx-auto leading-relaxed">
-                Always glad to trade notes on autonomous agents, always-on market scouts,
-                Answer Engine Optimization, or whatever experiment you’re running next.
+            <p class="text-sm sm:text-base text-[#9CA3AF] max-w-2xl mx-auto leading-relaxed">
+                Whether you want to save hours every week, improve accuracy, show up when
+                customers search on AI, target better buyers, grow profit while cutting
+                waste, or adopt AI safely with confidence—reach out and let’s talk.
             </p>
             <div class="flex flex-wrap justify-center items-center gap-3 pt-2">
                 <a

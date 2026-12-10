@@ -1,21 +1,54 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 
-const pageTitle = "About Me | Steve R Gibson";
+const pageTitle = "About Steve R Gibson | Practical AI for Growth, Profit & Confidence";
 const description =
-    "Get to know Steve R Gibson: how I think about AI marketing, how I work, what I value, and what I build.";
+    "How Steve R Gibson helps people and companies embrace AI to save time, improve accuracy, target customers, get found in AI search, increase sales and profit, lower expenses, reduce risk, and gain confidence.";
 ---
 
 <BaseLayout title={pageTitle} description={description}>
     <section class="max-w-4xl mx-auto space-y-12">
-        <header class="text-center mb-12">
-            <h1 class="text-4xl font-bold text-slate-900 dark:text-white mb-4">
-                About Me
+        <header class="text-center mb-10 space-y-4">
+            <div class="font-mono text-xs font-bold uppercase tracking-widest text-[#34D399]">
+                About Steve R Gibson
+            </div>
+            <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight text-[#F2F0EA]">
+                Helping People &amp; Companies Win With AI
             </h1>
-            <p class="text-xl text-slate-600 dark:text-slate-400">
-                How I think, what I value, and why I build AI-first marketing systems.
+            <p class="text-lg text-[#9CA3AF] max-w-2xl mx-auto leading-relaxed">
+                My focus is simple: turning AI from overwhelming hype into practical systems
+                that save time, improve accuracy, target better customers, show up when buyers
+                are searching, increase sales and profit, lower expenses, reduce risk, and
+                build lasting confidence.
             </p>
         </header>
+
+        <div class="atelier-card rounded-2xl p-6 sm:p-8 grid grid-cols-1 sm:grid-cols-3 gap-5 not-prose">
+            <div class="space-y-1.5">
+                <div class="font-mono text-xs font-bold uppercase tracking-wider text-[#E89B2D]">
+                    Speed &amp; Accuracy
+                </div>
+                <p class="text-sm text-[#D1D5DB] leading-relaxed">
+                    Save hours every week with automated workflows grounded in verified first-party data—not hallucinations.
+                </p>
+            </div>
+            <div class="space-y-1.5">
+                <div class="font-mono text-xs font-bold uppercase tracking-wider text-[#34D399]">
+                    Customers &amp; Sales
+                </div>
+                <p class="text-sm text-[#D1D5DB] leading-relaxed">
+                    Target ideal buyers with closed-loop signals and show up first when customers ask ChatGPT, Gemini, or Google.
+                </p>
+            </div>
+            <div class="space-y-1.5">
+                <div class="font-mono text-xs font-bold uppercase tracking-wider text-[#E89B2D]">
+                    Profit, Risk &amp; Confidence
+                </div>
+                <p class="text-sm text-[#D1D5DB] leading-relaxed">
+                    Grow net profit, cut wasted spend, put human guardrails in place to lower risk, and give your team clarity.
+                </p>
+            </div>
+        </div>
 
         <article class="prose dark:prose-invert max-w-none space-y-8">
             <section>

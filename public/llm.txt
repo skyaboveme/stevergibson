@@ -1,11 +1,25 @@
-# Steve R Gibson - Marketing Director
+# Steve R Gibson - Practical AI for Growth, Profit & Confidence
 
-## Professional Summary
-Marketing Director with 15+ years of experience leading integrated, cross-functional, multi-channel growth for national brands and high-growth organizations. Steve specializes in connecting customer insight to positioning, messaging, and full-funnel execution across Search, Paid Social, Programmatic, and YouTube. His approach is backed by rigorous measurement, forecasting, and continuous testing, ensuring data-driven success.
+## About Steve
+Steve R Gibson helps people, teams, and companies embrace artificial intelligence practically and profitably. Backed by 15+ years managing $90M+ digital growth portfolios for national brands and authoring *The Question Engine* and *Be Found on AI*, Steve builds grounded AI systems that deliver measurable business outcomes without hype.
 
-## Core Competencies
-- **Strategic Leadership**: Integrated Marketing Strategy, GTM and Campaign Planning, Team Leadership (15+ person teams), Budget Ownership ($90MM+).
-- **Technical & Analytics**: Google Ads, DV360, Meta Ads, GA4, GTM, Looker Studio, Attribution & Incrementality Testing, Lifecycle/CRM & Nurture.
+## How Steve Helps People & Companies
+- **Save Time**: Automate repetitive audits, reporting, monitoring, and execution with always-on AI agents, bots, and market scouts.
+- **Improve Accuracy**: Ground AI workflows in verified first-party CRM data and deterministic guardrails rather than unverified guesses.
+- **Target the Right Customers**: Train Google, Meta, and programmatic algorithms on closed-won buyer signals instead of cheap clicks.
+- **Show Up When Customers Are Looking**: Engineer Answer Engine Optimization (GEO), structured JSON-LD schema, and `llms.txt` so brands are cited and recommended across ChatGPT, Claude, Gemini, Perplexity, and Google AI Overviews.
+- **Increase Sales & Profit**: Shift from vanity metrics to contribution-margin steering, value-based bidding, and faster high-intent lead qualification.
+- **Lower Expenses**: Cut wasted ad spend, eliminate manual bottlenecks, and scale output without scaling overhead linearly.
+- **Reduce Risk & Gain Confidence**: Deploy staged autonomy (Shadow -> Approval -> Guardrailed Auto) with plain-English roadmaps so teams adopt AI safely and decisively.
+
+## Core Focus Areas
+- **AI Marketing & Autonomous Systems**: Multi-agent orchestration, Scouts & Bots fleets, Model Context Protocol (MCP), Answer Engine Optimization (GEO), `llms.txt`, and closed-loop CRM signal pipelines.
+- **Growth & Analytics Stack**: Google Ads (PMax), DV360, Meta Ads, Amazon DSP, GA4, GTM, Looker Studio, SQL & BigQuery, Offline Conversion Tracking.
+
+## Currently Working On (Dec 2026)
+- **Autonomous Fleets (Scouts, Bots & Agents)**: Building MCP-connected workflows where Scouts monitor markets, Agents synthesize CRM truth, and Bots execute repeatable tasks.
+- **Interactive AI Marketing Series**: Publishing visual, hands-on essays on the history of AI, modern reasoning stacks, agentic automation, and the agent-to-agent economy.
+- **Answer Engine Optimization (GEO)**: Testing how structured schema, `llms.txt`, and transparent first-party data help brands get shortlisted by buyer AI agents.
 
 ## Professional Experience
 
@@ -40,6 +54,27 @@ Marketing Director with 15+ years of experience leading integrated, cross-functi
 
 ## Recent Insights (Blog)
 
+**The Future of AI: Ambient Intelligence, Agent Economies, and the New Playbook**
+*Summary:* Looks past chatbots and copilots toward ambient, persistent intelligence. Explores five structural shifts—agent-to-agent economies, continuous operational memory, the 10-person enterprise, verification/provenance as infrastructure, and dashboard dissolution—plus a practical playbook for builders today.
+
+**Bots and Scouts: Building an Always-On Fleet for Market Intelligence and Execution**
+*Summary:* Introduces a three-tier autonomous fleet taxonomy—Scouts (always-on market and funnel monitors), Bots (fast, narrow execution workers), and Agents (coordinators)—and details how the Scout -> Agent -> Bot relay eliminates the lag between market change and action.
+
+**Automation via Agents: Moving From Rigid Workflows to Goal-Driven Systems**
+*Summary:* Contrasts brittle rule-based automation with goal-driven agentic loops (Observe -> Plan -> Act -> Verify). Covers production architecture patterns, staged autonomy (Shadow, Approval, Autonomous), and the governance guardrails required to run agents reliably at scale.
+
+**Beyond the Hype: What AI Actually Is Today (and Why Most Teams Misuse It)**
+*Summary:* Cuts through buzzwords to define modern AI as probabilistic cognitive infrastructure powered by test-time reasoning, context engineering, and tool execution. Explains how hybrid deterministic/probabilistic architectures and evals unlock real operational leverage.
+
+**From Dartmouth to Autonomous Swarms: The Real History of AI Up to Today**
+*Summary:* Traces the 70-year evolution of AI from the 1956 Dartmouth Workshop and symbolic expert systems through AI winters, statistical machine learning, deep learning, the 2017 Transformer breakthrough, and today's multimodal reasoning and agentic systems.
+
+**From Tools to Teammates: Why I Visualize My AI Agents as a Team**
+*Summary:* Argues that treating AI like a staff rather than a calculator changes how you delegate. Introduces the "Agentic" workflow—moving from prompting to architecture—and details how anthropomorphizing code helps manage complex autonomous systems.
+
+**The Invisible User: Optimizing Your Site for Machines-First Discoverability**
+*Summary:* A technical deep dive into "Machines Talking to Machines." Explains why your most important site visitor might not be human. Covers `llms.txt`, JSON-LD Schema, and semantic HTML strategies for Answer Engine Optimization (AEO).
+
 **Apple Finally Blinked: The Apple & Gemini Deal and the War for the Assistant Layer**
 *Summary:* Analyzes Apple's strategic pivot to outsource the "Intelligence Layer" to Google Gemini while focusing on dominating the "Assistant Layer." Discusses the implications for search marketing, apps, and the split between raw intelligence and contextual action.
 
@@ -72,17 +107,22 @@ Steve has productized his expertise into proprietary frameworks designed for the
 - **7-Stage AI Search Journey**: A new nonlinear customer path where AI agents act as the primary filter (Unaware -> Problem Aware -> Solution Seeking -> AI Verification -> Brand Comparison -> Human Validation -> Decision).
 - **Measurement Stack**: Moving from cost-metrics (CAC) to value-metrics (CPQL, Revenue) and balancing operational loops (Pacing -> Capacity -> Lead Velocity).
 
-## Know Me (Beyond the Resume)
+## About Steve
 - **Strengths**: Strategy, Execution, Systems. Strong blend of analytical and creative thinking.
 - **Achilles Heel**: Impatience with unclear goals. Pushes for alignment on success metrics immediately.
-- **2026 Goals**: Deepen strategic impact, push disciplined measurement (offline conversions, CRM), and contribute to internal thought leadership.
+- **2027 Goals**: Turn AI and automation into real leverage and measurable profit—while providing clear, practical guidance that brings real meaning, confidence, and reclaimed time to leaders and teams.
 - **Core Values**: Ownership, Clarity, Contribution.
-- **Ideal Environment**: Clear goals, open communication, fast feedback loops, creative iteration, and data-informed decision making.
+- **What Drives Me**: Clear goals, fast feedback loops, creative iteration, and turning AI from buzzwords into practical marketing systems.
 
-## Contact Information
-- **Start Here**: [Steve's Resume & Portfolio](https://stevergibson.com)
-- **New**: [AI Frameworks](https://stevergibson.com/ai) - Proprietary Systems
-- **Case Studies**: [Mini Case Studies](https://stevergibson.com/case-studies) (Fullman Firm, Hyderabad, Mazda)
-- **Thought Leadership**: [Blog](https://stevergibson.com/blog)
+## Explore & Connect
+- **Home**: [Steve R Gibson — AI & Modern Marketing](https://stevergibson.com)
+- **Books**:
+  - [The Question Engine: From Keywords to ChatGPT — How Our Curiosity Built AI and How We Shape Its Future](https://stevergibson.com/book#the-question-engine) (Solo book, 283 pages, ISBN 979-8297559288 — [Paperback on Amazon](https://www.amazon.com/dp/B0FMQHXB41), [Kindle](https://www.amazon.com/dp/B0FMQG8ZHP))
+  - [Be Found on AI: Master the New Rules of Discovery](https://stevergibson.com/book#be-found-on-ai) (with Harsha K. Wijesooriya — [Amazon](https://www.amazon.com/Be-Found-AI-be-forgotten-ebook/dp/B0FPGJDFLK))
+  - [Amazon Author Page](https://www.amazon.com/Steve-R-Gibson/e/B0FMQR3ZRM)
+- **Blog**: [Interactive AI & Marketing Essays](https://stevergibson.com/blog)
+- **AI Lab**: [Applied AI Frameworks & Interactive Sandbox](https://stevergibson.com/ai)
+- **Now**: [What I'm Exploring Right Now](https://stevergibson.com/now)
+- **Case Studies**: [Selected Case Studies](https://stevergibson.com/case-studies) (Fullman Firm, Hyundai, Best Western, Mazda)
 - **LinkedIn**: [Steve R Gibson](https://linkedin.com/in/stevergibson)
-- **Resume**: [Download PDF](https://stevergibson.com/CV%20For%20Steve%20Gibson%20Search%20and%20Social%20Director.pdf)
+- **GitHub**: [skyaboveme](https://github.com/skyaboveme)

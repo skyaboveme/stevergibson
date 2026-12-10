@@ -1,0 +1,289 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+const pageTitle = "Be Found on AI (Book) | Steve R Gibson";
+const description =
+    "Be Found on AI: Master the New Rules of Discovery in the Age of Artificial Intelligence — by Steve R. Gibson & Harsha K. Wijesooriya.";
+
+const amazonUrl =
+    "https://www.amazon.com/Be-Found-AI-be-forgotten-ebook/dp/B0FPGJDFLK";
+
+const bookSchema = {
+    "@context": "https://schema.org",
+    "@type": "Book",
+    name: "Be Found on AI: Or Be Forgotten",
+    alternateName:
+        "Be Found on AI: Master the New Rules of Discovery in the Age of Artificial Intelligence",
+    author: [
+        {
+            "@type": "Person",
+            name: "Steve R. Gibson",
+            url: "https://stevergibson.com",
+        },
+        {
+            "@type": "Person",
+            name: "Harsha K. Wijesooriya",
+        },
+    ],
+    image: new URL("/images/bfoai-book.png", Astro.site).toString(),
+    url: new URL("/book/", Astro.site).toString(),
+    sameAs: [amazonUrl, "https://befoundonai.com/"],
+    description:
+        "Proven strategies to ensure your brand gets found, recommended, and chosen across ChatGPT, Claude, Gemini, Perplexity, Grok, Copilot, and Google AI Overviews.",
+};
+
+const stages = [
+    {
+        num: "01",
+        title: "Audit",
+        desc: "Uncover how major AI platforms currently describe your brand, which competitors get recommended instead, and where visibility gaps cost you pipeline.",
+    },
+    {
+        num: "02",
+        title: "Optimize",
+        desc: "Restructure your digital footprint—structured schema, llms.txt, clear specs, and machine-readable proof—so AI models parse and trust your business.",
+    },
+    {
+        num: "03",
+        title: "Train & Align",
+        desc: "Publish decision-stage, high-authority content and earned media signals that teach retrieval engines to treat your brand as the category default.",
+    },
+    {
+        num: "04",
+        title: "Monitor",
+        desc: "Track brand mentions, citation share, and sentiment across ChatGPT, Claude, Gemini, Perplexity, Grok, and Copilot continuously.",
+    },
+    {
+        num: "05",
+        title: "Evolve",
+        desc: "Adapt continuously as answer engines shift from single-turn answers to autonomous buyer agents shortlisting vendors on your customer’s behalf.",
+    },
+];
+
+const relatedPosts = [
+    {
+        title: "I'll Have My Robot Talk to Your Robot",
+        href: "/blog/ill-have-my-robot-talk-to-your-robot/",
+        tag: "Agent Commerce",
+    },
+    {
+        title: "The Invisible User: Machines-First Discoverability",
+        href: "/blog/invisible-user/",
+        tag: "GEO & Schema",
+    },
+    {
+        title: "Why You Need an /llm.txt File on Your Website",
+        href: "/blog/why-add-llm-txt/",
+        tag: "Technical AEO",
+    },
+    {
+        title: "The Future of AI: Ambient Intelligence & Agent Economies",
+        href: "/blog/the-future-of-ai-autonomous-ecosystems/",
+        tag: "Interactive Lab",
+    },
+];
+---
+
+<BaseLayout title={pageTitle} description={description} schema={bookSchema}>
+    <!-- Book Hero -->
+    <section class="py-8 sm:py-14 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <!-- Cover Artwork -->
+        <div class="lg:col-span-5 flex justify-center">
+            <div class="atelier-card atelier-lift rounded-2xl p-6 sm:p-8 bg-[#121419] max-w-sm w-full flex items-center justify-center">
+                <img
+                    src="/images/bfoai-book.png"
+                    alt="Be Found on AI — Book Cover by Steve R. Gibson and Harsha K. Wijesooriya"
+                    class="w-full max-w-[290px] h-auto rounded-xl shadow-2xl"
+                />
+            </div>
+        </div>
+
+        <!-- Book Details -->
+        <div class="lg:col-span-7 space-y-6">
+            <div class="flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-[#34D399]">
+                <span class="w-2 h-2 rounded-full bg-[#34D399]"></span>
+                <span>PUBLISHED BOOK · AI VISIBILITY &amp; GEO</span>
+            </div>
+
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-[-0.03em] leading-[1.04] text-[#F2F0EA]">
+                Be Found on AI
+            </h1>
+
+            <p class="text-xl sm:text-2xl font-semibold text-[#E89B2D] leading-snug">
+                Master the New Rules of Discovery in the Age of Artificial Intelligence
+            </p>
+
+            <p class="text-sm font-mono text-[#9CA3AF]">
+                By <span class="text-[#F2F0EA] font-semibold">Steve R. Gibson</span> &amp;{" "}
+                <span class="text-[#F2F0EA] font-semibold">Harsha K. Wijesooriya</span>
+            </p>
+
+            <p class="text-base sm:text-lg text-[#D1D5DB] leading-relaxed">
+                If AI can’t find you, neither can your customers. Hundreds of millions
+                of people now ask ChatGPT, Claude, Gemini, and Perplexity who to buy
+                from—skipping ten blue links altogether. This book is the practical
+                field guide to making your brand legible, trusted, and recommended by
+                AI platforms.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-3 pt-2">
+                <a
+                    href={amazonUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#E89B2D] hover:bg-[#f0a83e] text-[#0B0C0E] font-bold text-sm transition-colors"
+                >
+                    <span>Get the Book on Amazon</span>
+                    <span aria-hidden="true">&rarr;</span>
+                </a>
+                <a
+                    href="https://befoundonai.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#121419] border border-[#23262F] hover:border-[#E89B2D]/60 text-[#F2F0EA] font-semibold text-sm transition-colors"
+                >
+                    Visit BeFoundOnAI.com
+                </a>
+            </div>
+
+            <!-- Platforms Covered -->
+            <div class="pt-4 border-t border-[#1E2026]">
+                <div class="font-mono text-[11px] uppercase tracking-wider text-[#6B7280] mb-2.5">
+                    Platforms Covered
+                </div>
+                <div class="flex flex-wrap gap-2">
+                    {
+                        [
+                            "ChatGPT",
+                            "Claude",
+                            "Google Gemini",
+                            "Perplexity",
+                            "Grok",
+                            "Microsoft Copilot",
+                            "Google AI Overviews",
+                        ].map((p) => (
+                            <span class="px-3 py-1 rounded-lg bg-[#0D0F13] border border-[#23262F] font-mono text-xs text-[#D1D5DB]">
+                                {p}
+                            </span>
+                        ))
+                    }
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5-Stage Framework -->
+    <section class="py-16 border-t border-[#1E2026]">
+        <div class="mb-10">
+            <div class="font-mono text-xs font-bold uppercase tracking-widest text-[#34D399]">
+                Inside the Playbook
+            </div>
+            <h2 class="text-3xl font-extrabold tracking-tight text-[#F2F0EA] mt-1.5">
+                The 5-Stage AI Visibility Framework
+            </h2>
+            <p class="text-sm sm:text-base text-[#9CA3AF] mt-1.5 max-w-2xl">
+                A repeatable system for moving any business from invisible in AI answers
+                to the #1 cited recommendation.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4">
+            {
+                stages.map((st) => (
+                    <div class="atelier-card atelier-lift rounded-2xl p-5 flex flex-col gap-3">
+                        <span class="font-mono text-xs font-bold text-[#E89B2D]">
+                            {st.num}
+                        </span>
+                        <h3 class="text-lg font-bold text-[#F2F0EA]">{st.title}</h3>
+                        <p class="text-xs sm:text-sm text-[#9CA3AF] leading-relaxed">
+                            {st.desc}
+                        </p>
+                    </div>
+                ))
+            }
+        </div>
+    </section>
+
+    <!-- Companion Podcast -->
+    <section class="py-14 border-t border-[#1E2026]">
+        <div class="atelier-card rounded-2xl p-7 sm:p-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+            <div class="space-y-2 max-w-2xl">
+                <div class="font-mono text-xs font-bold uppercase tracking-widest text-[#E89B2D]">
+                    Companion Podcast
+                </div>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-[#F2F0EA] tracking-tight">
+                    Listen to the Be Found on AI Podcast
+                </h2>
+                <p class="text-sm sm:text-base text-[#9CA3AF] leading-relaxed">
+                    Ongoing conversations on AI search visibility, Answer Engine
+                    Optimization, and how brands stay recommended as models evolve.
+                </p>
+            </div>
+            <div class="flex flex-wrap gap-2.5 shrink-0">
+                <a
+                    href="https://creators.spotify.com/pod/profile/skyabove/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="px-4 py-2.5 rounded-xl bg-[#0D0F13] border border-[#23262F] hover:border-[#34D399]/60 font-mono text-xs font-bold text-[#F2F0EA] transition-colors"
+                >
+                    Spotify &rarr;
+                </a>
+                <a
+                    href="https://music.amazon.com/podcasts/d1c1c950-ac99-4da9-96bf-466250c1eb68/be-found-on-ai"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="px-4 py-2.5 rounded-xl bg-[#0D0F13] border border-[#23262F] hover:border-[#E89B2D]/60 font-mono text-xs font-bold text-[#F2F0EA] transition-colors"
+                >
+                    Amazon Music &rarr;
+                </a>
+                <a
+                    href="https://www.iheart.com/podcast/269-be-found-on-ai-292562324/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="px-4 py-2.5 rounded-xl bg-[#0D0F13] border border-[#23262F] hover:border-[#E89B2D]/60 font-mono text-xs font-bold text-[#F2F0EA] transition-colors"
+                >
+                    iHeartRadio &rarr;
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Essays -->
+    <section class="py-12 border-t border-[#1E2026]">
+        <div class="flex items-end justify-between mb-6">
+            <div>
+                <div class="font-mono text-xs font-bold uppercase tracking-widest text-[#34D399]">
+                    Keep Reading
+                </div>
+                <h2 class="text-2xl font-extrabold text-[#F2F0EA] mt-1">
+                    Related Essays &amp; Simulators
+                </h2>
+            </div>
+            <a href="/blog" class="font-mono text-xs font-bold text-[#E89B2D] hover:underline">
+                All Articles &rarr;
+            </a>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            {
+                relatedPosts.map((post) => (
+                    <a
+                        href={post.href}
+                        class="atelier-card atelier-lift rounded-xl p-5 flex items-center justify-between gap-4 group"
+                    >
+                        <div>
+                            <div class="font-mono text-[11px] uppercase text-[#E89B2D] mb-1">
+                                {post.tag}
+                            </div>
+                            <div class="text-sm sm:text-base font-bold text-[#F2F0EA] group-hover:text-[#E89B2D] transition-colors">
+                                {post.title}
+                            </div>
+                        </div>
+                        <span class="font-mono text-[#9CA3AF] group-hover:text-[#E89B2D] group-hover:translate-x-1 transition-all shrink-0">
+                            &rarr;
+                        </span>
+                    </a>
+                ))
+            }
+        </div>
+    </section>
+</BaseLayout>

@@ -6,6 +6,7 @@ import careerImage from "../assets/stevergibsoncareer.jpg";
 import Testimonials from "../components/Testimonials.astro";
 import RecentPosts from "../components/RecentPosts.astro";
 import CampaignIntelligenceFeed from "../components/CampaignIntelligenceFeed.jsx";
+import UpdatesTab from "../components/UpdatesTab.jsx";
 import { getEntry } from "astro:content";
 
 const pageTitle = "Steve R Gibson — AI Marketing & Autonomous Systems";
@@ -16,9 +17,14 @@ const nowData = await getEntry("now", "current");
 ---
 
 <BaseLayout title={pageTitle} description={pageDescription}>
+	<!-- Quick Cycling Updates Tab -->
+	<section class="pt-16 sm:pt-20 pb-2">
+		<UpdatesTab client:load />
+	</section>
+
 	<!-- Personal & AI Marketing Hero -->
 	<section
-		class="flex flex-col-reverse sm:flex-row items-center justify-between gap-10 py-12 sm:py-20"
+		class="flex flex-col-reverse sm:flex-row items-center justify-between gap-10 py-10 sm:py-16"
 	>
 		<div class="flex-1 space-y-6 text-center sm:text-left">
 			<div

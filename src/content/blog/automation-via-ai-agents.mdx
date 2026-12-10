@@ -20,39 +20,29 @@ Traditional automation can only follow **instructions**. **Agentic automation pu
 
 The word "agent" gets slapped onto every chatbot with a system prompt these days. In practice, a real operational agent isn't just an LLM—it's a control loop built from five components:
 
-<div className="not-prose my-8 p-5 rounded-2xl bg-slate-950 border border-slate-800 overflow-x-auto">
-  <svg viewBox="0 0 760 118" className="w-full min-w-[560px] h-auto" role="img" aria-label="Five Core Components of an Operational AI Agent">
-    <g>
-      <rect x="10" y="18" width="136" height="82" rx="12" fill="#3b82f6" fillOpacity="0.14" stroke="#3b82f6" strokeWidth="1.5" />
-      <text x="78" y="45" textAnchor="middle" fill="#60a5fa" fontSize="11" fontFamily="monospace" fontWeight="700">1. OBJECTIVE</text>
-      <text x="78" y="66" textAnchor="middle" fill="#cbd5e1" fontSize="10">Clear goal &amp;</text>
-      <text x="78" y="81" textAnchor="middle" fill="#cbd5e1" fontSize="10">success criteria</text>
-    </g>
-    <g>
-      <rect x="161" y="18" width="136" height="82" rx="12" fill="#06b6d4" fillOpacity="0.14" stroke="#06b6d4" strokeWidth="1.5" />
-      <text x="229" y="45" textAnchor="middle" fill="#22d3ee" fontSize="11" fontFamily="monospace" fontWeight="700">2. TOOLS</text>
-      <text x="229" y="66" textAnchor="middle" fill="#cbd5e1" fontSize="10">Scoped APIs, CRM,</text>
-      <text x="229" y="81" textAnchor="middle" fill="#cbd5e1" fontSize="10">MCP &amp; repos</text>
-    </g>
-    <g>
-      <rect x="312" y="18" width="136" height="82" rx="12" fill="#8b5cf6" fillOpacity="0.14" stroke="#8b5cf6" strokeWidth="1.5" />
-      <text x="380" y="45" textAnchor="middle" fill="#a78bfa" fontSize="11" fontFamily="monospace" fontWeight="700">3. MEMORY</text>
-      <text x="380" y="66" textAnchor="middle" fill="#cbd5e1" fontSize="10">Working state &amp;</text>
-      <text x="380" y="81" textAnchor="middle" fill="#cbd5e1" fontSize="10">prior outcomes</text>
-    </g>
-    <g>
-      <rect x="463" y="18" width="136" height="82" rx="12" fill="#ec4899" fillOpacity="0.14" stroke="#ec4899" strokeWidth="1.5" />
-      <text x="531" y="45" textAnchor="middle" fill="#f472b6" fontSize="11" fontFamily="monospace" fontWeight="700">4. PLANNING</text>
-      <text x="531" y="66" textAnchor="middle" fill="#cbd5e1" fontSize="10">Decompose steps</text>
-      <text x="531" y="81" textAnchor="middle" fill="#cbd5e1" fontSize="10">&amp; adapt live</text>
-    </g>
-    <g>
-      <rect x="614" y="18" width="136" height="82" rx="12" fill="#10b981" fillOpacity="0.14" stroke="#10b981" strokeWidth="1.5" />
-      <text x="682" y="45" textAnchor="middle" fill="#34d399" fontSize="11" fontFamily="monospace" fontWeight="700">5. VERIFY</text>
-      <text x="682" y="66" textAnchor="middle" fill="#cbd5e1" fontSize="10">Validate output</text>
-      <text x="682" y="81" textAnchor="middle" fill="#cbd5e1" fontSize="10">&amp; escalate safely</text>
-    </g>
-  </svg>
+<div class="not-prose my-8 p-5 sm:p-6 rounded-2xl bg-slate-900/90 border border-slate-800">
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+    <div class="p-4 rounded-xl bg-blue-500/10 border border-blue-500/35 text-center">
+      <div class="text-xs font-mono font-bold tracking-wider text-blue-400 uppercase mb-1.5">1. Objective</div>
+      <div class="text-xs text-slate-300 leading-relaxed">Clear goal &amp; success criteria</div>
+    </div>
+    <div class="p-4 rounded-xl bg-cyan-500/10 border border-cyan-500/35 text-center">
+      <div class="text-xs font-mono font-bold tracking-wider text-cyan-400 uppercase mb-1.5">2. Tools</div>
+      <div class="text-xs text-slate-300 leading-relaxed">Scoped APIs, CRM, MCP &amp; repos</div>
+    </div>
+    <div class="p-4 rounded-xl bg-indigo-500/10 border border-indigo-500/35 text-center">
+      <div class="text-xs font-mono font-bold tracking-wider text-indigo-400 uppercase mb-1.5">3. Memory</div>
+      <div class="text-xs text-slate-300 leading-relaxed">Working state &amp; prior outcomes</div>
+    </div>
+    <div class="p-4 rounded-xl bg-amber-500/10 border border-amber-500/35 text-center">
+      <div class="text-xs font-mono font-bold tracking-wider text-amber-400 uppercase mb-1.5">4. Planning</div>
+      <div class="text-xs text-slate-300 leading-relaxed">Decompose steps &amp; adapt live</div>
+    </div>
+    <div class="p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/35 text-center">
+      <div class="text-xs font-mono font-bold tracking-wider text-emerald-400 uppercase mb-1.5">5. Verify</div>
+      <div class="text-xs text-slate-300 leading-relaxed">Validate output &amp; escalate safely</div>
+    </div>
+  </div>
 </div>
 
 That loop—**Observe → Plan → Act → Verify**—is what separates an agent from a static workflow.

@@ -1,7 +1,7 @@
 # Steve R Gibson - Practical AI for Growth, Profit & Confidence
 
 ## About Steve
-Steve R Gibson helps people, teams, and companies embrace artificial intelligence practically and profitably. Backed by 15+ years managing $90M+ digital growth portfolios for national brands and authoring *The Question Engine* and *Be Found on AI*, Steve builds grounded AI systems that deliver measurable business outcomes without hype.
+Steve R Gibson helps people, teams, and companies embrace artificial intelligence practically and profitably. Backed by 25+ years managing $90M+ digital growth portfolios for national brands and authoring *The Question Engine* and *Be Found on AI*, Steve builds grounded AI systems that deliver measurable business outcomes without hype.
 
 ## How Steve Helps People & Companies
 - **Save Time**: Automate repetitive audits, reporting, monitoring, and execution with always-on AI agents, bots, and market scouts.

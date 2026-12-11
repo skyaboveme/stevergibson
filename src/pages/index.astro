@@ -1,7 +1,7 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { Image } from "astro:assets";
-import profileImage from "../assets/profile.jpg";
+import profileImage from "../assets/steve-atelier.jpg";
 import careerImage from "../assets/stevergibsoncareer.jpg";
 import Testimonials from "../components/Testimonials.astro";
 import RecentPosts from "../components/RecentPosts.astro";
@@ -25,9 +25,9 @@ const pageDescription =
     <!-- Continuous Daily Work Digest Telemetry Stream -->
     <DigestMarquee client:load slot="top-strip" />
 
-    <!-- Precision Instrument Hero + Live Daily Digest -->
-    <section class="py-10 sm:py-14 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-        <!-- Left Column: Positioning + Oscilloscope + Telemetry -->
+    <!-- Above-the-Fold Hero: Positioning + Obsidian Atelier Portrait -->
+    <section class="pt-10 sm:pt-14 pb-8 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+        <!-- Left Column: Positioning + CTAs + Telemetry -->
         <div class="lg:col-span-7 space-y-6">
             <div
                 class="atelier-rise flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-[#34D399]"
@@ -83,15 +83,10 @@ const pageDescription =
                 </a>
             </div>
 
-            <!-- Live 60 FPS Precision Oscilloscope -->
-            <div class="atelier-rise pt-1" style="--delay: 230ms">
-                <MarketingBrainCanvas client:load />
-            </div>
-
             <!-- 3 Tactile Outcome Counters -->
             <div
-                class="atelier-rise grid grid-cols-3 gap-3"
-                style="--delay: 290ms"
+                class="atelier-rise grid grid-cols-3 gap-3 pt-1"
+                style="--delay: 240ms"
             >
                 <a
                     href="#projects"
@@ -129,8 +124,78 @@ const pageDescription =
             </div>
         </div>
 
-        <!-- Right Column: Live Daily Work Digest Log -->
-        <div class="lg:col-span-5 atelier-rise" style="--delay: 160ms">
+        <!-- Right Column: Obsidian Atelier Styled Portrait of Steve -->
+        <div class="lg:col-span-5 flex justify-center lg:justify-end atelier-rise" style="--delay: 140ms">
+            <div class="relative w-full max-w-[400px] group">
+                <!-- Subtle Warm Signal Amber Ambient Backlight -->
+                <div
+                    class="absolute -inset-0.5 rounded-3xl bg-gradient-to-br from-[#E89B2D]/35 via-[#23262F]/50 to-[#34D399]/25 blur-sm opacity-75 group-hover:opacity-100 transition-opacity duration-500"
+                    aria-hidden="true"
+                ></div>
+
+                <div class="relative atelier-card rounded-3xl p-2.5 bg-[#121419] border border-[#2C303C] overflow-hidden">
+                    <div class="relative rounded-2xl overflow-hidden aspect-square bg-[#0B0C0E]">
+                        <Image
+                            src={profileImage}
+                            alt="Steve R Gibson — AI Marketing Strategist & Author"
+                            width={800}
+                            height={800}
+                            loading="eager"
+                            class="w-full h-full object-cover object-top group-hover:scale-[1.02] transition-transform duration-500"
+                        />
+                        <!-- Subtle Vignette + Precision Corner Reticles -->
+                        <div
+                            class="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#0B0C0E]/80 via-transparent to-transparent"
+                            aria-hidden="true"
+                        ></div>
+                        <span class="pointer-events-none absolute top-3 left-3 w-3 h-3 border-t border-l border-[#E89B2D]/70" aria-hidden="true"></span>
+                        <span class="pointer-events-none absolute top-3 right-3 w-3 h-3 border-t border-r border-[#E89B2D]/70" aria-hidden="true"></span>
+
+                        <!-- Bottom Identity Strip Inside Frame -->
+                        <div class="absolute bottom-3 left-3 right-3 px-3.5 py-2.5 rounded-xl bg-[#0B0C0E]/85 backdrop-blur-md border border-[#23262F] flex items-center justify-between gap-2">
+                            <div>
+                                <div class="text-xs font-extrabold tracking-wide text-[#F2F0EA]">
+                                    STEVE R GIBSON
+                                </div>
+                                <div class="font-mono text-[10px] uppercase tracking-wider text-[#9CA3AF]">
+                                    AI Systems · Growth · Author
+                                </div>
+                            </div>
+                            <span class="inline-flex items-center gap-1.5 px-2 py-1 rounded-md bg-[#121419] border border-[#23262F] font-mono text-[10px] font-bold text-[#34D399]">
+                                <span class="w-1.5 h-1.5 rounded-full bg-[#34D399] animate-pulse"></span>
+                                BUILDING
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Atelier Instrument Deck: Oscilloscope + Daily Digest Log -->
+    <section class="pb-14 grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <div class="lg:col-span-7 space-y-5 atelier-rise" style="--delay: 260ms">
+            <MarketingBrainCanvas client:load />
+            <div class="atelier-card rounded-2xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div class="space-y-1">
+                    <div class="font-mono text-[11px] font-bold uppercase tracking-widest text-[#E89B2D]">
+                        Live Signal Architecture
+                    </div>
+                    <p class="text-xs sm:text-sm text-[#9CA3AF] leading-relaxed">
+                        Switch channels above to inspect how Scouts, Agents, CRM Profit Loops,
+                        and GEO / MCP systems work together in production.
+                    </p>
+                </div>
+                <a
+                    href="/ai"
+                    class="px-4 py-2 rounded-lg bg-[#0D0F13] border border-[#23262F] hover:border-[#E89B2D]/60 font-mono text-xs font-bold text-[#F2F0EA] shrink-0 text-center transition-colors"
+                >
+                    Open Frameworks &rarr;
+                </a>
+            </div>
+        </div>
+
+        <div class="lg:col-span-5 atelier-rise" style="--delay: 300ms">
             <DailyDigestLog client:load />
         </div>
     </section>

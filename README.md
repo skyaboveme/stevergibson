@@ -1,5 +1,5 @@
 PROFESSIONAL SUMMARY
-Marketing Director with 15+ years leading integrated, cross-functional, multi-channel growth for national brands and high-growth organizations. Connect customer insight to positioning, messaging, and full-funnel execution across Search, Paid Social, Programmatic, and YouTube, backed by rigorous measurement, forecasting, and continuous testing. 
+Marketing Director with 25+ years leading integrated, cross-functional, multi-channel growth for national brands and high-growth organizations. Connect customer insight to positioning, messaging, and full-funnel execution across Search, Paid Social, Programmatic, and YouTube, backed by rigorous measurement, forecasting, and continuous testing. 
 
 CORE SKILLS
 Integrated Marketing Strategy • GTM and Campaign Planning • Positioning, Messaging, and Creative Briefing • Full-Funnel Media (Search, Programmatic, YouTube, Paid Social) • Lifecycle/CRM and Nurture • Attribution and Analytics (GA4, offline + CRM) • Budget Ownership, Forecasting, and Pacing • Experimentation and Incrementality Testing • Agency and Vendor Management • Executive Communication • Team Leadership • Funnel Metrics (CAC, LTV, MQL/SQL, Lead-to-Sale, Pipeline, Revenue Attribution)

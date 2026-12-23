@@ -10,6 +10,7 @@ import MarketingBrainCanvas from "../components/MarketingBrainCanvas.jsx";
 import DailyDigestLog from "../components/DailyDigestLog.jsx";
 import AIImpactMatrix from "../components/AIImpactMatrix.jsx";
 import TopProjectsShowcase from "../components/TopProjectsShowcase.jsx";
+import AIFieldNotes from "../components/AIFieldNotes.jsx";
 import digestData from "../data/digest.json";
 import { getCollection } from "astro:content";
 
@@ -65,17 +66,17 @@ const pageDescription =
                 style="--delay: 180ms"
             >
                 <a
-                    href="#projects"
+                    href="#field-notes"
                     class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#E89B2D] hover:bg-[#f0a83e] text-[#0B0C0E] font-bold text-sm transition-colors"
                 >
-                    <span>See Top Projects</span>
+                    <span>AI Builds &amp; News Takes</span>
                     <span aria-hidden="true">&rarr;</span>
                 </a>
                 <a
-                    href="#how-i-help"
+                    href="#projects"
                     class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-[#121419] border border-[#23262F] hover:border-[#E89B2D]/60 text-[#F2F0EA] font-semibold text-sm transition-colors"
                 >
-                    How I Help
+                    Top Projects
                 </a>
                 <a
                     href="/now"
@@ -200,6 +201,41 @@ const pageDescription =
         <div class="lg:col-span-5 atelier-rise" style="--delay: 300ms">
             <DailyDigestLog client:load />
         </div>
+    </section>
+
+    <!-- Live AI News Takes & Build Notes Stream -->
+    <section id="field-notes" class="py-16 border-t border-[#1E2026] scroll-mt-20">
+        <div class="flex flex-wrap items-end justify-between gap-4 mb-10">
+            <div class="max-w-3xl space-y-2.5">
+                <div class="font-mono text-xs font-bold uppercase tracking-widest text-[#E89B2D]">
+                    Live From the Lab &amp; The Newsroom
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-[#F2F0EA]">
+                    AI News Takes &amp; Build Notes
+                </h2>
+                <p class="text-sm sm:text-base text-[#9CA3AF] leading-relaxed">
+                    Frequently updated snapshots of what I’m building in AI right now—plus
+                    my practical take on the AI news stories that actually matter for
+                    operators, marketers, and builders.
+                </p>
+            </div>
+            <div class="flex items-center gap-4 shrink-0">
+                <a
+                    href="/blog"
+                    class="font-mono text-xs font-bold text-[#E89B2D] hover:underline"
+                >
+                    Deep-Dive Essays &rarr;
+                </a>
+                <a
+                    href="/now"
+                    class="font-mono text-xs font-bold text-[#34D399] hover:underline"
+                >
+                    Full /now Log &rarr;
+                </a>
+            </div>
+        </div>
+
+        <AIFieldNotes client:load limit={6} />
     </section>
 
     <!-- What I'm Building & Top Projects -->

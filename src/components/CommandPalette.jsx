@@ -2,9 +2,10 @@ import React, { useState, useEffect, useMemo, useRef } from 'react';
 
 const CORE_PAGES = [
     { title: 'Overview / Home', url: '/', group: 'Pages', tag: 'Home' },
+    { title: 'AI News Takes & Build Notes', url: '/#field-notes', group: 'Pages', tag: 'Live' },
     { title: 'Top Projects & Active Builds', url: '/#projects', group: 'Pages', tag: 'Projects' },
     { title: 'Now — What I Am Working On & Top Projects', url: '/now', group: 'Pages', tag: 'Now' },
-    { title: 'All Essays & Interactive Labs (33)', url: '/blog', group: 'Pages', tag: 'Blog' },
+    { title: 'All Essays & Interactive Labs', url: '/blog', group: 'Pages', tag: 'Blog' },
     { title: 'Book — The Question Engine (From Keywords to ChatGPT)', url: '/book#the-question-engine', group: 'Pages', tag: 'Book' },
     { title: 'Book — Be Found on AI', url: '/book#be-found-on-ai', group: 'Pages', tag: 'Book' },
     { title: 'Applied AI Marketing Lab', url: '/ai', group: 'Pages', tag: 'Sandbox' },

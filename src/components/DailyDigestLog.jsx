@@ -82,7 +82,17 @@ export default function DailyDigestLog() {
                                 <span className="text-[#6B7280]">{activeDay.date}</span>
                             </div>
                             <p className="text-xs sm:text-[13px] text-[#D1D5DB] leading-relaxed">
-                                {item.text}
+                                {item.url ? (
+                                    <a
+                                        href={item.url}
+                                        className="hover:text-[#F2F0EA] transition-colors inline"
+                                    >
+                                        {item.text}{' '}
+                                        <span className="font-mono text-[#E89B2D]">→</span>
+                                    </a>
+                                ) : (
+                                    item.text
+                                )}
                             </p>
                         </div>
                     ))}

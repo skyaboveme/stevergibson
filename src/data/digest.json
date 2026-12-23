@@ -1,11 +1,84 @@
 {
-  "lastSynced": "Dec 10, 2026",
-  "source": "Gmail Daily Work Digest",
+  "lastSynced": "Dec 23, 2026",
+  "source": "Daily AI Work & News Sync",
   "days": [
+    {
+      "date": "Dec 23, 2026",
+      "iso": "2026-12-23",
+      "label": "Today",
+      "mood": "Live pipeline",
+      "headline": "AI News Takes stream live, 21% MoM efficiency gain & agent commerce essay",
+      "items": [
+        {
+          "tag": "SHIPPED",
+          "text": "Launched the live AI News Takes & Build Notes stream on stevergibson.com with daily & twice-weekly auto-publishing."
+        },
+        {
+          "tag": "AI NEWS",
+          "text": "Published commentary on Adobe's Cyber Week data: LLM traffic jumped 91% YoY (+72% conversion), yet 1 in 10 pages broke for personal AI agents.",
+          "url": "/blog/personal-ai-agents-three-audiences/"
+        },
+        {
+          "tag": "AI OPS",
+          "text": "CRM-connected paid search & daily scout loop trimmed average cost-per-signed-client by 21% MoM while holding deal value steady."
+        },
+        {
+          "tag": "AGENTS",
+          "text": "Bastropia's autonomous publishing desk shipped continuous PR updates across local news, events, and community feeds."
+        },
+        {
+          "tag": "GUARDRAILS",
+          "text": "Tracking OpenAI's EIM1 halt & Anthropic's Opus/Sonnet 5.6 constitution updates—more proof scoped permissions beat blind autonomy."
+        }
+      ]
+    },
+    {
+      "date": "Dec 22, 2026",
+      "iso": "2026-12-22",
+      "label": "Dec 22",
+      "mood": "Compounding",
+      "headline": "Paid search efficiency peak, Bastropia scouts & defensive AI benchmarks",
+      "items": [
+        {
+          "tag": "PAID MEDIA",
+          "text": "Offline-conversion value loop hit a 23% MoM reduction in cost-per-signed-client with a 3% lift in average contract value."
+        },
+        {
+          "tag": "BUILD",
+          "text": "Expanded automated content and PR workflows across Bastropia and client marketing repositories."
+        },
+        {
+          "tag": "AI NEWS",
+          "text": "Anthropic's Claude OSS Scanner reached 21,337 patched open-source bugs in 11 weeks—a textbook win for continuous defensive AI scouts."
+        }
+      ]
+    },
+    {
+      "date": "Dec 18, 2026",
+      "iso": "2026-12-18",
+      "label": "Dec 18",
+      "mood": "Deep essay",
+      "headline": "Published The AI Interface War interactive essay on Grokbot, Minis, Cursor & Duet",
+      "items": [
+        {
+          "tag": "WRITING",
+          "text": "Shipped The AI Interface War with two interactive React labs exploring Prompt → Bot → Agent → Dissolving UI lock-in.",
+          "url": "/blog/the-ai-interface-war/"
+        },
+        {
+          "tag": "AI NEWS",
+          "text": "Agentic AI voted #1 Big Tech story of 2026—with 32% of orgs building custom software with coding agents instead of buying SaaS."
+        },
+        {
+          "tag": "SITE",
+          "text": "Refined homepage positioning around Engineered, Autonomous, Agentic, Persuasive Development and 25+ years of execution."
+        }
+      ]
+    },
     {
       "date": "Dec 10, 2026",
       "iso": "2026-12-10",
-      "label": "Today",
+      "label": "Dec 10",
       "mood": "Feasting on tokens",
       "headline": "14 new client bots shipped, free Grokbot credit refresh & two-book showcase",
       "items": [

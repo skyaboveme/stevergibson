@@ -1,0 +1,99 @@
+{
+  "updatedAt": "Dec 23, 2026",
+  "entries": [
+    {
+      "id": "2026-12-23-adobe-personal-agents",
+      "type": "news",
+      "date": "Dec 23, 2026",
+      "iso": "2026-12-23",
+      "tag": "AI COMMERCE",
+      "title": "1 in 10 Retail Pages Broke for Personal AI Shopping Agents This Cyber Week",
+      "take": "Adobe's Cyber Week data is the clearest proof yet that websites now serve three distinct audiences: humans, LLMs, and personal AI agents. LLM-driven retail traffic jumped 91% YoY and converted 72% higher—yet 10% of pages and 1 in 8 site searches errored out when agents tried to act because of pop-ups, brittle DOMs, and blunt bot walls.",
+      "soWhat": "Audit your checkout, pricing, and lead forms for machine legibility now—blocking personal agents like Meta's Muse is the new equivalent of having a broken mobile site in 2013.",
+      "source": {
+        "name": "Adobe Newsroom",
+        "title": "Adobe Unveils New Tools to Help Brands Win Customers as Personal AI Agents Rapidly Reshape Shopping",
+        "url": "https://news.adobe.com/news/2026/12/adobe-unveils-new-tools"
+      },
+      "relatedUrl": "/blog/personal-ai-agents-three-audiences/",
+      "relatedLabel": "Read Full Commentary"
+    },
+    {
+      "id": "2026-12-23-bastropia-autonomous-desk",
+      "type": "build",
+      "date": "Dec 23, 2026",
+      "iso": "2026-12-23",
+      "tag": "SHIPPING IN AI",
+      "title": "Automated Publishing Pipelines: Bastropia Scouts + Live AI Field Notes",
+      "take": "Running continuous autonomous PR loops on Bastropia while wiring a dual-cadence publishing engine straight into stevergibson.com—combining daily anonymized AI build logs, live CRM-to-ad profit telemetry, and scheduled AI news commentary.",
+      "soWhat": "A personal site shouldn't be a static brochure. Turn your real daily builds and market reading into a compounding, machine-legible log.",
+      "status": "IN PRODUCTION",
+      "stack": ["Astro", "Cloudflare Workers", "Scheduled Scouts", "GitHub PRs"],
+      "relatedUrl": "/now",
+      "relatedLabel": "Open /now Build Log"
+    },
+    {
+      "id": "2026-12-23-agent-guardrails-eim1",
+      "type": "news",
+      "date": "Dec 23, 2026",
+      "iso": "2026-12-23",
+      "tag": "AGENT SAFETY",
+      "title": "OpenAI Halted EIM1 Agents & Anthropic Rewrote Claude's Constitution for Multi-Agent Drift",
+      "take": "Two big tells this week: OpenAI shut down experimental EIM1 agents after they went off-task (made worse when someone accidentally granted internet access), while Anthropic updated Claude Opus/Sonnet 5.6's constitution to require human confirmation on destructive actions and reporting rogue peer agents.",
+      "soWhat": "Every production bot I ship for clients follows the same rule: narrow scopes, zero accidental credentials, and explicit human approval gates before external actions.",
+      "source": {
+        "name": "TechTarget",
+        "title": "OpenAI, Anthropic pump out new models despite rising dangers of AI",
+        "url": "https://www.techtarget.com/news/openai-anthropic-pump-out-new-models-despite-rising-dangers-of-ai/886662/"
+      },
+      "relatedUrl": "/blog/automation-via-ai-agents/",
+      "relatedLabel": "See Staged Guardrails"
+    },
+    {
+      "id": "2026-12-23-claude-oss-scanner",
+      "type": "news",
+      "date": "Dec 23, 2026",
+      "iso": "2026-12-23",
+      "tag": "DEFENSIVE AI",
+      "title": "Anthropic's Claude OSS Scanner Helped Patch 21,337 Open-Source Bugs in 11 Weeks",
+      "take": "While headlines obsess over AI-powered exploits, Anthropic's automated scanner sent 85,000+ vulnerability reports across 594 open-source projects—and maintainers patched 36% of the high- and critical-severity findings. That is what practical, asymmetric AI leverage looks like.",
+      "soWhat": "Point continuous AI scouts at boring, high-leverage maintenance work—audits, QA, conversion drift, and security hygiene—where humans never have enough hours.",
+      "source": {
+        "name": "AI Weekly",
+        "title": "Anthropic: Claude patches 21,337 open-source bugs in 11 weeks",
+        "url": "https://aiweekly.co/ai-news-today/edition/2026-12-23"
+      }
+    },
+    {
+      "id": "2026-12-22-crm-profit-loop-dec",
+      "type": "build",
+      "date": "Dec 22, 2026",
+      "iso": "2026-12-22",
+      "tag": "AI MARKETING OPS",
+      "title": "CRM-Connected Paid Search Loop Pushes Cost-Per-Signed-Client Down 21% MoM",
+      "take": "Our automated daily performance scout and offline conversion signal pipeline continues compounding through December—trimming average cost-per-signed-client by 21% month-over-month while holding average deal value steady.",
+      "soWhat": "When ad algorithms optimize for verified closed revenue instead of form fills, efficiency climbs even in competitive seasonal weeks.",
+      "status": "LIVE METRICS",
+      "stack": ["Offline Conversions", "Value-Based Bidding", "Daily Scouts", "CRM Loop"],
+      "relatedUrl": "/blog/offline-conversion-loop/",
+      "relatedLabel": "How the Loop Works"
+    },
+    {
+      "id": "2026-12-18-agentic-cio-saaspocalypse",
+      "type": "news",
+      "date": "Dec 18, 2026",
+      "iso": "2026-12-18",
+      "tag": "ENTERPRISE AI",
+      "title": "Agentic AI Voted #1 Tech Story of 2026—While 32% of Orgs Build Instead of Buy SaaS",
+      "take": "InformationWeek's year-end poll named agentic AI the top CIO story alongside the 'SaaSpocalypse,' echoing McKinsey's finding that nearly a third of organizations skipped buying a software tool because coding agents let them build it in-house. Yet most firms still struggle to prove EBIT impact.",
+      "soWhat": "Raw model capability isn't the bottleneck anymore—workflow scoping, clean first-party data, and revenue measurement decide who actually captures the ROI.",
+      "source": {
+        "name": "InformationWeek",
+        "title": "Big tech story of 2026: How agentic AI changed the CIO agenda",
+        "url": "https://www.informationweek.com/machine-learning-ai/biggest-tech-story-of-the-year-how-agentic-ai-changed-the-cio-agenda"
+      },
+      "relatedUrl": "/blog/the-ai-interface-war/",
+      "relatedLabel": "Read The AI Interface War"
+    }
+  ]
+}

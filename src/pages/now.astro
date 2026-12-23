@@ -3,6 +3,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import { getEntry } from "astro:content";
 import DailyDigestLog from "../components/DailyDigestLog.jsx";
 import TopProjectsShowcase from "../components/TopProjectsShowcase.jsx";
+import AIFieldNotes from "../components/AIFieldNotes.jsx";
 
 const nowData = await getEntry("now", "current");
 if (!nowData) {
@@ -12,7 +13,7 @@ const { updatedAt, focus_items } = nowData.data;
 
 const pageTitle = "Now — What I'm Working On & Top Projects | Steve R Gibson";
 const description =
-    "Live build log of what Steve R Gibson is working on right now: 14+ client AI bots, automated community platforms, Answer Engine Optimization, books, and daily field notes.";
+    "Live build log of what Steve R Gibson is working on right now: 14+ client AI bots, automated community platforms, Answer Engine Optimization, books, and daily AI field notes.";
 ---
 
 <BaseLayout title={pageTitle} description={description}>
@@ -29,7 +30,7 @@ const description =
             </h1>
 
             <p class="text-base sm:text-lg text-[#9CA3AF] leading-relaxed">
-                A live snapshot of my active builds, top projects, experiments, and
+                A live snapshot of my active builds, top projects, AI news takes, and
                 daily focus—inspired by{" "}
                 <a
                     href="https://nownownow.com/about"
@@ -45,10 +46,16 @@ const description =
 
             <div class="flex flex-wrap gap-2.5 pt-1">
                 <a
-                    href="#top-projects"
+                    href="#field-notes"
                     class="px-4 py-2.5 rounded-xl bg-[#E89B2D] hover:bg-[#f0a83e] text-[#0B0C0E] font-bold text-xs font-mono uppercase tracking-wider transition-colors"
                 >
-                    Top Projects &rarr;
+                    AI Builds &amp; News Takes &rarr;
+                </a>
+                <a
+                    href="#top-projects"
+                    class="px-4 py-2.5 rounded-xl bg-[#121419] border border-[#23262F] hover:border-[#E89B2D]/60 text-[#D1D5DB] font-mono text-xs uppercase tracking-wider transition-colors"
+                >
+                    Top Projects
                 </a>
                 <a
                     href="#active-focus"
@@ -62,6 +69,32 @@ const description =
         <div class="lg:col-span-5">
             <DailyDigestLog client:load />
         </div>
+    </section>
+
+    <!-- Live AI Field Notes & News Takes -->
+    <section id="field-notes" class="py-14 border-t border-[#1E2026] scroll-mt-20">
+        <div class="flex flex-wrap items-end justify-between gap-4 mb-8">
+            <div class="space-y-2 max-w-2xl">
+                <div class="font-mono text-xs font-bold uppercase tracking-widest text-[#34D399]">
+                    Live From the Lab &amp; The Newsroom
+                </div>
+                <h2 class="text-3xl font-extrabold tracking-tight text-[#F2F0EA]">
+                    AI News Takes &amp; Build Notes
+                </h2>
+                <p class="text-sm sm:text-base text-[#9CA3AF]">
+                    Short, frequently updated field notes on what I’m building in AI—and my
+                    practical take on the AI stories actually worth paying attention to.
+                </p>
+            </div>
+            <a
+                href="/blog"
+                class="font-mono text-xs font-bold text-[#E89B2D] hover:underline shrink-0"
+            >
+                Full AI Commentary &rarr;
+            </a>
+        </div>
+
+        <AIFieldNotes client:load limit={6} />
     </section>
 
     <!-- Top Projects Showcase -->

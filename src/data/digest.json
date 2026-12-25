@@ -1,11 +1,37 @@
 {
-  "lastSynced": "Dec 23, 2026",
+  "lastSynced": "Dec 25, 2026",
   "source": "Daily AI Work & News Sync",
   "days": [
     {
+      "date": "Dec 25, 2026",
+      "iso": "2026-12-25",
+      "label": "Today",
+      "mood": "Continuous autonomy",
+      "headline": "Bastropia holiday scouts ship 5 automated PRs, Cloudflare logs 3,000% AI attack surge & marketing loop holds +14% efficiency",
+      "items": [
+        {
+          "tag": "AGENTS",
+          "text": "Bastropia's autonomous news desk ran continuous holiday publishing, automatically drafting and merging 5 production PRs across local history, job snapshots, and media."
+        },
+        {
+          "tag": "AI DEFENSE",
+          "text": "Cloudflare reports incident calls surged 3,000% since Dec 1 as attackers weaponize agentic offensive frameworks against non-production APIs and error messages.",
+          "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
+        },
+        {
+          "tag": "AI OPS",
+          "text": "CRM-connected performance scout held a 14% MoM reduction in average cost-per-signed-client into late December while holding contract values steady."
+        },
+        {
+          "tag": "GUARDRAILS",
+          "text": "Hardened edge identity gates and session-token rate limits across worker fleets to block autonomous scrapers and unauthenticated model probes."
+        }
+      ]
+    },
+    {
       "date": "Dec 23, 2026",
       "iso": "2026-12-23",
-      "label": "Today",
+      "label": "Dec 23",
       "mood": "Live pipeline",
       "headline": "AI News Takes stream live, 21% MoM efficiency gain & agent commerce essay",
       "items": [

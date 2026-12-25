@@ -1,6 +1,37 @@
 {
-  "updatedAt": "Dec 23, 2026",
+  "updatedAt": "Dec 25, 2026",
   "entries": [
+    {
+      "id": "2026-12-25-cloudflare-agentic-attacks",
+      "type": "news",
+      "date": "Dec 25, 2026",
+      "iso": "2026-12-25",
+      "tag": "AGENT DEFENSE",
+      "title": "Cloudflare Incident Calls Jump 3,000% as Attackers Weaponize Agentic Offensive Frameworks",
+      "take": "Cloudflare's front-line incident report reveals that attackers have abandoned manual SQL injections in favor of autonomous agent loops that turn verbose error messages into live exploit roadmaps. The biggest vulnerability isn't production—it's staging subdomains and PR preview environments running without edge identity gates. Rotating proxies make IP rate-limiting obsolete; if your security doesn't gate by session tokens and model identity at the edge, you're leaving the back door wide open for autonomous scrapers.",
+      "soWhat": "Put Cloudflare Access or identity-gated tunnels in front of every non-production URL and rate-limit by API token, not IP address.",
+      "source": {
+        "name": "Cloudflare Blog",
+        "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+        "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
+      },
+      "relatedUrl": "/blog/automation-via-ai-agents/",
+      "relatedLabel": "See Staged Guardrails"
+    },
+    {
+      "id": "2026-12-25-bastropia-holiday-desk",
+      "type": "build",
+      "date": "Dec 25, 2026",
+      "iso": "2026-12-25",
+      "tag": "AUTONOMOUS DESK",
+      "title": "Autonomous News Desk Runs Continuous Christmas Publishing Across 5 Merged PRs",
+      "take": "While everyone is off for the holiday, Bastropia's automated scout and publishing desk didn't miss a beat—generating, validating, and merging 5 production PRs today covering Christmas Day features, county history, gas price telemetry, and local job snapshots. Zero manual human editing needed to keep the community informed.",
+      "soWhat": "When your AI pipelines are decoupled into small deterministic collectors, structured JSON validation, and automated GitHub PR loops, continuous publishing runs reliably 365 days a year.",
+      "status": "IN PRODUCTION",
+      "stack": ["Astro", "GitHub Actions", "Automated PRs", "Scheduled Scouts", "Cloudflare"],
+      "relatedUrl": "https://github.com/skyaboveme/Bastropia",
+      "relatedLabel": "View Bastropia Repo"
+    },
     {
       "id": "2026-12-23-adobe-personal-agents",
       "type": "news",

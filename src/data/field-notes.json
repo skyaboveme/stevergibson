@@ -1,6 +1,37 @@
 {
-  "updatedAt": "Dec 25, 2026",
+  "updatedAt": "Dec 26, 2026",
   "entries": [
+    {
+      "id": "2026-12-26-bbva-agent-password-ban",
+      "type": "news",
+      "date": "Dec 26, 2026",
+      "iso": "2026-12-26",
+      "tag": "AGENT GUARDRAILS",
+      "title": "BBVA Rewrites Retail Banking Contract to Explicitly Bar Customers From Sharing Passwords With AI Agents",
+      "take": "Just as Anthropic rolls out Claude Saved Logins to let agentic browsers store user credentials and act in the background, Spain's BBVA is updating its retail banking terms starting February 24, 2027 to explicitly ban sharing passwords with AI agents and bots. Crucially, BBVA is disclaiming all liability for agent-driven actions, shifting 100% of financial risk onto account holders if a third-party bot makes unauthorized transfers or errors. This is the first major institutional firewall against personal shopping and financial agents—and it highlights why headless browser scraping is a brittle dead end compared to scoped, delegated OAuth/MCP credentials.",
+      "soWhat": "Don't build client automation workflows that rely on raw user passwords or brittle web scrapers; design for tokenized, scoped permissions before enterprise banks and platforms lock down access.",
+      "source": {
+        "name": "The Next Web",
+        "title": "BBVA will bar customers from giving AI agents their bank passwords",
+        "url": "https://thenextweb.com/news/bbva-ai-agents-bank-passwords-contract-clause"
+      },
+      "relatedUrl": "/blog/automation-via-ai-agents/",
+      "relatedLabel": "Read Agent Guardrails Architecture"
+    },
+    {
+      "id": "2026-12-26-bastropia-civic-data-pipeline",
+      "type": "build",
+      "date": "Dec 26, 2026",
+      "iso": "2026-12-26",
+      "tag": "CIVIC DATA PIPELINE",
+      "title": "Autonomous Scouts Ingest Municipal Grant Awards & County Workforce Telemetry",
+      "take": "Shipped three automated production PRs for Bastropia today, adding structured tracking for the 1883 County Courthouse restoration grant alongside our live county employment snapshot and daily historical archives. The scouts pull from public notices, validate schema against our Astro content collections, and open auto-merged PRs without touching human hands.",
+      "soWhat": "Local journalism and civic intelligence don't require huge newsrooms—deterministic web scrapers paired with LLM summarizers keep rural communities informed in real time.",
+      "status": "IN PRODUCTION",
+      "stack": ["Astro", "GitHub Actions", "Content Collections", "Cloudflare", "Automated PRs"],
+      "relatedUrl": "https://github.com/skyaboveme/Bastropia",
+      "relatedLabel": "View Bastropia Repo"
+    },
     {
       "id": "2026-12-25-cloudflare-agentic-attacks",
       "type": "news",

@@ -1,11 +1,38 @@
 {
-  "lastSynced": "Dec 25, 2026",
+  "lastSynced": "Dec 26, 2026",
   "source": "Daily AI Work & News Sync",
   "days": [
     {
+      "date": "Dec 26, 2026",
+      "iso": "2026-12-26",
+      "label": "Today",
+      "mood": "Gated autonomy",
+      "headline": "Banks ban AI agent passwords, Bastropia civic scouts ship 3 PRs & CRM profit loop holds -14% CPL",
+      "items": [
+        {
+          "tag": "AI NEWS",
+          "text": "BBVA rewrote customer contracts to bar sharing passwords with AI agents, shifting 100% of transaction liability to users as agentic browsers add credential vaults.",
+          "url": "https://thenextweb.com/news/bbva-ai-agents-bank-passwords-contract-clause"
+        },
+        {
+          "tag": "AGENTS",
+          "text": "Bastropia's autonomous news desk merged 3 new production PRs today covering courthouse restoration grants, county job trends, and historical archives."
+        },
+        {
+          "tag": "AI OPS",
+          "text": "CRM-connected paid search loop sustained a 14% MoM drop in average cost-per-signed-client heading into year-end while holding contract value steady."
+        },
+        {
+          "tag": "GUARDRAILS",
+          "text": "Enforced scoped token delegation and identity-gated worker runtimes across client fleets to replace brittle password-based scraping.",
+          "url": "/blog/automation-via-ai-agents/"
+        }
+      ]
+    },
+    {
       "date": "Dec 25, 2026",
       "iso": "2026-12-25",
-      "label": "Today",
+      "label": "Dec 25",
       "mood": "Continuous autonomy",
       "headline": "Bastropia holiday scouts ship 5 automated PRs, Cloudflare logs 3,000% AI attack surge & marketing loop holds +14% efficiency",
       "items": [
@@ -156,27 +183,6 @@
         {
           "tag": "WRITING",
           "text": "Published 5 interactive AI essays with live agent, scout, and economy simulators."
-        }
-      ]
-    },
-    {
-      "date": "Dec 8, 2026",
-      "iso": "2026-12-08",
-      "label": "Dec 8",
-      "mood": "Systems build",
-      "headline": "Multi-agent scout relay & Answer Engine Optimization audits",
-      "items": [
-        {
-          "tag": "AGENTS",
-          "text": "Wired Scout → Agent → Bot relay patterns for automated market and funnel anomaly detection."
-        },
-        {
-          "tag": "PAID MEDIA",
-          "text": "Refined offline conversion signal weighting between high-intent Search and Performance Max."
-        },
-        {
-          "tag": "GEO",
-          "text": "Audited llms.txt and JSON-LD machine legibility across buyer-stage AI queries."
         }
       ]
     }

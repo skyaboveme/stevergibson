@@ -1,11 +1,38 @@
 {
-  "lastSynced": "Dec 26, 2026",
+  "lastSynced": "Dec 28, 2026",
   "source": "Daily AI Work & News Sync",
   "days": [
     {
+      "date": "Dec 28, 2026",
+      "iso": "2026-12-28",
+      "label": "Today",
+      "mood": "Defensive guardrails",
+      "headline": "Google restricts Gemini crypto exploits, Bastropia scouts ship 5 production PRs & CRM loop holds -13% CPL",
+      "items": [
+        {
+          "tag": "AI NEWS",
+          "text": "Google rolled out hard guardrails across Gemini models (starting with Carbon and Neon) to block automated attacks against cryptographic schemes, navigating the tightrope between defensive research and capability safety.",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+        },
+        {
+          "tag": "AGENTS",
+          "text": "Bastropia's autonomous news desk merged 5 production PRs today covering SH 95 highway expansion telemetry, civic news packages, county job openings, and local economic snapshots."
+        },
+        {
+          "tag": "AI OPS",
+          "text": "CRM-connected paid search loop sustained a 13% MoM drop in average cost-per-signed-client into late December while holding deal values steady."
+        },
+        {
+          "tag": "GUARDRAILS",
+          "text": "Hardened API and model execution boundaries across client automation pipelines to defend against model jailbreaks and unauthenticated automated probing.",
+          "url": "/blog/automation-via-ai-agents/"
+        }
+      ]
+    },
+    {
       "date": "Dec 26, 2026",
       "iso": "2026-12-26",
-      "label": "Today",
+      "label": "Dec 26",
       "mood": "Gated autonomy",
       "headline": "Banks ban AI agent passwords, Bastropia civic scouts ship 3 PRs & CRM profit loop holds -14% CPL",
       "items": [
@@ -154,35 +181,6 @@
         {
           "tag": "AI OPS",
           "text": "Dialed in the automated 7 AM Gmail digest pipeline and interactive 9-outcome AI blueprint matrix."
-        }
-      ]
-    },
-    {
-      "date": "Dec 9, 2026",
-      "iso": "2026-12-09",
-      "label": "Dec 9",
-      "mood": "Shipping fast",
-      "headline": "Meta glasses field notes, automated community site & AI paid search efficiency",
-      "items": [
-        {
-          "tag": "GEAR",
-          "text": "Just got the Meta glasses — testing hands-free AI voice capture for daily work notes."
-        },
-        {
-          "tag": "SHIPPED",
-          "text": "Automated an entire community site end-to-end with scheduled scouts and content pipelines."
-        },
-        {
-          "tag": "TOKENS",
-          "text": "Running low on Grokbot tokens — and I'm on the Ultra plan."
-        },
-        {
-          "tag": "AI OPS",
-          "text": "CRM-connected paid search loop cut cost-per-signed-client by 16% MoM while holding value steady."
-        },
-        {
-          "tag": "WRITING",
-          "text": "Published 5 interactive AI essays with live agent, scout, and economy simulators."
         }
       ]
     }

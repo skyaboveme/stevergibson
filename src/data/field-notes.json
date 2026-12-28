@@ -1,6 +1,37 @@
 {
-  "updatedAt": "Dec 26, 2026",
+  "updatedAt": "Dec 28, 2026",
   "entries": [
+    {
+      "id": "2026-12-28-google-gemini-crypto-guardrails",
+      "type": "news",
+      "date": "Dec 28, 2026",
+      "iso": "2026-12-28",
+      "tag": "MODEL GUARDRAILS",
+      "title": "Google Restricts Gemini Models to Prevent Weakening Cryptographic Hardness Assumptions",
+      "take": "Following NSA warnings and joint post-quantum migration pledges with Apple and Anthropic, Google updated its terms and baked runtime guardrails into frontier models like Carbon and Neon to ban breaking cryptographic schemes or reducing complexity class gaps. As frontier LLMs get better at formal mathematics and automated reverse engineering, model labs are being forced to draw arbitrary safety lines between defensive analysis and offensive cryptographic disruption. The friction for developers will be false-positive refusals on legitimate crypto migration tasks, making localized validation and fallback model routing essential.",
+      "soWhat": "Expect frontier models to increasingly refuse low-level security and cryptography requests; design your agent pipelines with specialized local tooling and multi-model fallback paths instead of betting on a single vendor's API.",
+      "source": {
+        "name": "TechCrunch",
+        "title": "Google says it's adding guardrails to prevent Gemini from weakening cryptography",
+        "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+      },
+      "relatedUrl": "/blog/defending-against-agentic-attacks/",
+      "relatedLabel": "Read Agentic Defense Notes"
+    },
+    {
+      "id": "2026-12-28-bastropia-civic-scouts-pipeline",
+      "type": "build",
+      "date": "Dec 28, 2026",
+      "iso": "2026-12-28",
+      "tag": "AUTONOMOUS DESK",
+      "title": "Autonomous News Desk Ships 5 Merged PRs Across Civic Telemetry & Highway Expansions",
+      "take": "Bastropia's automated news pipeline had another flawless morning run, autonomously researching, compiling, and merging 5 production pull requests on GitHub. The scout jobs delivered a dedicated feature on Smithville SH 95 highway widening timelines, an automated civic news package, live county job postings, real-time gas price tracking, and fresh housing market snapshots. No manual copy-pasting, zero editorial bottlenecks.",
+      "soWhat": "Deterministic scrapers combined with structured Astro content schemas let lean teams run continuous, high-fidelity local journalism and telemetry on autopilot.",
+      "status": "IN PRODUCTION",
+      "stack": ["Astro", "GitHub Actions", "Content Collections", "Automated PRs", "Cloudflare"],
+      "relatedUrl": "https://github.com/skyaboveme/Bastropia",
+      "relatedLabel": "View Bastropia Repo"
+    },
     {
       "id": "2026-12-26-bbva-agent-password-ban",
       "type": "news",

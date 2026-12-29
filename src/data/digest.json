@@ -1,11 +1,39 @@
 {
-  "lastSynced": "Dec 28, 2026",
+  "lastSynced": "Dec 29, 2026",
   "source": "Daily AI Work & News Sync",
   "days": [
     {
+      "date": "Dec 29, 2026",
+      "iso": "2026-12-29",
+      "label": "Today",
+      "mood": "Permission boundaries",
+      "headline": "UK FCA warns against autonomous financial agents, Bastropia merges 10 civic PRs & CRM loop holds -14% CPL",
+      "items": [
+        {
+          "tag": "AI NEWS",
+          "text": "UK Financial Conduct Authority warned consumers against sharing passwords with AI agents as research shows 1 in 8 would allow bots to invest without per-trade approval.",
+          "url": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf"
+        },
+        {
+          "tag": "AGENTS",
+          "text": "Bastropia's autonomous news desk merged 10 production PRs today covering an LS Electric campus feature, daily media broadcasts, and live civic telemetry.",
+          "url": "https://github.com/skyaboveme/Bastropia"
+        },
+        {
+          "tag": "AI OPS",
+          "text": "CRM-connected paid search loop held a 14% MoM reduction in average cost-per-signed-client through late December while holding contract value steady."
+        },
+        {
+          "tag": "GUARDRAILS",
+          "text": "Enforcing scoped API credentials and explicit human-in-the-loop sign-offs across client agent fleets to prevent unauthorized actions and liability leaks.",
+          "url": "/blog/automation-via-ai-agents/"
+        }
+      ]
+    },
+    {
       "date": "Dec 28, 2026",
       "iso": "2026-12-28",
-      "label": "Today",
+      "label": "Dec 28",
       "mood": "Defensive guardrails",
       "headline": "Google restricts Gemini crypto exploits, Bastropia scouts ship 5 production PRs & CRM loop holds -13% CPL",
       "items": [
@@ -154,35 +182,7 @@
           "text": "Refined homepage positioning around Engineered, Autonomous, Agentic, Persuasive Development and 25+ years of execution."
         }
       ]
-    },
-    {
-      "date": "Dec 10, 2026",
-      "iso": "2026-12-10",
-      "label": "Dec 10",
-      "mood": "Feasting on tokens",
-      "headline": "14 new client bots shipped, free Grokbot credit refresh & two-book showcase",
-      "items": [
-        {
-          "tag": "BOTS",
-          "text": "Built 14 new bots for clients that will save them hundreds of hours."
-        },
-        {
-          "tag": "TOKENS",
-          "text": "Got a free refresh on Grokbot credits one day before my renewal so I am feasting on tokens today."
-        },
-        {
-          "tag": "SHIPPED",
-          "text": "Reframed stevergibson.com around helping people and companies use AI to save time, boost accuracy, grow profit, and lower risk."
-        },
-        {
-          "tag": "BOOKS",
-          "text": "Launched the new Books hub featuring The Question Engine and Be Found on AI."
-        },
-        {
-          "tag": "AI OPS",
-          "text": "Dialed in the automated 7 AM Gmail digest pipeline and interactive 9-outcome AI blueprint matrix."
-        }
-      ]
     }
   ]
 }
+

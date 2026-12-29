@@ -1,6 +1,37 @@
 {
-  "updatedAt": "Dec 28, 2026",
+  "updatedAt": "Dec 29, 2026",
   "entries": [
+    {
+      "id": "2026-12-29-fca-ai-agent-financial-warning",
+      "type": "news",
+      "date": "Dec 29, 2026",
+      "iso": "2026-12-29",
+      "tag": "AGENT PERMISSIONS",
+      "title": "UK Financial Watchdog Warns Against Sharing Passwords as 1 in 8 Consumers Trust AI Agents to Invest",
+      "take": "The UK Financial Conduct Authority issued an urgent warning after survey data showed 12% of adults—and 30% of young consumers—would already let personal AI agents invest and trade without manual per-action approval. While half of users still draw the line at letting bots move bank balances, the regulator emphasized a critical boundary: never share banking credentials with an AI agent, and understand the vast difference between asking AI for research versus granting it execution authority. Following BBVA's customer contract rewrite last week, financial institutions and regulators are drawing a hard line against unauthenticated browser scraping and password-sharing bots.",
+      "soWhat": "Never build client automation workflows that rely on shared user credentials or ungated financial actions; enforce scoped, revocable API tokens and explicit human sign-off on irreversible money movements.",
+      "source": {
+        "name": "Financial Conduct Authority",
+        "title": "FCA urges consumers to stay in control, as 1 in 8 comfortable letting AI agents invest on their behalf",
+        "url": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf"
+      },
+      "relatedUrl": "/blog/automation-via-ai-agents/",
+      "relatedLabel": "Read Agent Guardrails Architecture"
+    },
+    {
+      "id": "2026-12-29-bastropia-industrial-telemetry-pipeline",
+      "type": "build",
+      "date": "Dec 29, 2026",
+      "iso": "2026-12-29",
+      "tag": "AUTONOMOUS DESK",
+      "title": "Autonomous News Desk Merges 10 Production PRs Across Industrial Features & Civic Telemetry",
+      "take": "Bastropia's automated news pipeline had its busiest morning yet, autonomously researching, compiling, validating, and merging 10 separate production PRs on GitHub. The scout fleet delivered an in-depth feature story and photo package on LS Electric's local manufacturing campus, fresh daily gas price telemetry, live county job postings, automated daily broadcast media, and community reader engagement tools. Zero manual copy-pasting, zero editorial bottlenecks, and instant edge deployment.",
+      "soWhat": "Small deterministic scrapers tied to Astro content collections and GitHub Actions turn continuous local journalism and civic intelligence into a reliable, set-and-forget operational engine.",
+      "status": "IN PRODUCTION",
+      "stack": ["Astro", "GitHub Actions", "Content Collections", "Cloudflare Workers", "Automated PRs"],
+      "relatedUrl": "https://github.com/skyaboveme/Bastropia",
+      "relatedLabel": "View Bastropia Repo"
+    },
     {
       "id": "2026-12-28-google-gemini-crypto-guardrails",
       "type": "news",

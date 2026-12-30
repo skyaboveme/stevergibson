@@ -1,11 +1,39 @@
 {
-  "lastSynced": "Dec 29, 2026",
+  "lastSynced": "Dec 30, 2026",
   "source": "Daily AI Work & News Sync",
   "days": [
     {
+      "date": "Dec 30, 2026",
+      "iso": "2026-12-30",
+      "label": "Today",
+      "mood": "Architectural barriers",
+      "headline": "78% of production AI agents lack human sign-off, Bastropia merges 5 civic PRs & CRM loop pushes -19% CPL",
+      "items": [
+        {
+          "tag": "AI NEWS",
+          "text": "VentureBeat survey finds 78% of companies running AI agents in production allow at least one bot to take sensitive actions—like sending external messages or modifying permissions—without human approval.",
+          "url": "https://venturebeat.com/security/78-of-respondents-with-ai-agents-in-production-say-at-least-one-can-take-a-sensitive-action-without-human-approval"
+        },
+        {
+          "tag": "AGENTS",
+          "text": "Bastropia's autonomous news desk merged 5 production PRs today covering an expiring 20% property tax appraisal cap feature, civic news packages, and weekday gas price telemetry.",
+          "url": "https://github.com/skyaboveme/Bastropia"
+        },
+        {
+          "tag": "AI OPS",
+          "text": "CRM-connected paid search loop trimmed average cost-per-signed-client by 19% MoM through late December while lifting average contract value by 3%."
+        },
+        {
+          "tag": "GUARDRAILS",
+          "text": "Architectural rule for agent fleets: place verification checkpoints outside the model runtime so autonomous workers cannot talk their way past irreversible mutations.",
+          "url": "/blog/automation-via-ai-agents/"
+        }
+      ]
+    },
+    {
       "date": "Dec 29, 2026",
       "iso": "2026-12-29",
-      "label": "Today",
+      "label": "Dec 29",
       "mood": "Permission boundaries",
       "headline": "UK FCA warns against autonomous financial agents, Bastropia merges 10 civic PRs & CRM loop holds -14% CPL",
       "items": [
@@ -158,28 +186,6 @@
         {
           "tag": "AI NEWS",
           "text": "Anthropic's Claude OSS Scanner reached 21,337 patched open-source bugs in 11 weeks—a textbook win for continuous defensive AI scouts."
-        }
-      ]
-    },
-    {
-      "date": "Dec 18, 2026",
-      "iso": "2026-12-18",
-      "label": "Dec 18",
-      "mood": "Deep essay",
-      "headline": "Published The AI Interface War interactive essay on Grokbot, Minis, Cursor & Duet",
-      "items": [
-        {
-          "tag": "WRITING",
-          "text": "Shipped The AI Interface War with two interactive React labs exploring Prompt → Bot → Agent → Dissolving UI lock-in.",
-          "url": "/blog/the-ai-interface-war/"
-        },
-        {
-          "tag": "AI NEWS",
-          "text": "Agentic AI voted #1 Big Tech story of 2026—with 32% of orgs building custom software with coding agents instead of buying SaaS."
-        },
-        {
-          "tag": "SITE",
-          "text": "Refined homepage positioning around Engineered, Autonomous, Agentic, Persuasive Development and 25+ years of execution."
         }
       ]
     }

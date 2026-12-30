@@ -1,6 +1,37 @@
 {
-  "updatedAt": "Dec 29, 2026",
+  "updatedAt": "Dec 30, 2026",
   "entries": [
+    {
+      "id": "2026-12-30-venturebeat-agent-sensitive-actions",
+      "type": "news",
+      "date": "Dec 30, 2026",
+      "iso": "2026-12-30",
+      "tag": "AGENT GUARDRAILS",
+      "title": "78% of Production AI Agents Can Take Sensitive Actions Without Human Approval",
+      "take": "A new VentureBeat Intelligence survey of enterprise AI leaders revealed that 78% of organizations running agents in production allow at least one bot to execute sensitive actions—including 52% sending external communications, 29% changing system permissions, and 12% making financial payments—without human sign-off. As the FBI recently warned, any autonomous system ingesting untrusted external inputs must be architecturally barred from mutating state or moving money. When teams rely on model self-policing instead of deterministic external gates, recursive reasoning loops and prompt injection can turn a helpful agent into an accidental insider threat in minutes.",
+      "soWhat": "Place approval checks and permission gates completely outside the model runtime; prompt instructions are guidelines, but deterministic code boundaries are laws.",
+      "source": {
+        "name": "VentureBeat",
+        "title": "78% of respondents with AI agents in production say at least one can take a sensitive action without human approval",
+        "url": "https://venturebeat.com/security/78-of-respondents-with-ai-agents-in-production-say-at-least-one-can-take-a-sensitive-action-without-human-approval"
+      },
+      "relatedUrl": "/blog/automation-via-ai-agents/",
+      "relatedLabel": "Read Agent Guardrails Architecture"
+    },
+    {
+      "id": "2026-12-30-bastropia-civic-tax-telemetry",
+      "type": "build",
+      "date": "Dec 30, 2026",
+      "iso": "2026-12-30",
+      "tag": "AUTONOMOUS DESK",
+      "title": "Autonomous News Desk Merges 5 Production PRs Covering Expiring Appraisal Caps & Civic Telemetry",
+      "take": "Bastropia's automated newsroom merged 5 production pull requests this morning, delivering an in-depth civic feature on the year-end expiration of the Texas 20% appraisal cap alongside daily broadcast media, weekday gas price snapshots, and localized news packages. The pipeline ingests legislative updates and county appraisal notices, validates markdown and frontmatter against Astro schemas, and merges directly to edge deployment with zero manual intervention.",
+      "soWhat": "Pairing narrow scrapers with structured content validation lets autonomous agent desks deliver timely, high-utility civic journalism without editorial overhead.",
+      "status": "IN PRODUCTION",
+      "stack": ["Astro", "GitHub Actions", "Content Collections", "Cloudflare Workers", "Automated PRs"],
+      "relatedUrl": "https://github.com/skyaboveme/Bastropia",
+      "relatedLabel": "View Bastropia Repo"
+    },
     {
       "id": "2026-12-29-fca-ai-agent-financial-warning",
       "type": "news",

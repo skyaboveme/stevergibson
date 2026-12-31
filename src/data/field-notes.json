@@ -1,6 +1,43 @@
 {
-  "updatedAt": "Dec 30, 2026",
+  "updatedAt": "Dec 31, 2026",
   "entries": [
+    {
+      "id": "2026-12-31-forbes-agentic-chain-of-control",
+      "type": "news",
+      "date": "Dec 31, 2026",
+      "iso": "2026-12-31",
+      "tag": "AGENT GOVERNANCE",
+      "title": "Only 6% of Enterprises Have an 'Agentic Chain of Control' to Detect Runaway AI Behaviors",
+      "take": "Recent enterprise surveys from EY and Tata Consultancy Services highlighted a massive structural blind spot in corporate AI adoption: while teams are rapidly deploying autonomous agents, only 6% of executives report having an 'agentic chain of control' capable of detecting runaway reasoning loops, hallucinated tool calls, and recovering safely. Too many organizations assume that giving an agent a detailed system prompt constitutes operational control. Until you assign discrete machine identities, narrow execution scopes, and out-of-band monitoring that can kill errant loops instantly, scaling an agent fleet is simply compounding unmeasured operational risk.",
+      "soWhat": "Never deploy autonomous agents without an out-of-band supervisor; if your error detection and kill switches live inside the model's own runtime, you have zero real control.",
+      "source": {
+        "name": "Forbes",
+        "title": "7 Actions To Take Before Handing Over More Control To AI Agents",
+        "url": "https://www.forbes.com/sites/joemckendrick/2026/12/30/7-actions-to-take-before-handing-over-more-control-to-ai-agents/"
+      },
+      "relatedUrl": "/blog/automation-via-ai-agents/",
+      "relatedLabel": "Read Agent Guardrails Architecture"
+    },
+    {
+      "id": "2026-12-31-bastropia-fiber-broadband-pipeline",
+      "type": "build",
+      "date": "Dec 31, 2026",
+      "iso": "2026-12-31",
+      "tag": "AUTONOMOUS DESK",
+      "title": "Autonomous Newsroom Merges 6 Production PRs Across Fiber Broadband & Daily Broadcast Media",
+      "take": "Bastropia's autonomous news desk closed out the year with 6 production pull requests merged today, delivering a comprehensive investigative feature on rural fiber broadband expansion, daily broadcast media packages, local civic news, and weekday gas price telemetry. Operating completely without human intervention, the scheduled scout pipeline captures raw public agency releases, validates markdown and frontmatter schemas against Astro content collections, and merges directly to Cloudflare Workers edge deployment.",
+      "soWhat": "Strict schema validation and automated git PR workflows transform generative LLMs into dependable, zero-maintenance civic intelligence engines.",
+      "status": "IN PRODUCTION",
+      "stack": [
+        "Astro",
+        "GitHub Actions",
+        "Content Collections",
+        "Cloudflare Workers",
+        "Automated PRs"
+      ],
+      "relatedUrl": "https://github.com/skyaboveme/Bastropia",
+      "relatedLabel": "View Bastropia Repo"
+    },
     {
       "id": "2026-12-30-venturebeat-agent-sensitive-actions",
       "type": "news",
@@ -28,7 +65,13 @@
       "take": "Bastropia's automated newsroom merged 5 production pull requests this morning, delivering an in-depth civic feature on the year-end expiration of the Texas 20% appraisal cap alongside daily broadcast media, weekday gas price snapshots, and localized news packages. The pipeline ingests legislative updates and county appraisal notices, validates markdown and frontmatter against Astro schemas, and merges directly to edge deployment with zero manual intervention.",
       "soWhat": "Pairing narrow scrapers with structured content validation lets autonomous agent desks deliver timely, high-utility civic journalism without editorial overhead.",
       "status": "IN PRODUCTION",
-      "stack": ["Astro", "GitHub Actions", "Content Collections", "Cloudflare Workers", "Automated PRs"],
+      "stack": [
+        "Astro",
+        "GitHub Actions",
+        "Content Collections",
+        "Cloudflare Workers",
+        "Automated PRs"
+      ],
       "relatedUrl": "https://github.com/skyaboveme/Bastropia",
       "relatedLabel": "View Bastropia Repo"
     },
@@ -59,7 +102,13 @@
       "take": "Bastropia's automated news pipeline had its busiest morning yet, autonomously researching, compiling, validating, and merging 10 separate production PRs on GitHub. The scout fleet delivered an in-depth feature story and photo package on LS Electric's local manufacturing campus, fresh daily gas price telemetry, live county job postings, automated daily broadcast media, and community reader engagement tools. Zero manual copy-pasting, zero editorial bottlenecks, and instant edge deployment.",
       "soWhat": "Small deterministic scrapers tied to Astro content collections and GitHub Actions turn continuous local journalism and civic intelligence into a reliable, set-and-forget operational engine.",
       "status": "IN PRODUCTION",
-      "stack": ["Astro", "GitHub Actions", "Content Collections", "Cloudflare Workers", "Automated PRs"],
+      "stack": [
+        "Astro",
+        "GitHub Actions",
+        "Content Collections",
+        "Cloudflare Workers",
+        "Automated PRs"
+      ],
       "relatedUrl": "https://github.com/skyaboveme/Bastropia",
       "relatedLabel": "View Bastropia Repo"
     },
@@ -90,7 +139,13 @@
       "take": "Bastropia's automated news pipeline had another flawless morning run, autonomously researching, compiling, and merging 5 production pull requests on GitHub. The scout jobs delivered a dedicated feature on Smithville SH 95 highway widening timelines, an automated civic news package, live county job postings, real-time gas price tracking, and fresh housing market snapshots. No manual copy-pasting, zero editorial bottlenecks.",
       "soWhat": "Deterministic scrapers combined with structured Astro content schemas let lean teams run continuous, high-fidelity local journalism and telemetry on autopilot.",
       "status": "IN PRODUCTION",
-      "stack": ["Astro", "GitHub Actions", "Content Collections", "Automated PRs", "Cloudflare"],
+      "stack": [
+        "Astro",
+        "GitHub Actions",
+        "Content Collections",
+        "Automated PRs",
+        "Cloudflare"
+      ],
       "relatedUrl": "https://github.com/skyaboveme/Bastropia",
       "relatedLabel": "View Bastropia Repo"
     },
@@ -121,7 +176,13 @@
       "take": "Shipped three automated production PRs for Bastropia today, adding structured tracking for the 1883 County Courthouse restoration grant alongside our live county employment snapshot and daily historical archives. The scouts pull from public notices, validate schema against our Astro content collections, and open auto-merged PRs without touching human hands.",
       "soWhat": "Local journalism and civic intelligence don't require huge newsrooms—deterministic web scrapers paired with LLM summarizers keep rural communities informed in real time.",
       "status": "IN PRODUCTION",
-      "stack": ["Astro", "GitHub Actions", "Content Collections", "Cloudflare", "Automated PRs"],
+      "stack": [
+        "Astro",
+        "GitHub Actions",
+        "Content Collections",
+        "Cloudflare",
+        "Automated PRs"
+      ],
       "relatedUrl": "https://github.com/skyaboveme/Bastropia",
       "relatedLabel": "View Bastropia Repo"
     },
@@ -152,7 +213,13 @@
       "take": "While everyone is off for the holiday, Bastropia's automated scout and publishing desk didn't miss a beat—generating, validating, and merging 5 production PRs today covering Christmas Day features, county history, gas price telemetry, and local job snapshots. Zero manual human editing needed to keep the community informed.",
       "soWhat": "When your AI pipelines are decoupled into small deterministic collectors, structured JSON validation, and automated GitHub PR loops, continuous publishing runs reliably 365 days a year.",
       "status": "IN PRODUCTION",
-      "stack": ["Astro", "GitHub Actions", "Automated PRs", "Scheduled Scouts", "Cloudflare"],
+      "stack": [
+        "Astro",
+        "GitHub Actions",
+        "Automated PRs",
+        "Scheduled Scouts",
+        "Cloudflare"
+      ],
       "relatedUrl": "https://github.com/skyaboveme/Bastropia",
       "relatedLabel": "View Bastropia Repo"
     },
@@ -183,7 +250,12 @@
       "take": "Running continuous autonomous PR loops on Bastropia while wiring a dual-cadence publishing engine straight into stevergibson.com—combining daily anonymized AI build logs, live CRM-to-ad profit telemetry, and scheduled AI news commentary.",
       "soWhat": "A personal site shouldn't be a static brochure. Turn your real daily builds and market reading into a compounding, machine-legible log.",
       "status": "IN PRODUCTION",
-      "stack": ["Astro", "Cloudflare Workers", "Scheduled Scouts", "GitHub PRs"],
+      "stack": [
+        "Astro",
+        "Cloudflare Workers",
+        "Scheduled Scouts",
+        "GitHub PRs"
+      ],
       "relatedUrl": "/now",
       "relatedLabel": "Open /now Build Log"
     },
@@ -229,7 +301,12 @@
       "take": "Our automated daily performance scout and offline conversion signal pipeline continues compounding through December—trimming average cost-per-signed-client by 21% month-over-month while holding average deal value steady.",
       "soWhat": "When ad algorithms optimize for verified closed revenue instead of form fills, efficiency climbs even in competitive seasonal weeks.",
       "status": "LIVE METRICS",
-      "stack": ["Offline Conversions", "Value-Based Bidding", "Daily Scouts", "CRM Loop"],
+      "stack": [
+        "Offline Conversions",
+        "Value-Based Bidding",
+        "Daily Scouts",
+        "CRM Loop"
+      ],
       "relatedUrl": "/blog/offline-conversion-loop/",
       "relatedLabel": "How the Loop Works"
     },

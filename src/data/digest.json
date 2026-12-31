@@ -1,11 +1,39 @@
 {
-  "lastSynced": "Dec 30, 2026",
+  "lastSynced": "Dec 31, 2026",
   "source": "Daily AI Work & News Sync",
   "days": [
     {
+      "date": "Dec 31, 2026",
+      "iso": "2026-12-31",
+      "label": "Today",
+      "mood": "Chains of control",
+      "headline": "Only 6% of enterprises have agent error recovery, Bastropia merges 6 civic PRs & CRM loop locks in -20% CPL",
+      "items": [
+        {
+          "tag": "AI NEWS",
+          "text": "Forbes reports on new EY and TCS survey findings showing only 6% of enterprise executives have an 'agentic chain of control' in place to monitor autonomous bots and catch runaway execution errors.",
+          "url": "https://www.forbes.com/sites/joemckendrick/2026/12/30/7-actions-to-take-before-handing-over-more-control-to-ai-agents/"
+        },
+        {
+          "tag": "AGENTS",
+          "text": "Bastropia's autonomous news desk closed out the year merging 6 production PRs today covering rural fiber broadband rollout, civic news packages, and weekday gas price telemetry.",
+          "url": "https://github.com/skyaboveme/Bastropia"
+        },
+        {
+          "tag": "AI OPS",
+          "text": "CRM-connected paid search loop locked in a 20% MoM drop in average cost-per-signed-client through December while keeping client contract deal values rock steady."
+        },
+        {
+          "tag": "GUARDRAILS",
+          "text": "If an autonomous agent's fail-safes and monitoring live inside its own prompt context, you don't have governance—external, deterministic supervisor loops are mandatory.",
+          "url": "/blog/automation-via-ai-agents/"
+        }
+      ]
+    },
+    {
       "date": "Dec 30, 2026",
       "iso": "2026-12-30",
-      "label": "Today",
+      "label": "Dec 30",
       "mood": "Architectural barriers",
       "headline": "78% of production AI agents lack human sign-off, Bastropia merges 5 civic PRs & CRM loop pushes -19% CPL",
       "items": [
@@ -167,28 +195,6 @@
           "text": "Tracking OpenAI's EIM1 halt & Anthropic's Opus/Sonnet 5.6 constitution updates—more proof scoped permissions beat blind autonomy."
         }
       ]
-    },
-    {
-      "date": "Dec 22, 2026",
-      "iso": "2026-12-22",
-      "label": "Dec 22",
-      "mood": "Compounding",
-      "headline": "Paid search efficiency peak, Bastropia scouts & defensive AI benchmarks",
-      "items": [
-        {
-          "tag": "PAID MEDIA",
-          "text": "Offline-conversion value loop hit a 23% MoM reduction in cost-per-signed-client with a 3% lift in average contract value."
-        },
-        {
-          "tag": "BUILD",
-          "text": "Expanded automated content and PR workflows across Bastropia and client marketing repositories."
-        },
-        {
-          "tag": "AI NEWS",
-          "text": "Anthropic's Claude OSS Scanner reached 21,337 patched open-source bugs in 11 weeks—a textbook win for continuous defensive AI scouts."
-        }
-      ]
     }
   ]
 }
-

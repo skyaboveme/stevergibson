@@ -1,6 +1,43 @@
 {
-  "updatedAt": "Dec 31, 2026",
+  "updatedAt": "Jan 1, 2027",
   "entries": [
+    {
+      "id": "2027-01-01-fortune-amazon-instinct-shopping-agents",
+      "type": "news",
+      "date": "Jan 1, 2027",
+      "iso": "2027-01-01",
+      "tag": "AGENT COMMERCE",
+      "title": "Amazon Allows AI Shopping Agent Instinct to Text Recommendations but Blocks In-Chat Checkout",
+      "take": "Fortune's New Year's Day dispatch on retail AI highlights the brewing battle for interface control: while Walmart opened its checkout flow to Meta's Muse to complete end-to-end purchases directly inside chat, Amazon is enforcing strict guardrails by allowing AI assistant Instinct to recommend products via text while forcing the actual transaction back into Amazon's app or website. Amazon's refusal to let external agents transact natively isn't just about return liability—it is a calculated defense of its multi-billion-dollar sponsored ads business and direct customer relationship. For brands and merchants, the takeaway is clear: commerce is splintering into closed walled gardens and open agentic endpoints, making structured product schemas, machine-readable inventory data, and multi-channel agent readiness mandatory survival skills.",
+      "soWhat": "Don't build your commerce strategy around a single platform's agent access; optimize your product catalog with structured schema and clean entity data so both closed platforms and autonomous shopping bots can parse and recommend you.",
+      "source": {
+        "name": "Fortune",
+        "title": "Walmart embraced Meta's Muse. Amazon blocked it but let in Instinct, an AI agent that recommends products",
+        "url": "https://fortune.com/2027/01/01/amazon-instinct-ai-agent-shopping-texts/"
+      },
+      "relatedUrl": "/blog/personal-ai-agents-three-audiences/",
+      "relatedLabel": "Read Personal AI Agents & Three Audiences"
+    },
+    {
+      "id": "2027-01-01-bastropia-new-years-civic-features",
+      "type": "build",
+      "date": "Jan 1, 2027",
+      "iso": "2027-01-01",
+      "tag": "AUTONOMOUS DESK",
+      "title": "Autonomous Newsroom Merges 7 Production PRs Launching 2027 Civic Coverage & Media Packages",
+      "take": "Bastropia's autonomous news desk rang in the new year with 7 production pull requests merged across GitHub today, delivering a New Year's Day civic feature, the first weekly Bastrop County History installment of 2027, daily broadcast media packages, local news, and automated hero asset optimizations. Operating on scheduled GitHub Actions and Cloudflare Workers, the autonomous scout pipeline continuously gathers municipal filings, processes media assets, validates content collections against Astro schemas, and deploys directly to the edge without manual intervention.",
+      "soWhat": "Pairing scheduled git workflows with schema-validated markdown pipelines proves autonomous AI agents can maintain high-frequency community news and historical archives without operational drift.",
+      "status": "IN PRODUCTION",
+      "stack": [
+        "Astro",
+        "GitHub Actions",
+        "Content Collections",
+        "Cloudflare Workers",
+        "Automated PRs"
+      ],
+      "relatedUrl": "https://github.com/skyaboveme/Bastropia",
+      "relatedLabel": "View Bastropia Repo"
+    },
     {
       "id": "2026-12-31-forbes-agentic-chain-of-control",
       "type": "news",
@@ -290,42 +327,6 @@
         "title": "Anthropic: Claude patches 21,337 open-source bugs in 11 weeks",
         "url": "https://aiweekly.co/ai-news-today/edition/2026-12-23"
       }
-    },
-    {
-      "id": "2026-12-22-crm-profit-loop-dec",
-      "type": "build",
-      "date": "Dec 22, 2026",
-      "iso": "2026-12-22",
-      "tag": "AI MARKETING OPS",
-      "title": "CRM-Connected Paid Search Loop Pushes Cost-Per-Signed-Client Down 21% MoM",
-      "take": "Our automated daily performance scout and offline conversion signal pipeline continues compounding through December—trimming average cost-per-signed-client by 21% month-over-month while holding average deal value steady.",
-      "soWhat": "When ad algorithms optimize for verified closed revenue instead of form fills, efficiency climbs even in competitive seasonal weeks.",
-      "status": "LIVE METRICS",
-      "stack": [
-        "Offline Conversions",
-        "Value-Based Bidding",
-        "Daily Scouts",
-        "CRM Loop"
-      ],
-      "relatedUrl": "/blog/offline-conversion-loop/",
-      "relatedLabel": "How the Loop Works"
-    },
-    {
-      "id": "2026-12-18-agentic-cio-saaspocalypse",
-      "type": "news",
-      "date": "Dec 18, 2026",
-      "iso": "2026-12-18",
-      "tag": "ENTERPRISE AI",
-      "title": "Agentic AI Voted #1 Tech Story of 2026—While 32% of Orgs Build Instead of Buy SaaS",
-      "take": "InformationWeek's year-end poll named agentic AI the top CIO story alongside the 'SaaSpocalypse,' echoing McKinsey's finding that nearly a third of organizations skipped buying a software tool because coding agents let them build it in-house. Yet most firms still struggle to prove EBIT impact.",
-      "soWhat": "Raw model capability isn't the bottleneck anymore—workflow scoping, clean first-party data, and revenue measurement decide who actually captures the ROI.",
-      "source": {
-        "name": "InformationWeek",
-        "title": "Big tech story of 2026: How agentic AI changed the CIO agenda",
-        "url": "https://www.informationweek.com/machine-learning-ai/biggest-tech-story-of-the-year-how-agentic-ai-changed-the-cio-agenda"
-      },
-      "relatedUrl": "/blog/the-ai-interface-war/",
-      "relatedLabel": "Read The AI Interface War"
     }
   ]
 }

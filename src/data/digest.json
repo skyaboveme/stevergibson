@@ -1,11 +1,39 @@
 {
-  "lastSynced": "Dec 31, 2026",
+  "lastSynced": "Jan 1, 2027",
   "source": "Daily AI Work & News Sync",
   "days": [
     {
+      "date": "Jan 1, 2027",
+      "iso": "2027-01-01",
+      "label": "Today",
+      "mood": "Walled garden agents",
+      "headline": "Amazon blocks in-chat agent checkout while Walmart embraces Muse, Bastropia merges 7 New Year's PRs & CRM loop locks in -20% CPL",
+      "items": [
+        {
+          "tag": "AI NEWS",
+          "text": "Fortune reports on the retail agent battle: Amazon allows AI assistant Instinct to recommend products via text but forces checkout onto its site, while Walmart lets Meta's Muse transact directly in chat.",
+          "url": "https://fortune.com/2027/01/01/amazon-instinct-ai-agent-shopping-texts/"
+        },
+        {
+          "tag": "AGENTS",
+          "text": "Bastropia kicked off 2027 merging 7 autonomous production PRs today covering county history, New Year's Day civic packages, daily broadcast media, and hero asset optimizations.",
+          "url": "https://github.com/skyaboveme/Bastropia"
+        },
+        {
+          "tag": "AI OPS",
+          "text": "CRM-connected paid search loop closed out December with an official 20% MoM drop in average cost-per-signed-client while holding contract deal values rock steady."
+        },
+        {
+          "tag": "GEO / AGENTS",
+          "text": "As e-commerce splits between walled gardens and agentic endpoints, brand discoverability hinges on structured schemas and machine-readable feeds over human-only page design.",
+          "url": "/blog/personal-ai-agents-three-audiences/"
+        }
+      ]
+    },
+    {
       "date": "Dec 31, 2026",
       "iso": "2026-12-31",
-      "label": "Today",
+      "label": "Dec 31",
       "mood": "Chains of control",
       "headline": "Only 6% of enterprises have agent error recovery, Bastropia merges 6 civic PRs & CRM loop locks in -20% CPL",
       "items": [
@@ -163,36 +191,6 @@
         {
           "tag": "GUARDRAILS",
           "text": "Hardened edge identity gates and session-token rate limits across worker fleets to block autonomous scrapers and unauthenticated model probes."
-        }
-      ]
-    },
-    {
-      "date": "Dec 23, 2026",
-      "iso": "2026-12-23",
-      "label": "Dec 23",
-      "mood": "Live pipeline",
-      "headline": "AI News Takes stream live, 21% MoM efficiency gain & agent commerce essay",
-      "items": [
-        {
-          "tag": "SHIPPED",
-          "text": "Launched the live AI News Takes & Build Notes stream on stevergibson.com with daily & twice-weekly auto-publishing."
-        },
-        {
-          "tag": "AI NEWS",
-          "text": "Published commentary on Adobe's Cyber Week data: LLM traffic jumped 91% YoY (+72% conversion), yet 1 in 10 pages broke for personal AI agents.",
-          "url": "/blog/personal-ai-agents-three-audiences/"
-        },
-        {
-          "tag": "AI OPS",
-          "text": "CRM-connected paid search & daily scout loop trimmed average cost-per-signed-client by 21% MoM while holding deal value steady."
-        },
-        {
-          "tag": "AGENTS",
-          "text": "Bastropia's autonomous publishing desk shipped continuous PR updates across local news, events, and community feeds."
-        },
-        {
-          "tag": "GUARDRAILS",
-          "text": "Tracking OpenAI's EIM1 halt & Anthropic's Opus/Sonnet 5.6 constitution updates—more proof scoped permissions beat blind autonomy."
         }
       ]
     }
